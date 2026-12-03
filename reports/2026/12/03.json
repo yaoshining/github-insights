@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-03",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-03T09:06:01.792007+08:00",
+  "verified_at": "2026-12-03T09:08:28.069878+08:00",
+  "trending_returned_count": 16,
+  "selection_note": "从本次 Trending 返回的 16 个项目中，按智能体开发、模型训练与部署、资料研究、设计与前端协作、视频创作及 Web 基础设施主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 2,
+      "repo": "obra/superpowers",
+      "stars": 331455,
+      "daily": 973,
+      "language": "Shell",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "metadata": {
+        "full_name": "obra/superpowers",
+        "language": "Shell",
+        "stargazers_count": 331455,
+        "default_branch": "main",
+        "archived": false,
+        "description": "An agentic skills framework & software development methodology that works.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/obra/superpowers"
+      },
+      "readme_url": "https://raw.githubusercontent.com/obra/superpowers/main/README.md",
+      "category": "智能体开发流程",
+      "summary_zh": "将需求讨论、设计、任务计划、测试驱动开发和代码审查组织为编程助手可复用的技能流程。",
+      "editorial_reason_zh": "适合把一次性提示扩展为持续开发方法：先澄清交付目标，再逐步实施和验证，降低遗漏验收条件的机会。"
+    },
+    {
+      "rank": 3,
+      "repo": "HKUDS/CLI-Anything",
+      "stars": 69975,
+      "daily": 577,
+      "language": "Python",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "metadata": {
+        "full_name": "HKUDS/CLI-Anything",
+        "language": "Python",
+        "stargazers_count": 69976,
+        "default_branch": "main",
+        "archived": false,
+        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/HKUDS/CLI-Anything"
+      },
+      "readme_url": "https://raw.githubusercontent.com/HKUDS/CLI-Anything/main/README.md",
+      "category": "软件工具接口",
+      "summary_zh": "围绕现有软件构建智能体可使用的命令行入口，支持面向人的输出及结构化 JSON，并提供 CLI-Hub 社区发现入口。",
+      "editorial_reason_zh": "当任务需要跨工具重复执行时，清晰的输入、输出和错误信息有助于组合调用。选择接口前仍需确认目标软件与操作覆盖。"
+    },
+    {
+      "rank": 4,
+      "repo": "jingyaogong/minimind",
+      "stars": 74825,
+      "daily": 557,
+      "language": "Python",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "metadata": {
+        "full_name": "jingyaogong/minimind",
+        "language": "Python",
+        "stargazers_count": 74826,
+        "default_branch": "master",
+        "archived": false,
+        "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/jingyaogong/minimind"
+      },
+      "readme_url": "https://raw.githubusercontent.com/jingyaogong/minimind/master/README.md",
+      "category": "模型训练实践",
+      "summary_zh": "以原生 PyTorch 展示小型语言模型的训练路径，覆盖预训练、监督微调、LoRA、偏好优化和强化学习等环节。",
+      "editorial_reason_zh": "适合从可阅读代码建立训练流程的整体认识。建议用小规模数据核对各阶段输入与损失变化，再评估更大实验的成本。"
+    },
+    {
+      "rank": 6,
+      "repo": "firecrawl/firecrawl",
+      "stars": 215440,
+      "daily": 839,
+      "language": "TypeScript",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "metadata": {
+        "full_name": "firecrawl/firecrawl",
+        "language": "TypeScript",
+        "stargazers_count": 215440,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "license": {
+          "key": "agpl-3.0",
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0",
+          "url": "https://api.github.com/licenses/agpl-3.0",
+          "node_id": "MDc6TGljZW5zZTE="
+        },
+        "html_url": "https://github.com/firecrawl/firecrawl"
+      },
+      "readme_url": "https://raw.githubusercontent.com/firecrawl/firecrawl/main/README.md",
+      "category": "网页与知识采集",
+      "summary_zh": "为智能体提供网页抓取、爬取、站点映射等数据入口，可通过 SDK、CLI 或 MCP 调用；文档区分本地能力与云端搜索、Alexandria 等服务。",
+      "editorial_reason_zh": "资料能否稳定获取会影响后续检索与生成。应根据数据来源、更新频率及云服务条件选择采集方式。"
+    },
+    {
+      "rank": 7,
+      "repo": "nginx/nginx",
+      "stars": 34252,
+      "daily": 132,
+      "language": "C",
+      "description": "The official NGINX Open Source repository.",
+      "metadata": {
+        "full_name": "nginx/nginx",
+        "language": "C",
+        "stargazers_count": 34252,
+        "default_branch": "master",
+        "archived": false,
+        "description": "The official NGINX Open Source repository.",
+        "license": {
+          "key": "bsd-2-clause",
+          "name": "BSD 2-Clause \"Simplified\" License",
+          "spdx_id": "BSD-2-Clause",
+          "url": "https://api.github.com/licenses/bsd-2-clause",
+          "node_id": "MDc6TGljZW5zZTQ="
+        },
+        "html_url": "https://github.com/nginx/nginx"
+      },
+      "readme_url": "https://raw.githubusercontent.com/nginx/nginx/master/README.md",
+      "category": "Web 服务基础设施",
+      "summary_zh": "NGINX 官方开源仓库，提供 Web 服务、反向代理、负载均衡和内容缓存等能力，通过模块与配置指令组合功能。",
+      "editorial_reason_zh": "AI 应用上线同样需要可靠的请求入口。可结合实际流量评估代理、缓存与限流配置，并确认所用版本包含需要的模块。"
+    },
+    {
+      "rank": 8,
+      "repo": "openvinotoolkit/openvino",
+      "stars": 13613,
+      "daily": 157,
+      "language": "C++",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "metadata": {
+        "full_name": "openvinotoolkit/openvino",
+        "language": "C++",
+        "stargazers_count": 13613,
+        "default_branch": "master",
+        "archived": false,
+        "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/openvinotoolkit/openvino"
+      },
+      "readme_url": "https://raw.githubusercontent.com/openvinotoolkit/openvino/master/README.md",
+      "category": "模型推理部署",
+      "summary_zh": "提供模型转换、优化与推理部署工具，连接多种模型框架，并支持 CPU 及 Intel GPU、NPU 等执行设备。",
+      "editorial_reason_zh": "适合将训练结果带到实际设备上验证。模型格式、精度和设备支持应一起检查，延迟与内存消耗以目标环境测量为准。"
+    },
+    {
+      "rank": 9,
+      "repo": "cathrynlavery/diagram-design",
+      "stars": 77901,
+      "daily": 809,
+      "language": "HTML",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "metadata": {
+        "full_name": "cathrynlavery/diagram-design",
+        "language": "HTML",
+        "stargazers_count": 77901,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/cathrynlavery/diagram-design"
+      },
+      "readme_url": "https://raw.githubusercontent.com/cathrynlavery/diagram-design/main/README.md",
+      "category": "可编辑技术图示",
+      "summary_zh": "为编程助手提供 54 类技术图示的设计方法，以 HTML 和 SVG 保存可编辑结果，并提供图形检查、渲染与导出工具。",
+      "editorial_reason_zh": "适合需要持续维护的架构图、流程图和数据结构说明。源文件可修改，有助于让图示随实现演进，而非停留在一次性截图。"
+    },
+    {
+      "rank": 10,
+      "repo": "mvanhorn/last30days-skill",
+      "stars": 79598,
+      "daily": 693,
+      "language": "Python",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "metadata": {
+        "full_name": "mvanhorn/last30days-skill",
+        "language": "Python",
+        "stargazers_count": 79599,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/mvanhorn/last30days-skill"
+      },
+      "readme_url": "https://raw.githubusercontent.com/mvanhorn/last30days-skill/main/README.md",
+      "category": "近期话题研究",
+      "summary_zh": "跨 Reddit、X、YouTube、Hacker News 和网页等来源研究主题，结合讨论与互动信号整理带依据的摘要；不同来源可能需要单独配置。",
+      "editorial_reason_zh": "适合寻找近期讨论中的问题与使用反馈。互动热度可辅助筛选线索，但事实仍应回到原始资料核实。"
+    },
+    {
+      "rank": 11,
+      "repo": "google-labs-code/stitch-skills",
+      "stars": 15719,
+      "daily": 400,
+      "language": "TypeScript",
+      "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+      "metadata": {
+        "full_name": "google-labs-code/stitch-skills",
+        "language": "TypeScript",
+        "stargazers_count": 15719,
+        "default_branch": "main",
+        "archived": false,
+        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/google-labs-code/stitch-skills"
+      },
+      "readme_url": "https://raw.githubusercontent.com/google-labs-code/stitch-skills/main/README.md",
+      "category": "设计与前端协作",
+      "summary_zh": "面向 Google Stitch 的开放技能集合，包含设计生成、设计系统提取、静态 HTML 导出，以及 React、React Native 组件转换等流程，需要配置 Stitch MCP 服务。",
+      "editorial_reason_zh": "既支持把现有前端代码整理为设计资料，也支持从设计生成组件。适合探索设计与实现之间的往返流程，接入时需考虑技能依赖和服务认证。"
+    },
+    {
+      "rank": 16,
+      "repo": "zhouxiaoka/autoclip",
+      "stars": 20985,
+      "daily": 790,
+      "language": "Python",
+      "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+      "metadata": {
+        "full_name": "zhouxiaoka/autoclip",
+        "language": "Python",
+        "stargazers_count": 20987,
+        "default_branch": "main",
+        "archived": false,
+        "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/zhouxiaoka/autoclip"
+      },
+      "readme_url": "https://raw.githubusercontent.com/zhouxiaoka/autoclip/main/README.md",
+      "category": "视频剪辑与复用",
+      "summary_zh": "将播客、访谈和课程等长视频整理为短片，配套字幕、封面与发布文案，并提供样式模板、参考片风格提取及 MCP 接口。",
+      "editorial_reason_zh": "适合批量内容制作中复用统一样式。自动选段之后应检查语义完整性、字幕准确性和封面与内容是否一致。"
+    }
+  ]
+}
