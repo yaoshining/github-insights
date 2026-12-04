@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-04",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-04T08:59:04.833918+08:00",
+  "verified_at": "2026-12-04T09:00:28.528967+08:00",
+  "trending_returned_count": 16,
+  "selection_note": "从本次 Trending 返回的 16 个项目中，按安全研究、智能体开发、模型训练与部署、资料研究、技术图示、CI/CD 及知识管理主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "elementalsouls/Claude-BugHunter",
+      "stars": 34466,
+      "daily": 1422,
+      "language": "Python",
+      "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+      "metadata": {
+        "full_name": "elementalsouls/Claude-BugHunter",
+        "language": "Python",
+        "stargazers_count": 34466,
+        "default_branch": "main",
+        "archived": false,
+        "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/elementalsouls/Claude-BugHunter"
+      },
+      "readme_url": "https://raw.githubusercontent.com/elementalsouls/Claude-BugHunter/main/README.md",
+      "category": "安全研究与验证",
+      "summary_zh": "面向漏洞研究和外部安全评估的智能体技能包，README 列出 85 个技能与 16 个命令，包含问题验证、证据整理、脱敏和报告流程。",
+      "editorial_reason_zh": "适合在自有或明确授权的系统上组织安全评估。公开报告中的模式可以辅助检查，但具体发现仍需验证范围、影响和复现证据。"
+    },
+    {
+      "rank": 2,
+      "repo": "obra/superpowers",
+      "stars": 332259,
+      "daily": 904,
+      "language": "Shell",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "metadata": {
+        "full_name": "obra/superpowers",
+        "language": "Shell",
+        "stargazers_count": 332260,
+        "default_branch": "main",
+        "archived": false,
+        "description": "An agentic skills framework & software development methodology that works.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/obra/superpowers"
+      },
+      "readme_url": "https://raw.githubusercontent.com/obra/superpowers/main/README.md",
+      "category": "开发过程管理",
+      "summary_zh": "为编程助手提供需求澄清、设计、计划、测试驱动开发、调试和代码审查等技能，把开发任务拆成可跟踪的步骤。",
+      "editorial_reason_zh": "适合把“写完代码”进一步落实为“达到验收条件”。任务计划与测试相结合，有助于减少多步骤修改中的遗漏。"
+    },
+    {
+      "rank": 3,
+      "repo": "HKUDS/CLI-Anything",
+      "stars": 70554,
+      "daily": 585,
+      "language": "Python",
+      "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+      "metadata": {
+        "full_name": "HKUDS/CLI-Anything",
+        "language": "Python",
+        "stargazers_count": 70554,
+        "default_branch": "main",
+        "archived": false,
+        "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/HKUDS/CLI-Anything"
+      },
+      "readme_url": "https://raw.githubusercontent.com/HKUDS/CLI-Anything/main/README.md",
+      "category": "软件自动化接口",
+      "summary_zh": "通过命令行接口让智能体操作现有软件，支持结构化 JSON 与面向人的输出，并提供 CLI-Hub 社区工具发现入口。",
+      "editorial_reason_zh": "适合需要把多个软件串联起来的重复任务。先验证单个操作的输入输出和失败行为，再组合成工作流程更容易定位问题。"
+    },
+    {
+      "rank": 4,
+      "repo": "jingyaogong/minimind",
+      "stars": 75285,
+      "daily": 513,
+      "language": "Python",
+      "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+      "metadata": {
+        "full_name": "jingyaogong/minimind",
+        "language": "Python",
+        "stargazers_count": 75286,
+        "default_branch": "master",
+        "archived": false,
+        "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/jingyaogong/minimind"
+      },
+      "readme_url": "https://raw.githubusercontent.com/jingyaogong/minimind/master/README.md",
+      "category": "模型训练学习",
+      "summary_zh": "使用原生 PyTorch 展示小型语言模型训练过程，覆盖预训练、监督微调、LoRA、偏好优化和强化学习等实践。",
+      "editorial_reason_zh": "适合从代码学习训练阶段之间的关系。小规模实验便于检查数据与损失，再依据自己的设备评估扩大训练的可行性。"
+    },
+    {
+      "rank": 6,
+      "repo": "firecrawl/firecrawl",
+      "stars": 216263,
+      "daily": 966,
+      "language": "TypeScript",
+      "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+      "metadata": {
+        "full_name": "firecrawl/firecrawl",
+        "language": "TypeScript",
+        "stargazers_count": 216263,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "license": {
+          "key": "agpl-3.0",
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0",
+          "url": "https://api.github.com/licenses/agpl-3.0",
+          "node_id": "MDc6TGljZW5zZTE="
+        },
+        "html_url": "https://github.com/firecrawl/firecrawl"
+      },
+      "readme_url": "https://raw.githubusercontent.com/firecrawl/firecrawl/main/README.md",
+      "category": "网页数据获取",
+      "summary_zh": "提供网页抓取、爬取及站点映射等能力，支持 SDK、CLI 和 MCP；文档分别说明本地执行与云端搜索、Alexandria 等服务。",
+      "editorial_reason_zh": "适合为研究和检索应用准备网页材料。来源、采集时间和更新方式需要随内容保留，便于后续判断资料是否仍然适用。"
+    },
+    {
+      "rank": 8,
+      "repo": "openvinotoolkit/openvino",
+      "stars": 13744,
+      "daily": 126,
+      "language": "C++",
+      "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+      "metadata": {
+        "full_name": "openvinotoolkit/openvino",
+        "language": "C++",
+        "stargazers_count": 13744,
+        "default_branch": "master",
+        "archived": false,
+        "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/openvinotoolkit/openvino"
+      },
+      "readme_url": "https://raw.githubusercontent.com/openvinotoolkit/openvino/master/README.md",
+      "category": "推理优化与部署",
+      "summary_zh": "用于模型转换、优化和部署的推理工具套件，衔接多种模型框架，支持 CPU 及 Intel GPU、NPU 等执行路径。",
+      "editorial_reason_zh": "适合验证模型在具体设备上的表现。除了推理速度，也应比较模型精度、内存和硬件支持，形成可复现的部署依据。"
+    },
+    {
+      "rank": 9,
+      "repo": "cathrynlavery/diagram-design",
+      "stars": 78582,
+      "daily": 759,
+      "language": "HTML",
+      "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+      "metadata": {
+        "full_name": "cathrynlavery/diagram-design",
+        "language": "HTML",
+        "stargazers_count": 78582,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/cathrynlavery/diagram-design"
+      },
+      "readme_url": "https://raw.githubusercontent.com/cathrynlavery/diagram-design/main/README.md",
+      "category": "技术图示表达",
+      "summary_zh": "提供 54 类图示的设计方法，以可编辑 HTML 与 SVG 组织结果，配套检查、渲染与导出工具。",
+      "editorial_reason_zh": "适合把研究结论、架构关系或流程步骤整理为可维护图示。后续信息变化时，可以修改源文件并重新检查布局。"
+    },
+    {
+      "rank": 10,
+      "repo": "mvanhorn/last30days-skill",
+      "stars": 80229,
+      "daily": 689,
+      "language": "Python",
+      "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+      "metadata": {
+        "full_name": "mvanhorn/last30days-skill",
+        "language": "Python",
+        "stargazers_count": 80229,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/mvanhorn/last30days-skill"
+      },
+      "readme_url": "https://raw.githubusercontent.com/mvanhorn/last30days-skill/main/README.md",
+      "category": "多来源话题研究",
+      "summary_zh": "从 Reddit、X、YouTube、Hacker News 和网页等来源汇集近期讨论，结合互动信号组织带来源依据的研究摘要。",
+      "editorial_reason_zh": "适合寻找实际使用中的问题和反馈。热度帮助筛选话题，原始出处则用于核查事实；不同平台的访问条件影响覆盖范围。"
+    },
+    {
+      "rank": 13,
+      "repo": "Tracer-Cloud/opensre",
+      "stars": 18030,
+      "daily": 365,
+      "language": "Python",
+      "description": "The open-source agent for CI/CD reliability.",
+      "metadata": {
+        "full_name": "Tracer-Cloud/opensre",
+        "language": "Python",
+        "stargazers_count": 18030,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The open-source agent for CI/CD reliability.",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/Tracer-Cloud/opensre"
+      },
+      "readme_url": "https://raw.githubusercontent.com/Tracer-Cloud/opensre/main/README.md",
+      "category": "CI/CD 故障调查",
+      "summary_zh": "通过命令行智能体调查 CI/CD 失败、提出修复并辅助审查，支持自托管和自行选择模型；项目目前标注为 Public Alpha。",
+      "editorial_reason_zh": "适合把失败日志和修复建议连起来查看。将诊断作为待验证假设，通过项目自身测试和审查确认修复是否有效。"
+    },
+    {
+      "rank": 14,
+      "repo": "toeverything/AFFiNE",
+      "stars": 82151,
+      "daily": 446,
+      "language": "TypeScript",
+      "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.",
+      "metadata": {
+        "full_name": "toeverything/AFFiNE",
+        "language": "TypeScript",
+        "stargazers_count": 82151,
+        "default_branch": "canary",
+        "archived": false,
+        "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "html_url": "https://github.com/toeverything/AFFiNE"
+      },
+      "readme_url": "https://raw.githubusercontent.com/toeverything/AFFiNE/canary/README.md",
+      "category": "知识整理与协作",
+      "summary_zh": "在同一工作空间中结合文档、白板和表格，强调本地优先、可自托管及协作，并提供可选的 AI 和云端功能。",
+      "editorial_reason_zh": "适合保存研究材料、故障复盘和后续行动。结构化清单与白板可以补充文字笔记，部署时应按所需协作功能选择配置。"
+    }
+  ]
+}
