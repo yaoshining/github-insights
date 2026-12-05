@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-05",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-05T09:02:29.247633+08:00",
+  "verified_at": "2026-12-05T09:04:00.368277+08:00",
+  "trending_returned_count": 11,
+  "selection_note": "从本次 Trending 返回的 11 个项目中，按智能体工程、生成式界面、系统工具、安全管理及学习资源等主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "mattpocock/skills",
+      "stars": 339541,
+      "daily": 694,
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "metadata": {
+        "full_name": "mattpocock/skills",
+        "language": "Shell",
+        "stargazers_count": 339542,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/mattpocock/skills"
+      },
+      "readme_url": "https://raw.githubusercontent.com/mattpocock/skills/main/README.md",
+      "category": "智能体工程技能",
+      "summary_zh": "面向编程助手的可组合技能集合，涵盖需求澄清、项目术语整理及工程工作流程，提供多种助手的插件和可编辑文件接入方式。",
+      "editorial_reason_zh": "适合按项目需要挑选小范围技能，先把需求和验收标准讲清楚，再让助手执行；可组合的文本规则也便于团队审查和调整。"
+    },
+    {
+      "rank": 2,
+      "repo": "bitcoin/bitcoin",
+      "stars": 91032,
+      "daily": 49,
+      "language": "C++",
+      "description": "Bitcoin Core integration/staging tree",
+      "metadata": {
+        "full_name": "bitcoin/bitcoin",
+        "language": "C++",
+        "stargazers_count": 91032,
+        "default_branch": "master",
+        "archived": false,
+        "description": "Bitcoin Core integration/staging tree",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/bitcoin/bitcoin"
+      },
+      "readme_url": "https://raw.githubusercontent.com/bitcoin/bitcoin/master/README.md",
+      "category": "分布式系统基础",
+      "summary_zh": "Bitcoin Core 节点软件连接点对点网络，下载并完整验证区块与交易，可选构建钱包和图形界面；仓库同时包含单元与功能测试。",
+      "editorial_reason_zh": "适合学习网络协议、数据验证和跨平台测试。开发分支与稳定发行标签有明确区别，研究代码时应先确认所用版本。"
+    },
+    {
+      "rank": 3,
+      "repo": "thesysdev/openui",
+      "stars": 17193,
+      "daily": 231,
+      "language": "TypeScript",
+      "description": "The Open Standard for Generative UI",
+      "metadata": {
+        "full_name": "thesysdev/openui",
+        "language": "TypeScript",
+        "stargazers_count": 17193,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The Open Standard for Generative UI",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/thesysdev/openui"
+      },
+      "readme_url": "https://raw.githubusercontent.com/thesysdev/openui/main/README.md",
+      "category": "生成式界面",
+      "summary_zh": "围绕 OpenUI Lang 构建生成式 UI：从允许使用的组件库生成提示，再把模型流式输出渲染为界面，提供 React、Vue、Svelte 和 Angular 运行时。",
+      "editorial_reason_zh": "适合把助手输出组织成表格、图表和表单。预先定义组件及交互范围，有助于让生成结果接入现有产品界面。"
+    },
+    {
+      "rank": 4,
+      "repo": "andrewyng/openworker",
+      "stars": 20416,
+      "daily": 297,
+      "language": "Python",
+      "description": "",
+      "metadata": {
+        "full_name": "andrewyng/openworker",
+        "language": "Python",
+        "stargazers_count": 20416,
+        "default_branch": "main",
+        "archived": false,
+        "description": null,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/andrewyng/openworker"
+      },
+      "readme_url": "https://raw.githubusercontent.com/andrewyng/openworker/main/README.md",
+      "category": "桌面智能体与 SDK",
+      "summary_zh": "提供用于研究、写作和跨工具任务的桌面应用，以及处理智能体循环、工具调用、审批和持久会话的 Harness SDK；可连接云端或本地模型。",
+      "editorial_reason_zh": "适合研究日常任务如何形成可回看记录的自动化流程。桌面应用仍处于公开测试阶段，集成时可从有限权限和单项任务开始。"
+    },
+    {
+      "rank": 5,
+      "repo": "Universidade-Livre/ciencia-da-computacao",
+      "stars": 21312,
+      "daily": 59,
+      "language": null,
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "metadata": {
+        "full_name": "Universidade-Livre/ciencia-da-computacao",
+        "language": null,
+        "stargazers_count": 21312,
+        "default_branch": "main",
+        "archived": false,
+        "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/Universidade-Livre/ciencia-da-computacao"
+      },
+      "readme_url": "https://raw.githubusercontent.com/Universidade-Livre/ciencia-da-computacao/main/README.md",
+      "category": "计算机科学学习资源",
+      "summary_zh": "按课程和先修关系整理计算机科学自学路径，主要收录巴西葡萄牙语开放课程，包含数学、编程和计算机基础，并提供推荐阅读。",
+      "editorial_reason_zh": "适合用课程结构检查自己的基础知识缺口。它是学习资源仓库，GitHub 未标注主要编程语言；课程可免费学习，部分书籍、证书等另行收费。"
+    },
+    {
+      "rank": 6,
+      "repo": "ravindu644/Droidspaces-OSS",
+      "stars": 3079,
+      "daily": 135,
+      "language": "Kotlin",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "metadata": {
+        "full_name": "ravindu644/Droidspaces-OSS",
+        "language": "Kotlin",
+        "stargazers_count": 3079,
+        "default_branch": "main",
+        "archived": false,
+        "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+        "license": {
+          "key": "gpl-3.0",
+          "name": "GNU General Public License v3.0",
+          "spdx_id": "GPL-3.0",
+          "url": "https://api.github.com/licenses/gpl-3.0",
+          "node_id": "MDc6TGljZW5zZTk="
+        },
+        "html_url": "https://github.com/ravindu644/Droidspaces-OSS"
+      },
+      "readme_url": "https://raw.githubusercontent.com/ravindu644/Droidspaces-OSS/main/README.md",
+      "category": "Android 与 Linux 容器",
+      "summary_zh": "在已 root 的 Android 或 Linux 上运行完整 Linux 发行版容器，共享宿主内核，支持独立初始化系统、容器网络以及桌面显示和音频集成。",
+      "editorial_reason_zh": "适合探索手机上的 Linux 服务与开发环境。使用前需核对内核配置；这是特权容器，不能把它当作运行不可信代码的强隔离边界。"
+    },
+    {
+      "rank": 7,
+      "repo": "BitterSecurity/Decepticon",
+      "stars": 7189,
+      "daily": 28,
+      "language": "Python",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "metadata": {
+        "full_name": "BitterSecurity/Decepticon",
+        "language": "Python",
+        "stargazers_count": 7189,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Autonomous Hacking Agent for Red Team",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/BitterSecurity/Decepticon"
+      },
+      "readme_url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/README.md",
+      "category": "授权安全评估",
+      "summary_zh": "面向红队评估的智能体框架，开源版提供终端操作界面、Docker 运行环境及 MCP 接口，结合任务计划、会话与工具执行记录。",
+      "editorial_reason_zh": "适合在明确授权的测试环境中研究安全评估流程。应保留操作范围和验证依据；托管网页控制台与开源 CLI 的功能范围需分别确认。"
+    },
+    {
+      "rank": 8,
+      "repo": "Infisical/infisical",
+      "stars": 31359,
+      "daily": 66,
+      "language": "TypeScript",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "metadata": {
+        "full_name": "Infisical/infisical",
+        "language": "TypeScript",
+        "stargazers_count": 31359,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "html_url": "https://github.com/Infisical/infisical"
+      },
+      "readme_url": "https://raw.githubusercontent.com/Infisical/infisical/main/README.md",
+      "category": "密钥与访问管理",
+      "summary_zh": "将应用机密、证书、加密密钥、特权访问及 AI 智能体访问纳入同一平台，提供环境同步、机密版本管理、轮换及泄漏扫描等能力。",
+      "editorial_reason_zh": "适合为跨环境部署建立统一的凭据管理流程。落地时按实际需要核对自托管配置和功能授权，避免把产品全部能力等同于同一开源许可范围。"
+    },
+    {
+      "rank": 10,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "stars": 60602,
+      "daily": 158,
+      "language": "TypeScript",
+      "description": "Chrome DevTools for coding agents",
+      "metadata": {
+        "full_name": "ChromeDevTools/chrome-devtools-mcp",
+        "language": "TypeScript",
+        "stargazers_count": 60602,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Chrome DevTools for coding agents",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+      },
+      "readme_url": "https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/main/README.md",
+      "category": "浏览器调试与性能",
+      "summary_zh": "通过 MCP 服务和 CLI 为编程助手接入 Chrome DevTools，支持浏览器操作、网络与控制台检查、截图，以及性能追踪分析。",
+      "editorial_reason_zh": "适合让界面修改与浏览器中的实际表现相互验证。网络请求、控制台和性能记录能帮助定位仅看源码难以发现的问题。"
+    },
+    {
+      "rank": 11,
+      "repo": "TauricResearch/TradingAgents",
+      "stars": 125112,
+      "daily": 215,
+      "language": "TypeScript",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "metadata": {
+        "full_name": "TauricResearch/TradingAgents",
+        "language": "TypeScript",
+        "stargazers_count": 125112,
+        "default_branch": "main",
+        "archived": false,
+        "description": "TradingAgents: Towards Agentic Finance Research",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/TauricResearch/TradingAgents"
+      },
+      "readme_url": "https://raw.githubusercontent.com/TauricResearch/TradingAgents/main/README.md",
+      "category": "多智能体研究框架",
+      "summary_zh": "当前版本提供终端金融研究助手，结合数据与计算工具，按股票、宏观、量化和风险等主题分工，输出带来源的回答并支持 PDF 或 Markdown 导出。",
+      "editorial_reason_zh": "适合观察多智能体如何组织资料、计算和引用。需单独核查数据服务接入条件与来源时效；研究输出不能视为收益保证或已经验证的投资结论。"
+    }
+  ]
+}
