@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-06",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-06T09:01:26.877891+08:00",
+  "verified_at": "2026-12-06T09:03:41.974750+08:00",
+  "trending_returned_count": 14,
+  "selection_note": "从本次 Trending 返回的 14 个项目中，按本地模型运行与训练、智能体工程、界面设计、浏览器验证及业务工具等主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "Infisical/infisical",
+      "stars": 31974,
+      "daily": 499,
+      "language": "TypeScript",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "metadata": {
+        "full_name": "Infisical/infisical",
+        "language": "TypeScript",
+        "stargazers_count": 31976,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "html_url": "https://github.com/Infisical/infisical"
+      },
+      "readme_url": "https://raw.githubusercontent.com/Infisical/infisical/main/README.md",
+      "category": "机密与访问管理",
+      "summary_zh": "集中管理应用机密、证书、密钥及特权访问，提供环境同步、版本记录、轮换和泄漏扫描，并覆盖 AI 智能体的访问管理。",
+      "editorial_reason_zh": "适合梳理应用接入多个服务时的凭据流向。部署前按所需功能核对配置和授权范围，把机密更新与应用发布流程连起来。"
+    },
+    {
+      "rank": 2,
+      "repo": "jundot/omlx",
+      "stars": 24484,
+      "daily": 81,
+      "language": "Python",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "metadata": {
+        "full_name": "jundot/omlx",
+        "language": "Python",
+        "stargazers_count": 24484,
+        "default_branch": "main",
+        "archived": false,
+        "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/jundot/omlx"
+      },
+      "readme_url": "https://raw.githubusercontent.com/jundot/omlx/main/README.md",
+      "category": "Apple Silicon 推理服务",
+      "summary_zh": "面向 Apple Silicon Mac 的本地模型服务，结合连续批处理与内存、SSD 分层 KV 缓存，提供菜单栏管理、网页控制台和 OpenAI 兼容接口。",
+      "editorial_reason_zh": "适合在 Mac 上管理常用模型及重复上下文。当前文档要求 macOS 15 或更新版本；模型大小、内存和所需原生内核仍应按设备验证。"
+    },
+    {
+      "rank": 3,
+      "repo": "unslothai/unsloth",
+      "stars": 81221,
+      "daily": 181,
+      "language": "Python",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "metadata": {
+        "full_name": "unslothai/unsloth",
+        "language": "Python",
+        "stargazers_count": 81221,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/unslothai/unsloth"
+      },
+      "readme_url": "https://raw.githubusercontent.com/unslothai/unsloth/main/README.md",
+      "category": "本地模型运行与训练",
+      "summary_zh": "提供桌面应用、网页界面和代码方式运行与训练模型，覆盖 LoRA、QLoRA、强化学习、数据集准备和模型导出，并可接入编程助手。",
+      "editorial_reason_zh": "适合把数据准备、微调和部署串成可重复的小规模实验。不同模型、训练方式和硬件后端的支持需要分别确认，文档性能数字不能直接代替自己的测试。"
+    },
+    {
+      "rank": 4,
+      "repo": "mattpocock/skills",
+      "stars": 340494,
+      "daily": 1125,
+      "language": "Shell",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "metadata": {
+        "full_name": "mattpocock/skills",
+        "language": "Shell",
+        "stargazers_count": 340494,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/mattpocock/skills"
+      },
+      "readme_url": "https://raw.githubusercontent.com/mattpocock/skills/main/README.md",
+      "category": "编程助手工程方法",
+      "summary_zh": "以较小、可组合的技能组织需求澄清、项目术语和工程流程，支持多种助手的插件安装或把可编辑文件放入项目。",
+      "editorial_reason_zh": "适合把团队已有做法写成可检查的规则。先选择当前任务需要的技能，再结合项目验收标准调整，有助于减少工具流程与真实需求之间的偏差。"
+    },
+    {
+      "rank": 6,
+      "repo": "Niko1221/Strata",
+      "stars": 52003,
+      "daily": 804,
+      "language": "C++",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "metadata": {
+        "full_name": "Niko1221/Strata",
+        "language": "C++",
+        "stargazers_count": 52004,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/Niko1221/Strata"
+      },
+      "readme_url": "https://raw.githubusercontent.com/Niko1221/Strata/main/README.md",
+      "category": "跨平台本地 AI",
+      "summary_zh": "提供 Windows、Linux 和 Mac 桌面及终端入口，用于本地聊天、编码和图像任务；通过兼容 API 连接外部工具，并列出多类 GPU 的适配指南。",
+      "editorial_reason_zh": "适合希望从界面管理本地模型的用户。应以具体显卡和模型内存需求选择配置；部分硬件路径仍标为实验性，不能从宣传描述推断所有设备都可用。"
+    },
+    {
+      "rank": 7,
+      "repo": "ggml-org/llama.cpp",
+      "stars": 137640,
+      "daily": 173,
+      "language": "C++",
+      "description": "LLM inference in C/C++",
+      "metadata": {
+        "full_name": "ggml-org/llama.cpp",
+        "language": "C++",
+        "stargazers_count": 137641,
+        "default_branch": "master",
+        "archived": false,
+        "description": "LLM inference in C/C++",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/ggml-org/llama.cpp"
+      },
+      "readme_url": "https://raw.githubusercontent.com/ggml-org/llama.cpp/master/README.md",
+      "category": "模型推理基础工具",
+      "summary_zh": "基于 ggml 的 C/C++ 推理项目，面向多种本地与云端硬件，提供命令行运行、OpenAI 兼容服务、预构建程序及源码构建路径。",
+      "editorial_reason_zh": "适合需要直接控制模型运行与服务接口的开发者。可用同一工作负载比较构建后端、内存占用和响应速度，为上层应用选定部署方式。"
+    },
+    {
+      "rank": 9,
+      "repo": "thesysdev/openui",
+      "stars": 18222,
+      "daily": 964,
+      "language": "TypeScript",
+      "description": "The Open Standard for Generative UI",
+      "metadata": {
+        "full_name": "thesysdev/openui",
+        "language": "TypeScript",
+        "stargazers_count": 18222,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The Open Standard for Generative UI",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/thesysdev/openui"
+      },
+      "readme_url": "https://raw.githubusercontent.com/thesysdev/openui/main/README.md",
+      "category": "生成式界面",
+      "summary_zh": "用 OpenUI Lang 表达模型生成的界面，从允许的组件库形成提示并逐步渲染输出，提供 React、Vue、Svelte 和 Angular 运行时。",
+      "editorial_reason_zh": "适合让模型结果进入表单、图表和业务界面。先限定组件和数据结构，再检查加载、交互和错误状态，能够让生成内容更容易接入产品。"
+    },
+    {
+      "rank": 12,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "stars": 60984,
+      "daily": 345,
+      "language": "TypeScript",
+      "description": "Chrome DevTools for coding agents",
+      "metadata": {
+        "full_name": "ChromeDevTools/chrome-devtools-mcp",
+        "language": "TypeScript",
+        "stargazers_count": 60984,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Chrome DevTools for coding agents",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+      },
+      "readme_url": "https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/main/README.md",
+      "category": "浏览器验证与调试",
+      "summary_zh": "通过 MCP 和 CLI 将 Chrome DevTools 接入编程助手，可操作页面、检查网络与控制台、截取画面并录制性能追踪。",
+      "editorial_reason_zh": "适合核查 AI 生成界面的真实行为。把截图、错误日志和性能记录放在一起，可以判断改动是否解决了用户实际遇到的问题。"
+    },
+    {
+      "rank": 13,
+      "repo": "VoltAgent/awesome-design-md",
+      "stars": 134823,
+      "daily": 1600,
+      "language": null,
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "metadata": {
+        "full_name": "VoltAgent/awesome-design-md",
+        "language": null,
+        "stargazers_count": 134825,
+        "default_branch": "main",
+        "archived": false,
+        "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/VoltAgent/awesome-design-md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/README.md",
+      "category": "设计系统资料",
+      "summary_zh": "整理从网站分析得到的 DESIGN.md 文档，用 Markdown 描述视觉模式、设计变量和规则，供编程助手生成界面时参考；仓库未标注主要编程语言。",
+      "editorial_reason_zh": "适合学习如何把视觉偏好写成明确约束。这些是整理者的设计分析，不能当作相关品牌的官方规范；使用时应围绕自己的产品重新组织设计语言。"
+    },
+    {
+      "rank": 14,
+      "repo": "ArnasDon/wacrm",
+      "stars": 3272,
+      "daily": 167,
+      "language": "TypeScript",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "metadata": {
+        "full_name": "ArnasDon/wacrm",
+        "language": "TypeScript",
+        "stargazers_count": 3272,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/ArnasDon/wacrm"
+      },
+      "readme_url": "https://raw.githubusercontent.com/ArnasDon/wacrm/main/README.md",
+      "category": "自托管客户关系管理",
+      "summary_zh": "基于 Next.js 和 Supabase 的 WhatsApp CRM 模板，通过官方 Business API 提供共享收件箱、联系人、销售看板和自动化，并可加入 AI 回复与知识库。",
+      "editorial_reason_zh": "适合需要定制业务字段和客服流程的团队研究。自托管代码仍需配置 Supabase、Meta 接入及可选模型服务，运行条件和服务费用应分别核实。"
+    }
+  ]
+}
