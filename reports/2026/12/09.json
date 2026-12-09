@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-09",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-09T08:59:43.548161+08:00",
+  "verified_at": "2026-12-09T09:01:53.115475+08:00",
+  "trending_returned_count": 21,
+  "selection_note": "从本次 Trending 返回的 21 个项目中，按 AI 工程、本地推理、云原生交付、监控及图形开发等主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "ChromeDevTools/chrome-devtools-mcp",
+      "stars": 62246,
+      "daily": 398,
+      "language": "TypeScript",
+      "description": "Chrome DevTools for coding agents",
+      "metadata": {
+        "full_name": "ChromeDevTools/chrome-devtools-mcp",
+        "language": "TypeScript",
+        "stargazers_count": 62246,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Chrome DevTools for coding agents",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/ChromeDevTools/chrome-devtools-mcp"
+      },
+      "readme_url": "https://raw.githubusercontent.com/ChromeDevTools/chrome-devtools-mcp/main/README.md",
+      "category": "AI 开发 · 浏览器调试",
+      "summary_zh": "通过 MCP 和 CLI 将 Chrome DevTools 能力提供给编码智能体，支持页面自动化、网络与控制台检查、截图和性能分析。当前 README 还列出无障碍、Cookie、内存泄漏及 DevTools 目标检查等专项技能。",
+      "editorial_reason_zh": "适合把前端修改接上真实浏览器中的验证。可根据问题选择页面、请求或性能证据，避免只凭生成的代码判断任务是否完成。"
+    },
+    {
+      "rank": 2,
+      "repo": "helm/helm",
+      "stars": 30729,
+      "daily": 23,
+      "language": "Go",
+      "description": "The Kubernetes Package Manager",
+      "metadata": {
+        "full_name": "helm/helm",
+        "language": "Go",
+        "stargazers_count": 30729,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The Kubernetes Package Manager",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/helm/helm"
+      },
+      "readme_url": "https://raw.githubusercontent.com/helm/helm/main/README.md",
+      "category": "云原生 · 应用打包",
+      "summary_zh": "Kubernetes 应用包管理工具，以 Chart 组织配置和资源模板，渲染后通过 Kubernetes API 安装和管理应用发布；可在本机或 CI/CD 中运行。",
+      "editorial_reason_zh": "适合需要重复部署同一应用、复用模板或管理配置差异的团队。它负责应用包与发布管理，可与本期 Flux 的持续同步机制一起理解。"
+    },
+    {
+      "rank": 6,
+      "repo": "fluxcd/flux2",
+      "stars": 8701,
+      "daily": 13,
+      "language": "Go",
+      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+      "metadata": {
+        "full_name": "fluxcd/flux2",
+        "language": "Go",
+        "stargazers_count": 8701,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/fluxcd/flux2"
+      },
+      "readme_url": "https://raw.githubusercontent.com/fluxcd/flux2/main/README.md",
+      "category": "GitOps · 持续交付",
+      "summary_zh": "让 Kubernetes 集群持续同步 Git 仓库、OCI 制品等配置来源，基于可组合的控制器处理 Kustomize、Helm 发布、镜像更新和通知。",
+      "editorial_reason_zh": "适合希望把部署配置变化纳入版本记录的团队。重点是比较期望配置和集群状态的持续协调，而不只是执行一次部署命令。"
+    },
+    {
+      "rank": 7,
+      "repo": "rohitg00/ai-engineering-from-scratch",
+      "stars": 82390,
+      "daily": 219,
+      "language": "Python",
+      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+      "metadata": {
+        "full_name": "rohitg00/ai-engineering-from-scratch",
+        "language": "Python",
+        "stargazers_count": 82391,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/rohitg00/ai-engineering-from-scratch"
+      },
+      "readme_url": "https://raw.githubusercontent.com/rohitg00/ai-engineering-from-scratch/main/README.md",
+      "category": "AI 工程 · 实践课程",
+      "summary_zh": "通过小型实现学习模型内部机制、检索管线和智能体运行循环，强调运行测试、观察失败并保存代码与评估结果；提供模型基础、LLM 系统、智能体与交付等学习路线。",
+      "editorial_reason_zh": "适合已经会调用模型、想理解系统为何出错的学习者。可以从检索评估或智能体循环等具体项目入手，使用分阶段练习和本地检查验证理解。"
+    },
+    {
+      "rank": 8,
+      "repo": "thesysdev/openui",
+      "stars": 21550,
+      "daily": 1187,
+      "language": "TypeScript",
+      "description": "The Open Standard for Generative UI",
+      "metadata": {
+        "full_name": "thesysdev/openui",
+        "language": "TypeScript",
+        "stargazers_count": 21550,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The Open Standard for Generative UI",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/thesysdev/openui"
+      },
+      "readme_url": "https://raw.githubusercontent.com/thesysdev/openui/main/README.md",
+      "category": "生成式界面 · 服务端接入",
+      "summary_zh": "围绕 OpenUI 语言提供模型输出的流式解析、组件渲染和多端接入。相较昨日 README，本次文档新增 openui-server Python 包说明，用于在 Python 服务端使用对应服务工具。",
+      "editorial_reason_zh": "适合已有 Python AI 后端、希望将结果呈现为交互界面的团队关注。这里记录的是官方文档新增说明，尚未对该包的安装、版本同步与端到端功能进行实测。"
+    },
+    {
+      "rank": 11,
+      "repo": "magnitudedev/magnitude",
+      "stars": 13089,
+      "daily": 1409,
+      "language": "Rust",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "metadata": {
+        "full_name": "magnitudedev/magnitude",
+        "language": "Rust",
+        "stargazers_count": 13091,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/magnitudedev/magnitude"
+      },
+      "readme_url": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/README.md",
+      "category": "本地模型 · 分层推理",
+      "summary_zh": "将模型权重分布到 GPU 显存、系统内存和 SSD，结合专家预取与缓存运行受支持的模型家族；提供桌面应用、CLI 和兼容 OpenAI 的服务接口。",
+      "editorial_reason_zh": "适合研究现有硬件能承载多大模型的用户。选择时应同时核对模型家族、可用内存与磁盘读取性能，不能只看显卡容量或项目展示的速度数字。"
+    },
+    {
+      "rank": 15,
+      "repo": "goharbor/harbor",
+      "stars": 30037,
+      "daily": 24,
+      "language": "Go",
+      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+      "metadata": {
+        "full_name": "goharbor/harbor",
+        "language": "Go",
+        "stargazers_count": 30037,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/goharbor/harbor"
+      },
+      "readme_url": "https://raw.githubusercontent.com/goharbor/harbor/main/README.md",
+      "category": "软件交付 · 制品仓库",
+      "summary_zh": "用于存储和管理容器镜像、Helm Chart 等云原生制品，提供基于项目的权限控制、策略复制、漏洞扫描、身份集成和审计记录。",
+      "editorial_reason_zh": "适合团队把构建产物集中管理，并衔接后续部署流程。官方 README 提醒 main 可能不稳定，实际部署应选择发布版本并核对安装与签名验证说明。"
+    },
+    {
+      "rank": 16,
+      "repo": "zeux/meshoptimizer",
+      "stars": 9313,
+      "daily": 27,
+      "language": "C++",
+      "description": "Mesh optimization library that makes meshes smaller and faster to render",
+      "metadata": {
+        "full_name": "zeux/meshoptimizer",
+        "language": "C++",
+        "stargazers_count": 9313,
+        "default_branch": "master",
+        "archived": false,
+        "description": "Mesh optimization library that makes meshes smaller and faster to render",
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "html_url": "https://github.com/zeux/meshoptimizer"
+      },
+      "readme_url": "https://raw.githubusercontent.com/zeux/meshoptimizer/master/README.md",
+      "category": "图形开发 · 网格优化",
+      "summary_zh": "提供顶点与索引数据优化、网格简化和存储压缩等算法，包含 C/C++ 接口，并配有自动优化 glTF 文件的 gltfpack 工具。",
+      "editorial_reason_zh": "适合游戏、三维网页和可视化应用的资源处理管线。可以从模型体积、顶点访问和渲染负载三个方面评估收益，同时检查简化后的视觉误差。"
+    },
+    {
+      "rank": 18,
+      "repo": "prometheus/prometheus",
+      "stars": 68404,
+      "daily": 43,
+      "language": "Go",
+      "description": "The Prometheus monitoring system and time series database.",
+      "metadata": {
+        "full_name": "prometheus/prometheus",
+        "language": "Go",
+        "stargazers_count": 68404,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The Prometheus monitoring system and time series database.",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/prometheus/prometheus"
+      },
+      "readme_url": "https://raw.githubusercontent.com/prometheus/prometheus/main/README.md",
+      "category": "可观测性 · 指标监控",
+      "summary_zh": "按配置周期采集系统和服务指标，以带标签的时间序列存储数据，通过 PromQL 查询、规则计算和告警条件表达运行状态，并支持服务发现。",
+      "editorial_reason_zh": "适合为已部署服务建立可量化的检查依据。本期 Helm、Flux、Harbor 关注交付过程，Prometheus 则帮助持续观察交付后的延迟、错误和资源使用情况。"
+    },
+    {
+      "rank": 20,
+      "repo": "jackwener/OpenCLI",
+      "stars": 32768,
+      "daily": 575,
+      "language": "JavaScript",
+      "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+      "metadata": {
+        "full_name": "jackwener/OpenCLI",
+        "language": "JavaScript",
+        "stargazers_count": 32770,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.",
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "html_url": "https://github.com/jackwener/OpenCLI"
+      },
+      "readme_url": "https://raw.githubusercontent.com/jackwener/OpenCLI/main/README.md",
+      "category": "智能体工具 · 浏览器接口",
+      "summary_zh": "通过浏览器扩展和本地守护进程操作已登录的 Chrome/Chromium，将导航、点击、填写、提取和截图提供为 CLI，并用站点适配器封装可复用命令。",
+      "editorial_reason_zh": "适合把网页中的重复操作接入脚本或智能体。当前命令默认采用结构化 JSON 返回结果，接入时应明确目标浏览器会话和操作范围，并检查实际执行结果。"
+    }
+  ]
+}
