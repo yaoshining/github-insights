@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-10",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-10T09:03:49.127247+08:00",
+  "verified_at": "2026-12-10T09:06:57.275498+08:00",
+  "trending_returned_count": 12,
+  "selection_note": "从本次 Trending 返回的 12 个项目中，按 本地 AI、智能体记忆与上下文、云原生管理和搜索基础设施等主题选取 10 个，保留原始位置；不是完整榜单或前十名。Context Mode 按源码可用项目单独标注，未将 ELv2 等同于开源许可。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "magnitudedev/magnitude",
+      "stars": 14825,
+      "daily": 1598,
+      "language": "Rust",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "metadata": {
+        "full_name": "magnitudedev/magnitude",
+        "language": "Rust",
+        "stargazers_count": 14828,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "html_url": "https://github.com/magnitudedev/magnitude"
+      },
+      "readme_url": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/README.md",
+      "category": "本地推理",
+      "summary_zh": "将模型权重分布在 GPU 显存、系统内存和 SSD 上的推理引擎，通过专家预取等机制运行受支持的 GGUF 模型，并提供桌面应用、CLI 和兼容 OpenAI 的接口。",
+      "editorial_reason_zh": "适合研究有限显存下的 MoE 部署。实际速度取决于缓存容量、模型和磁盘；当前 README 特别提醒 Desktop 0.3.21、0.3.22 的应用内更新故障，需要重新运行安装程序升级。"
+    },
+    {
+      "rank": 2,
+      "repo": "BitterSecurity/Decepticon",
+      "stars": 9964,
+      "daily": 601,
+      "language": "Python",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "metadata": {
+        "full_name": "BitterSecurity/Decepticon",
+        "language": "Python",
+        "stargazers_count": 9966,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Autonomous Hacking Agent for Red Team",
+        "html_url": "https://github.com/BitterSecurity/Decepticon"
+      },
+      "readme_url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/README.md",
+      "category": "授权安全评估",
+      "summary_zh": "面向获得授权的红队测试的智能体平台，以 CLI、容器化运行服务和隔离环境组织安全评估任务，支持外部编码助手通过 MCP 接入。",
+      "editorial_reason_zh": "可关注任务编排、运行隔离和评估记录的工程设计。当前 README 将 Rust 迁移、桌面应用和自托管 Web 工作区列为进行中或预告，不能当作已经交付的能力；使用须先取得目标所有者明确授权。"
+    },
+    {
+      "rank": 3,
+      "repo": "unslothai/unsloth",
+      "stars": 82875,
+      "daily": 344,
+      "language": "Python",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "metadata": {
+        "full_name": "unslothai/unsloth",
+        "language": "Python",
+        "stargazers_count": 82877,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "html_url": "https://github.com/unslothai/unsloth"
+      },
+      "readme_url": "https://raw.githubusercontent.com/unslothai/unsloth/main/README.md",
+      "category": "模型运行与训练",
+      "summary_zh": "提供桌面应用、Web 界面和代码库，覆盖本地模型运行、LoRA/QLoRA 微调、数据集准备及模型导出，也能为编码助手提供模型接口。",
+      "editorial_reason_zh": "把训练与使用模型放在同一套工作流中，适合小规模模型实验。可依据具体模型、后端和硬件选择路径，文档中的性能数字不能直接视为本机实测结果。"
+    },
+    {
+      "rank": 4,
+      "repo": "hindsightai/hindsight",
+      "stars": 68360,
+      "daily": 1573,
+      "language": "Python",
+      "description": "Hindsight: Agent Memory That Learns",
+      "metadata": {
+        "full_name": "hindsightai/hindsight",
+        "language": "Python",
+        "stargazers_count": 68361,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Hindsight: Agent Memory That Learns",
+        "html_url": "https://github.com/hindsightai/hindsight"
+      },
+      "readme_url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/README.md",
+      "category": "智能体长期记忆",
+      "summary_zh": "为智能体提供长期记忆服务，通过 retain、recall、reflect 等操作保存经验、检索相关信息并生成反思结果，提供客户端和多种集成方式。",
+      "editorial_reason_zh": "适合需要跨会话延续偏好、事实与任务经验的应用。相比只扩大上下文，独立记忆层值得评估，但应同时测量召回质量、更新行为和调用成本。"
+    },
+    {
+      "rank": 5,
+      "repo": "ruvnet/ruflo",
+      "stars": 83811,
+      "daily": 465,
+      "language": "TypeScript",
+      "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+      "metadata": {
+        "full_name": "ruvnet/ruflo",
+        "language": "TypeScript",
+        "stargazers_count": 83811,
+        "default_branch": "main",
+        "archived": false,
+        "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+        "html_url": "https://github.com/ruvnet/ruflo"
+      },
+      "readme_url": "https://raw.githubusercontent.com/ruvnet/ruflo/main/README.md",
+      "category": "多智能体协作",
+      "summary_zh": "围绕 Claude Code、Codex 等工具提供智能体编排、记忆、MCP 接口和可视化任务管理，也提供按需选择的插件入口。",
+      "editorial_reason_zh": "适合比较多智能体任务分工与结果审查流程。官方文档区分轻量插件和完整 CLI 初始化，两者对工作区文件及运行组件的影响不同，采用前应按需要选择。"
+    },
+    {
+      "rank": 6,
+      "repo": "mksglu/context-mode",
+      "stars": 35400,
+      "daily": 114,
+      "language": "JavaScript",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "metadata": {
+        "full_name": "mksglu/context-mode",
+        "language": "JavaScript",
+        "stargazers_count": 35400,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "html_url": "https://github.com/mksglu/context-mode"
+      },
+      "readme_url": "https://raw.githubusercontent.com/mksglu/context-mode/main/README.md",
+      "category": "上下文管理 · 源码可用",
+      "summary_zh": "在本地执行工具任务，将完整输出保存在 SQLite 索引中，再把按需查询的片段送入编码助手上下文，支持多个助手客户端。",
+      "editorial_reason_zh": "对于日志、测试输出和大型文件阅读，先检索再回传可以减少上下文噪声。项目采用 ELv2 源码可用许可；本地插件与另行提供的托管 Gateway 是不同产品，不能混同为同一开源服务。"
+    },
+    {
+      "rank": 7,
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "stars": 6339,
+      "daily": 504,
+      "language": "TypeScript",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "metadata": {
+        "full_name": "PurpleDoubleD/locally-uncensored",
+        "language": "TypeScript",
+        "stargazers_count": 6339,
+        "default_branch": "master",
+        "archived": false,
+        "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+        "html_url": "https://github.com/PurpleDoubleD/locally-uncensored"
+      },
+      "readme_url": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/README.md",
+      "category": "本地 AI 工作台",
+      "summary_zh": "将聊天、图像与视频生成、编码助手整合进统一应用，可接入已有本地模型引擎，并通过 ComfyUI 支持视觉生成流程。",
+      "editorial_reason_zh": "适合希望复用本地模型、减少不同工具切换的用户。当前文档同时包含可选云端能力，部分图像工具仅在云端运行；本地模式与云端功能应分开理解。"
+    },
+    {
+      "rank": 8,
+      "repo": "langbot-app/LangBot",
+      "stars": 20621,
+      "daily": 265,
+      "language": "Python",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "metadata": {
+        "full_name": "langbot-app/LangBot",
+        "language": "Python",
+        "stargazers_count": 20623,
+        "default_branch": "master",
+        "archived": false,
+        "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+        "html_url": "https://github.com/langbot-app/LangBot"
+      },
+      "readme_url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/README.md",
+      "category": "消息平台智能体",
+      "summary_zh": "连接大模型与企业微信、飞书、Discord、Telegram 等消息平台，提供知识库、工具调用、插件和 Web 管理面板，并可衔接外部工作流。",
+      "editorial_reason_zh": "适合将团队知识问答和任务助手放进已有沟通渠道。当前文档中的可视化工作流仍标为 Beta，可先验证单个平台、单条业务流程，再扩大接入。"
+    },
+    {
+      "rank": 10,
+      "repo": "rancher/rancher",
+      "stars": 26373,
+      "daily": 169,
+      "language": "Go",
+      "description": "Complete container management platform",
+      "metadata": {
+        "full_name": "rancher/rancher",
+        "language": "Go",
+        "stargazers_count": 26373,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Complete container management platform",
+        "html_url": "https://github.com/rancher/rancher"
+      },
+      "readme_url": "https://raw.githubusercontent.com/rancher/rancher/main/README.md",
+      "category": "云原生管理",
+      "summary_zh": "面向生产容器环境的管理平台，帮助团队管理 Kubernetes 并协调容器交付与运维需求；仓库包含主要代码和打包配置。",
+      "editorial_reason_zh": "当模型服务和普通业务分布在不同集群时，统一管理入口仍然重要。可结合现有集群规模、版本支持矩阵和运维方式评估，而非仅依据榜单热度迁移。"
+    },
+    {
+      "rank": 12,
+      "repo": "elastic/elasticsearch",
+      "stars": 79226,
+      "daily": 202,
+      "language": "Java",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "metadata": {
+        "full_name": "elastic/elasticsearch",
+        "language": "Java",
+        "stargazers_count": 79227,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Free and Open Source, Distributed, RESTful Search Engine",
+        "html_url": "https://github.com/elastic/elasticsearch"
+      },
+      "readme_url": "https://raw.githubusercontent.com/elastic/elasticsearch/main/README.asciidoc",
+      "category": "搜索与数据基础设施",
+      "summary_zh": "分布式搜索和分析引擎，支持全文检索、向量检索及近实时查询，可用于 RAG、日志、指标和安全数据分析。",
+      "editorial_reason_zh": "适合把传统关键词搜索与向量检索放在同一数据体系中评估。README 的 start-local 面向开发测试，不能直接作为生产部署方案；功能范围也需结合所用发行版与许可核对。"
+    }
+  ]
+}
