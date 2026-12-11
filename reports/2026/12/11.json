@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-11",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-11T09:03:04.799595+08:00",
+  "verified_at": "2026-12-11T09:04:48.888784+08:00",
+  "trending_returned_count": 12,
+  "selection_note": "从本次 Trending 返回的 12 个项目中，按 智能体应用、开发技能、本地推理、界面框架与搜索基础设施等主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "langbot-app/LangBot",
+      "stars": 21761,
+      "daily": 832,
+      "language": "Python",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "metadata": {
+        "full_name": "langbot-app/LangBot",
+        "language": "Python",
+        "stargazers_count": 21763,
+        "default_branch": "master",
+        "archived": false,
+        "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "html_url": "https://github.com/langbot-app/LangBot"
+      },
+      "readme_url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/README.md",
+      "category": "消息平台与工作流",
+      "summary_zh": "把模型、知识库和工具接入飞书、企业微信、Slack、Discord 等聊天渠道，用于团队问答、社区助手和重复任务自动化，提供可视化工作流及 Web 管理界面。",
+      "editorial_reason_zh": "最新 README 按社区、团队和客服场景重新组织说明，并区分官方维护与社区维护的适配器。选型时可先验证实际要用的平台能力和确认后启用的工作流，避免将所有适配器视为同等测试覆盖。"
+    },
+    {
+      "rank": 2,
+      "repo": "magnitudedev/magnitude",
+      "stars": 16487,
+      "daily": 1741,
+      "language": "Rust",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "metadata": {
+        "full_name": "magnitudedev/magnitude",
+        "language": "Rust",
+        "stargazers_count": 16489,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "html_url": "https://github.com/magnitudedev/magnitude"
+      },
+      "readme_url": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/README.md",
+      "category": "本地模型推理",
+      "summary_zh": "将受支持模型的权重分布在 GPU、内存与 SSD 中，通过专家预取和缓存组织本地推理，提供桌面应用、CLI 及兼容 OpenAI 的接口。",
+      "editorial_reason_zh": "适合评估现有电脑能否承担更多模型任务。尤其对稀疏 MoE，存储与内存层次是一条值得关注的路径；实际吞吐仍需结合模型、显存和磁盘测量。"
+    },
+    {
+      "rank": 4,
+      "repo": "forcedotcom/sf-skills",
+      "stars": 1345,
+      "daily": 6,
+      "language": "Python",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "metadata": {
+        "full_name": "forcedotcom/sf-skills",
+        "language": "Python",
+        "stargazers_count": 1345,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "html_url": "https://github.com/forcedotcom/sf-skills"
+      },
+      "readme_url": "https://raw.githubusercontent.com/forcedotcom/sf-skills/main/README.md",
+      "category": "垂直领域智能体技能",
+      "summary_zh": "Salesforce 与社区维护的技能、插件和示例应用集合，覆盖 Apex、SOQL、Flow、Lightning Web Components、对象字段及权限集等开发工作。",
+      "editorial_reason_zh": "展示了如何把平台知识和开发流程组织成可复用的智能体能力。独立技能与完整插件的支持范围不同，文档也明确提示该库仍快速变化，使用时应固定版本并核对客户端兼容性。"
+    },
+    {
+      "rank": 5,
+      "repo": "NousResearch/hermes-agent",
+      "stars": 270231,
+      "daily": 384,
+      "language": "Python",
+      "description": "The agent that grows with you",
+      "metadata": {
+        "full_name": "NousResearch/hermes-agent",
+        "language": "Python",
+        "stargazers_count": 270232,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The agent that grows with you",
+        "html_url": "https://github.com/NousResearch/hermes-agent"
+      },
+      "readme_url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md",
+      "category": "持续使用的智能体",
+      "summary_zh": "Nous Research 的通用智能体，提供终端交互、消息平台网关、定时任务与多种执行后端，并能保存技能和检索历史会话。",
+      "editorial_reason_zh": "适合研究长期任务如何衔接记忆、可复用操作与运行环境。重点可放在技能是否有效复用、任务结果如何验证，以及跨会话信息是否准确，而非只看工具数量。"
+    },
+    {
+      "rank": 6,
+      "repo": "hindsightai/hindsight",
+      "stars": 69668,
+      "daily": 2235,
+      "language": "Python",
+      "description": "Hindsight: Agent Memory That Learns",
+      "metadata": {
+        "full_name": "hindsightai/hindsight",
+        "language": "Python",
+        "stargazers_count": 69668,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Hindsight: Agent Memory That Learns",
+        "html_url": "https://github.com/hindsightai/hindsight"
+      },
+      "readme_url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/README.md",
+      "category": "长期记忆服务",
+      "summary_zh": "为智能体提供独立记忆层，以 retain、recall、reflect 操作保存内容、查找相关经验并形成反思结果，支持客户端和多种应用集成。",
+      "editorial_reason_zh": "可以与应用自身的会话历史分开评估，尤其适用于偏好、事实和经验需要跨会话保留的场景。应同时检查记忆更新、检索准确性及额外模型调用成本。"
+    },
+    {
+      "rank": 8,
+      "repo": "zed-industries/gpui",
+      "stars": 4543,
+      "daily": 948,
+      "language": "Rust",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "metadata": {
+        "full_name": "zed-industries/gpui",
+        "language": "Rust",
+        "stargazers_count": 4543,
+        "default_branch": "main",
+        "archived": false,
+        "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+        "html_url": "https://github.com/zed-industries/gpui"
+      },
+      "readme_url": "https://raw.githubusercontent.com/zed-industries/gpui/main/README.md",
+      "category": "Rust 图形界面",
+      "summary_zh": "来自 Zed 团队的 GPU 加速 Rust UI 框架，以声明式视图和显式状态构建界面，支持桌面平台及 WebAssembly，iOS 支持仍属实验性质。",
+      "editorial_reason_zh": "适合关注原生工具界面、文本交互和高密度数据展示的 Rust 开发者。当前仍处于 1.0 之前，API 可能破坏兼容性，文档也不保证最低 Rust 版本；可先用官方示例验证具体平台。"
+    },
+    {
+      "rank": 9,
+      "repo": "koala73/worldmonitor",
+      "stars": 92280,
+      "daily": 239,
+      "language": "TypeScript",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "metadata": {
+        "full_name": "koala73/worldmonitor",
+        "language": "TypeScript",
+        "stargazers_count": 92280,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "html_url": "https://github.com/koala73/worldmonitor"
+      },
+      "readme_url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/README.md",
+      "category": "多源信息可视化",
+      "summary_zh": "将新闻与多个领域的数据汇集到地图和面板中，提供网页、桌面、终端入口，以及 REST API、SDK 和 MCP 接口，便于浏览或接入自己的工具。",
+      "editorial_reason_zh": "可作为多数据源看板、地图图层和多端交付的工程案例。界面中的 AI 摘要与推导指标仍需回到原始来源核实，信息更新速度和完整性取决于各上游数据源。"
+    },
+    {
+      "rank": 10,
+      "repo": "MiniMax-AI/minimax-code",
+      "stars": 2992,
+      "daily": 201,
+      "language": "TypeScript",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "metadata": {
+        "full_name": "MiniMax-AI/minimax-code",
+        "language": "TypeScript",
+        "stargazers_count": 2992,
+        "default_branch": "main",
+        "archived": false,
+        "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "html_url": "https://github.com/MiniMax-AI/minimax-code"
+      },
+      "readme_url": "https://raw.githubusercontent.com/MiniMax-AI/minimax-code/main/README.md",
+      "category": "编码智能体运行框架",
+      "summary_zh": "提供交互式终端、无界面 CLI、TypeScript/Python SDK 和 ACP 编辑器接口，共用本地智能体运行时，并支持程序化工具调用、上下文整理和 MCP 扩展。",
+      "editorial_reason_zh": "值得观察同一运行时如何服务日常编码、CI 和应用集成。Bunny 多工作线协调器在 README 中标为 Preview；令牌节省等数据属于项目方报告，本期不将其当作独立复现实测。"
+    },
+    {
+      "rank": 11,
+      "repo": "elastic/elasticsearch",
+      "stars": 79429,
+      "daily": 238,
+      "language": "Java",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "metadata": {
+        "full_name": "elastic/elasticsearch",
+        "language": "Java",
+        "stargazers_count": 79429,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Free and Open Source, Distributed, RESTful Search Engine",
+        "html_url": "https://github.com/elastic/elasticsearch"
+      },
+      "readme_url": "https://raw.githubusercontent.com/elastic/elasticsearch/main/README.asciidoc",
+      "category": "搜索与检索基础设施",
+      "summary_zh": "分布式搜索与分析引擎，可处理全文、向量和近实时检索，服务日志、指标、应用搜索和 RAG 等数据工作流。",
+      "editorial_reason_zh": "智能体获取信息仍离不开可维护的索引与检索层。可重点比较查询质量、数据更新和运维成本；README 的本地体验环境仅用于开发测试，功能与许可也应按发行版核对。"
+    },
+    {
+      "rank": 12,
+      "repo": "PurpleDoubleD/locally-uncensored",
+      "stars": 7399,
+      "daily": 1102,
+      "language": "TypeScript",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "metadata": {
+        "full_name": "PurpleDoubleD/locally-uncensored",
+        "language": "TypeScript",
+        "stargazers_count": 7400,
+        "default_branch": "master",
+        "archived": false,
+        "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+        "html_url": "https://github.com/PurpleDoubleD/locally-uncensored"
+      },
+      "readme_url": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/README.md",
+      "category": "本地 AI 应用",
+      "summary_zh": "把聊天、视觉生成、编码与智能体操作整合到统一应用中，能使用已有本地模型引擎，并通过 ComfyUI 组织图像和视频生成流程。",
+      "editorial_reason_zh": "适合希望在同一界面复用模型和项目上下文的用户。评估时应区分本地与可选云端能力，以及仍标为 Beta 的语音和电脑控制功能，并用自己的硬件验证体验。"
+    }
+  ]
+}
