@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-12",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-12T09:05:39.794225+08:00",
+  "verified_at": "2026-12-12T09:08:36.245956+08:00",
+  "trending_returned_count": 15,
+  "selection_note": "从本次 Trending 返回的 15 个项目中，按 安全审计、模型路由、智能体应用、界面框架与跨平台开发等主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 2,
+      "repo": "cloudflare/security-audit-skill",
+      "stars": 85239,
+      "daily": 462,
+      "language": "JavaScript",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "metadata": {
+        "full_name": "cloudflare/security-audit-skill",
+        "language": "JavaScript",
+        "stargazers_count": 85239,
+        "default_branch": "main",
+        "archived": false,
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "html_url": "https://github.com/cloudflare/security-audit-skill"
+      },
+      "readme_url": "https://raw.githubusercontent.com/cloudflare/security-audit-skill/main/README.md",
+      "category": "代码安全审计",
+      "summary_zh": "面向编码智能体的审计技能，提供全库审计、基于基线的变更审查和更深入的多阶段验证流程，输出结构化发现、报告及 SARIF 等结果。",
+      "editorial_reason_zh": "可用于研究如何把安全发现与复核证据分开管理，并通过基线追踪已有问题。默认审计只读代码、不执行项目；扫描线索不等于已证实漏洞，复现和独立验证属于后续流程。"
+    },
+    {
+      "rank": 3,
+      "repo": "langbot-app/LangBot",
+      "stars": 23059,
+      "daily": 1556,
+      "language": "Python",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "metadata": {
+        "full_name": "langbot-app/LangBot",
+        "language": "Python",
+        "stargazers_count": 23059,
+        "default_branch": "master",
+        "archived": false,
+        "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "html_url": "https://github.com/langbot-app/LangBot"
+      },
+      "readme_url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/README.md",
+      "category": "消息平台与工作流",
+      "summary_zh": "把模型、知识库和工具接入飞书、企业微信、Slack、Discord 等聊天渠道，用于团队问答、社区助手和重复任务自动化，提供可视化工作流及 Web 管理界面。",
+      "editorial_reason_zh": "适合把团队已有的聊天入口变成任务入口，减少在多个工具之间切换。官方与社区维护的适配器覆盖不同，落地时可先验证目标平台、知识库检索和确认后启用的工作流。"
+    },
+    {
+      "rank": 4,
+      "repo": "koala73/worldmonitor",
+      "stars": 92937,
+      "daily": 675,
+      "language": "TypeScript",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "metadata": {
+        "full_name": "koala73/worldmonitor",
+        "language": "TypeScript",
+        "stargazers_count": 92937,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "html_url": "https://github.com/koala73/worldmonitor"
+      },
+      "readme_url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/README.md",
+      "category": "多源信息可视化",
+      "summary_zh": "将新闻与多个领域的数据汇集到地图和面板中，提供网页、桌面、终端入口，以及 REST API、SDK 和 MCP 接口，便于浏览或接入自己的工具。",
+      "editorial_reason_zh": "可作为多数据源看板、地图图层和多端交付的工程案例。界面中的 AI 摘要与推导指标仍需回到原始来源核实，信息更新速度和完整性取决于各上游数据源。"
+    },
+    {
+      "rank": 6,
+      "repo": "hindsightai/hindsight",
+      "stars": 70821,
+      "daily": 1279,
+      "language": "Python",
+      "description": "Hindsight: Agent Memory That Learns",
+      "metadata": {
+        "full_name": "hindsightai/hindsight",
+        "language": "Python",
+        "stargazers_count": 70821,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Hindsight: Agent Memory That Learns",
+        "html_url": "https://github.com/hindsightai/hindsight"
+      },
+      "readme_url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/README.md",
+      "category": "长期记忆服务",
+      "summary_zh": "为智能体提供独立记忆层，以 retain、recall、reflect 操作保存内容、查找相关经验并形成反思结果，支持客户端和多种应用集成。",
+      "editorial_reason_zh": "可以与应用自身的会话历史分开评估，尤其适用于偏好、事实和经验需要跨会话保留的场景。应同时检查记忆更新、检索准确性及额外模型调用成本。"
+    },
+    {
+      "rank": 7,
+      "repo": "forcedotcom/sf-skills",
+      "stars": 1512,
+      "daily": 213,
+      "language": "Python",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "metadata": {
+        "full_name": "forcedotcom/sf-skills",
+        "language": "Python",
+        "stargazers_count": 1512,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "html_url": "https://github.com/forcedotcom/sf-skills"
+      },
+      "readme_url": "https://raw.githubusercontent.com/forcedotcom/sf-skills/main/README.md",
+      "category": "垂直领域智能体技能",
+      "summary_zh": "Salesforce 与社区维护的技能、插件和示例应用集合，覆盖 Apex、SOQL、Flow、Lightning Web Components、对象字段及权限集等开发工作。",
+      "editorial_reason_zh": "展示了如何把平台知识和开发流程组织成可复用的智能体能力。独立技能与完整插件的支持范围不同，文档也明确提示该库仍快速变化，使用时应固定版本并核对客户端兼容性。"
+    },
+    {
+      "rank": 8,
+      "repo": "MiniMax-AI/minimax-code",
+      "stars": 3336,
+      "daily": 413,
+      "language": "TypeScript",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "metadata": {
+        "full_name": "MiniMax-AI/minimax-code",
+        "language": "TypeScript",
+        "stargazers_count": 3336,
+        "default_branch": "main",
+        "archived": false,
+        "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "html_url": "https://github.com/MiniMax-AI/minimax-code"
+      },
+      "readme_url": "https://raw.githubusercontent.com/MiniMax-AI/minimax-code/main/README.md",
+      "category": "编码智能体运行框架",
+      "summary_zh": "提供交互式终端、无界面 CLI、TypeScript/Python SDK 和 ACP 编辑器接口，共用本地智能体运行时，并支持程序化工具调用、上下文整理和 MCP 扩展。",
+      "editorial_reason_zh": "值得观察同一运行时如何服务日常编码、CI 和应用集成。Bunny 多工作线协调器在 README 中标为 Preview；令牌节省等数据属于项目方报告，本期不将其当作独立复现实测。"
+    },
+    {
+      "rank": 9,
+      "repo": "MervinPraison/PraisonAI",
+      "stars": 10046,
+      "daily": 24,
+      "language": "Python",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "metadata": {
+        "full_name": "MervinPraison/PraisonAI",
+        "language": "Python",
+        "stargazers_count": 10046,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+        "html_url": "https://github.com/MervinPraison/PraisonAI"
+      },
+      "readme_url": "https://raw.githubusercontent.com/MervinPraison/PraisonAI/main/README.md",
+      "category": "本地智能体框架",
+      "summary_zh": "Python 智能体框架，组合团队协作、工作流、记忆与工具，并提供机器人网关、终端编码和 MCP 等扩展，可选择本地模型运行。",
+      "editorial_reason_zh": "适合先用小型本地工作流评估数据流向和任务可控性。安装并下载模型后，采用本地模型的相应流程可以离线运行；远程模型和在线工具仍依赖网络，面向受监管团队的 Private AI 方案则标为早期访问。"
+    },
+    {
+      "rank": 11,
+      "repo": "weave-os/router",
+      "stars": 6030,
+      "daily": 33,
+      "language": "Go",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "metadata": {
+        "full_name": "weave-os/router",
+        "language": "Go",
+        "stargazers_count": 6030,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+        "html_url": "https://github.com/weave-os/router"
+      },
+      "readme_url": "https://raw.githubusercontent.com/weave-os/router/main/README.md",
+      "category": "多模型路由",
+      "summary_zh": "兼容 OpenAI、Anthropic 和 Gemini 接口的模型路由代理，根据请求和策略选择模型，支持流式输出、工具调用及视觉请求，可使用托管服务或自行部署。",
+      "editorial_reason_zh": "把模型选择下沉到接口层，便于按实际任务比较质量与成本。自行部署也会把请求送往配置的模型服务，HMM 默认还调用外部嵌入接口；开发环境的占位分类器与真实 HMM 路径应分开验证。"
+    },
+    {
+      "rank": 14,
+      "repo": "zed-industries/gpui",
+      "stars": 5410,
+      "daily": 1080,
+      "language": "Rust",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "metadata": {
+        "full_name": "zed-industries/gpui",
+        "language": "Rust",
+        "stargazers_count": 5410,
+        "default_branch": "main",
+        "archived": false,
+        "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+        "html_url": "https://github.com/zed-industries/gpui"
+      },
+      "readme_url": "https://raw.githubusercontent.com/zed-industries/gpui/main/README.md",
+      "category": "Rust 图形界面",
+      "summary_zh": "来自 Zed 团队的 GPU 加速 Rust UI 框架，以声明式视图和显式状态构建界面，支持桌面平台及 WebAssembly，iOS 支持仍属实验性质。",
+      "editorial_reason_zh": "适合探索 Rust 原生工具界面与高密度数据展示。当前文档将部分 Windows 依赖补丁明确限定在 0.3.0 及更早版本，说明配置应匹配实际版本；框架尚未达到 1.0，仍需关注 API 和 Rust 工具链变化。"
+    },
+    {
+      "rank": 15,
+      "repo": "xtool-org/xtool",
+      "stars": 17487,
+      "daily": 530,
+      "language": "Swift",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "metadata": {
+        "full_name": "xtool-org/xtool",
+        "language": "Swift",
+        "stargazers_count": 17487,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+        "html_url": "https://github.com/xtool-org/xtool"
+      },
+      "readme_url": "https://raw.githubusercontent.com/xtool-org/xtool/main/README.md",
+      "category": "跨平台 Swift 开发",
+      "summary_zh": "以 SwiftPM 组织 iOS 应用的构建、签名和安装，支持 Linux、WSL 与 macOS，并提供访问 Apple Developer Services 的 Swift 库。",
+      "editorial_reason_zh": "为 Linux 开发环境和 CI 接入 iOS 构建提供了可研究的路径。热重载、Xcode 项目构建等 2.0 能力目前标为 beta；应按目标平台验证 SDK、签名和依赖条件，不能将其视为所有 Xcode 功能的等价替代。"
+    }
+  ]
+}
