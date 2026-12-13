@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-13",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-13T08:59:23.592156+08:00",
+  "verified_at": "2026-12-13T09:06:33.754731+08:00",
+  "trending_returned_count": 12,
+  "selection_note": "从本次 Trending 返回的 12 个项目中，按 安全审计、智能体应用、代码审查、图形界面与领域计算工具等主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 2,
+      "repo": "zed-industries/gpui",
+      "stars": 6010,
+      "daily": 649,
+      "language": "Rust",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "metadata": {
+        "full_name": "zed-industries/gpui",
+        "language": "Rust",
+        "stargazers_count": 6010,
+        "default_branch": "main",
+        "archived": false,
+        "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+        "html_url": "https://github.com/zed-industries/gpui",
+        "readme_url": "https://raw.githubusercontent.com/zed-industries/gpui/main/README.md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/zed-industries/gpui/main/README.md",
+      "category": "Rust 图形界面",
+      "summary_zh": "Zed 团队的 GPU 加速 Rust UI 框架，结合即时与保留模式组织界面，支持桌面平台及 WebAssembly，iOS 支持仍属实验性质。",
+      "editorial_reason_zh": "适合研究文本编辑器和复杂工具的界面架构。框架尚未达到 1.0，API 与 Rust 工具链要求仍会变化；选择依赖补丁时应对应具体版本，先验证目标平台的官方示例。"
+    },
+    {
+      "rank": 3,
+      "repo": "langbot-app/LangBot",
+      "stars": 23910,
+      "daily": 927,
+      "language": "Python",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "metadata": {
+        "full_name": "langbot-app/LangBot",
+        "language": "Python",
+        "stargazers_count": 23910,
+        "default_branch": "master",
+        "archived": false,
+        "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "html_url": "https://github.com/langbot-app/LangBot",
+        "readme_url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/README.md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/README.md",
+      "category": "聊天渠道与智能体",
+      "summary_zh": "把模型、知识库、工具和工作流接入团队或社区的聊天平台，提供可视化配置、插件和多平台适配，用于问答、客服及日常任务自动化。",
+      "editorial_reason_zh": "当前 README 的社区维护适配器列表已加入 WhatsApp Business Cloud API，并新增土耳其语文档入口。平台接入范围继续扩展，但官方与社区适配器的维护和媒体能力需要分别核对。"
+    },
+    {
+      "rank": 4,
+      "repo": "BaaRai/ARTEX",
+      "stars": 39231,
+      "daily": 1090,
+      "language": "Go",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "metadata": {
+        "full_name": "BaaRai/ARTEX",
+        "language": "Go",
+        "stargazers_count": 39235,
+        "default_branch": "main",
+        "archived": false,
+        "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+        "html_url": "https://github.com/BaaRai/ARTEX",
+        "readme_url": "https://raw.githubusercontent.com/BaaRai/ARTEX/main/README.md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/BaaRai/ARTEX/main/README.md",
+      "category": "授权安全测试平台",
+      "summary_zh": "可自托管的模型驱动渗透测试平台，通过规划器和执行器组织任务，以资产图和探索图关联测试进展，并把发现与捕获的请求、响应证据连接起来。",
+      "editorial_reason_zh": "适合关注授权测试如何形成可复核的证据链和复测记录。范围规则、人工审批与任务预算是其工作流的重要部分；项目描述的验证能力仍需在自己的测试环境中检验。"
+    },
+    {
+      "rank": 5,
+      "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "stars": 2194,
+      "daily": 108,
+      "language": "Lua",
+      "description": "",
+      "metadata": {
+        "full_name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "language": "Lua",
+        "stargazers_count": 2194,
+        "default_branch": "dev",
+        "archived": false,
+        "description": null,
+        "html_url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "readme_url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/README.md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/PathOfBuildingCommunity/PathOfBuilding-PoE2/dev/README.md",
+      "category": "游戏构筑与计算",
+      "summary_zh": "《流放之路 2》的社区离线构筑规划器，整合天赋树、技能、装备和攻防计算，可导入角色资料、查看计算明细并通过分享码交换构筑。",
+      "editorial_reason_zh": "它展示了复杂领域规则如何转化为可解释的交互计算工具。文档区分已支持与未支持的词缀，使用时应核对当前游戏版本及计算覆盖范围，不能把规划值直接当作所有实战表现。"
+    },
+    {
+      "rank": 6,
+      "repo": "cloudflare/security-audit-skill",
+      "stars": 86308,
+      "daily": 1416,
+      "language": "JavaScript",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "metadata": {
+        "full_name": "cloudflare/security-audit-skill",
+        "language": "JavaScript",
+        "stargazers_count": 86308,
+        "default_branch": "main",
+        "archived": false,
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "html_url": "https://github.com/cloudflare/security-audit-skill",
+        "readme_url": "https://raw.githubusercontent.com/cloudflare/security-audit-skill/main/README.md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/cloudflare/security-audit-skill/main/README.md",
+      "category": "代码审计技能",
+      "summary_zh": "面向编码智能体的安全审计技能，支持全库审查、与基线比较的变更审查以及多阶段复核，产出结构化发现、报告与 SARIF 等结果。",
+      "editorial_reason_zh": "适合研究增量审计如何避免重复报告旧问题，以及发现如何经过独立核查。默认审计只读代码、不运行项目，候选线索与通过复现验证的问题应分别理解。"
+    },
+    {
+      "rank": 7,
+      "repo": "koala73/worldmonitor",
+      "stars": 93533,
+      "daily": 607,
+      "language": "TypeScript",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "metadata": {
+        "full_name": "koala73/worldmonitor",
+        "language": "TypeScript",
+        "stargazers_count": 93533,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "html_url": "https://github.com/koala73/worldmonitor",
+        "readme_url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/README.md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/README.md",
+      "category": "多源信息看板",
+      "summary_zh": "把新闻与多个领域的数据组织成地图和信息面板，并提供网页、桌面、终端及 API、SDK、MCP 等入口，便于浏览和应用集成。",
+      "editorial_reason_zh": "可作为多源数据组织、地图图层和多端交付的工程案例。AI 摘要和推导指标应回到原始来源核对，数据覆盖与更新速度也受上游服务限制。"
+    },
+    {
+      "rank": 8,
+      "repo": "CopilotKit/OpenBot",
+      "stars": 15529,
+      "daily": 229,
+      "language": "TypeScript",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "metadata": {
+        "full_name": "CopilotKit/OpenBot",
+        "language": "TypeScript",
+        "stargazers_count": 15529,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+        "html_url": "https://github.com/CopilotKit/OpenBot",
+        "readme_url": "https://raw.githubusercontent.com/CopilotKit/OpenBot/main/README.md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/CopilotKit/OpenBot/main/README.md",
+      "category": "智能体工作空间",
+      "summary_zh": "模块化的 AI 工作空间，允许通过 AG-UI 接入既有智能体，通过 MCP 连接工具，并把交互结果、电脑操作视图和审批放进统一界面。",
+      "editorial_reason_zh": "应用模板采用 MIT 许可，但记忆和治理等依赖的 CopilotKit Intelligence 单独授权，个人本地、评估与生产部署条件不同。值得比较统一交互入口带来的便利，以及完整系统的部署和授权成本。"
+    },
+    {
+      "rank": 9,
+      "repo": "NousResearch/hermes-agent",
+      "stars": 271137,
+      "daily": 342,
+      "language": "Python",
+      "description": "The agent that grows with you",
+      "metadata": {
+        "full_name": "NousResearch/hermes-agent",
+        "language": "Python",
+        "stargazers_count": 271138,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The agent that grows with you",
+        "html_url": "https://github.com/NousResearch/hermes-agent",
+        "readme_url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md",
+      "category": "持续运行的个人智能体",
+      "summary_zh": "Nous Research 的智能体工具，组合终端、消息平台网关、定时任务与多个执行后端，支持保存可复用技能并检索过去的会话。",
+      "editorial_reason_zh": "适合评估任务如何跨会话和运行环境延续。文档还列出原生 Windows 与 Android Termux 的安装路径；实际选型可重点验证技能复用、历史信息准确性及目标环境的工具兼容性。"
+    },
+    {
+      "rank": 10,
+      "repo": "DietrichGebert/ponytail",
+      "stars": 210624,
+      "daily": 1109,
+      "language": "JavaScript",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "metadata": {
+        "full_name": "DietrichGebert/ponytail",
+        "language": "JavaScript",
+        "stargazers_count": 210625,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "html_url": "https://github.com/DietrichGebert/ponytail",
+        "readme_url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/README.md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/README.md",
+      "category": "编码与审查技能",
+      "summary_zh": "围绕复用已有代码和减少无关实现的编码技能，提供变更审查、全库审计和任务到 PR 的流程；审查同时关注缺陷、测试、性能与影响范围。",
+      "editorial_reason_zh": "值得关注它把简化实现与保留必要验证结合的方式。当前文档描述的任务到 PR 流程保留人工合并环节；代码量、时间和费用改善数字属于项目自报基准，不是本期独立测试结果。"
+    },
+    {
+      "rank": 11,
+      "repo": "weave-os/router",
+      "stars": 6301,
+      "daily": 293,
+      "language": "Go",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "metadata": {
+        "full_name": "weave-os/router",
+        "language": "Go",
+        "stargazers_count": 6301,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+        "html_url": "https://github.com/weave-os/router",
+        "readme_url": "https://raw.githubusercontent.com/weave-os/router/main/README.md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/weave-os/router/main/README.md",
+      "category": "多模型路由",
+      "summary_zh": "兼容 OpenAI、Anthropic 与 Gemini 接口的模型代理，按请求和策略选择模型，支持流式输出、工具调用和视觉请求，可自行部署或使用托管服务。",
+      "editorial_reason_zh": "适合把模型选择与应用业务逻辑分开评估。应使用自己的任务验证质量与费用，注意开发环境的占位分类器与真实 HMM 不同；自托管仍可能调用外部模型及嵌入服务。"
+    }
+  ]
+}
