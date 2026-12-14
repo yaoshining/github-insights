@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-14",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-14T08:58:36.842505+08:00",
+  "verified_at": "2026-12-14T09:00:35.753909+08:00",
+  "trending_returned_count": 12,
+  "selection_note": "从本次 Trending 返回的 12 个项目中，按代码审查、安全测试、本地模型、智能体与业务应用等主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 2,
+      "repo": "DietrichGebert/ponytail",
+      "stars": 211964,
+      "daily": 1316,
+      "language": "JavaScript",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "metadata": {
+        "full_name": "DietrichGebert/ponytail",
+        "language": "JavaScript",
+        "stargazers_count": 211964,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "html_url": "https://github.com/DietrichGebert/ponytail",
+        "readme_url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/README.md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/DietrichGebert/ponytail/main/README.md",
+      "category": "编码与审查技能",
+      "summary_zh": "引导编码智能体优先复用已有代码、标准库和平台能力，并提供变更审查、全库审计等工作流，减少与任务无关的实现。",
+      "editorial_reason_zh": "关注点是减少维护负担，同时保留验证、错误处理和必要测试。项目展示的代码量与费用改善来自自身基准，是否适合现有仓库仍需结合真实任务评估。"
+    },
+    {
+      "rank": 3,
+      "repo": "cloudflare/security-audit-skill",
+      "stars": 87037,
+      "daily": 820,
+      "language": "JavaScript",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "metadata": {
+        "full_name": "cloudflare/security-audit-skill",
+        "language": "JavaScript",
+        "stargazers_count": 87037,
+        "default_branch": "main",
+        "archived": false,
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "html_url": "https://github.com/cloudflare/security-audit-skill",
+        "readme_url": "https://raw.githubusercontent.com/cloudflare/security-audit-skill/main/README.md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/cloudflare/security-audit-skill/main/README.md",
+      "category": "代码安全审计",
+      "summary_zh": "把全库审计、基于基线的变更审查和更深入的多阶段复核组织成编码智能体技能，输出报告、结构化发现与 SARIF。",
+      "editorial_reason_zh": "可以观察审计基线如何衔接持续集成，以及旧问题如何避免被重复报告。默认审计只读代码、不执行项目，发现仍是待确认的线索；更深入的流程才包含沙箱复现。"
+    },
+    {
+      "rank": 5,
+      "repo": "koala73/worldmonitor",
+      "stars": 94170,
+      "daily": 604,
+      "language": "TypeScript",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "metadata": {
+        "full_name": "koala73/worldmonitor",
+        "language": "TypeScript",
+        "stargazers_count": 94170,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "html_url": "https://github.com/koala73/worldmonitor",
+        "readme_url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/README.md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/README.md",
+      "category": "多源信息看板",
+      "summary_zh": "将新闻、基础设施与多个领域的信息汇集到地图和面板，并提供网页、桌面、终端及 API、SDK 等入口，便于查看和应用集成。",
+      "editorial_reason_zh": "可借鉴其多源数据组织和多端呈现方式。看板和 AI 摘要的价值仍依赖原始数据质量，信息时效、覆盖和推导指标应按来源分别核实。"
+    },
+    {
+      "rank": 6,
+      "repo": "KeygraphHQ/shannon",
+      "stars": 53404,
+      "daily": 83,
+      "language": "TypeScript",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "metadata": {
+        "full_name": "KeygraphHQ/shannon",
+        "language": "TypeScript",
+        "stargazers_count": 53404,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "html_url": "https://github.com/KeygraphHQ/shannon",
+        "readme_url": "https://raw.githubusercontent.com/KeygraphHQ/shannon/main/README.md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/KeygraphHQ/shannon/main/README.md",
+      "category": "授权应用安全测试",
+      "summary_zh": "结合源代码分析与运行中应用验证的安全测试智能体，面向 Web 应用和 API，组织分析、验证与报告，并以可复现的证明作为报告条件。",
+      "editorial_reason_zh": "适合研究安全测试如何进入发布流程。当前文档强调 Git worktree、运行限制和模型服务访问检查；它会主动执行测试，应在获授权的非生产环境使用，不能将一次扫描当作完整安全结论。"
+    },
+    {
+      "rank": 7,
+      "repo": "AlexsJones/llmfit",
+      "stars": 40193,
+      "daily": 202,
+      "language": "Rust",
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "metadata": {
+        "full_name": "AlexsJones/llmfit",
+        "language": "Rust",
+        "stargazers_count": 40193,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "html_url": "https://github.com/AlexsJones/llmfit",
+        "readme_url": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/README.md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/README.md",
+      "category": "本地模型与硬件选型",
+      "summary_zh": "检测 CPU、内存、GPU 和显存，按模型规模、量化格式和上下文估算适配情况，提供终端、网页及 API，并支持用本机基准测量补充性能估算。",
+      "editorial_reason_zh": "让模型选择从参数量比较进一步落到硬件约束。文档还提供集群规划，但 Ray 集群部分标为 Preview 且注明仅用模拟仪表板测试；应区分估算、社区测量和自己机器上的结果。"
+    },
+    {
+      "rank": 8,
+      "repo": "NousResearch/hermes-agent",
+      "stars": 271666,
+      "daily": 576,
+      "language": "Python",
+      "description": "The agent that grows with you",
+      "metadata": {
+        "full_name": "NousResearch/hermes-agent",
+        "language": "Python",
+        "stargazers_count": 271666,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The agent that grows with you",
+        "html_url": "https://github.com/NousResearch/hermes-agent",
+        "readme_url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md",
+      "category": "持续运行的智能体",
+      "summary_zh": "组合终端交互、消息平台网关、定时任务和多种执行后端，能保存可复用技能、整理记忆并检索过去的会话。",
+      "editorial_reason_zh": "适合评估长期任务怎样延续上下文和复用操作经验。重点可放在历史信息是否准确、任务结果如何验收，以及选定执行环境中的工具能否稳定工作。"
+    },
+    {
+      "rank": 9,
+      "repo": "shiyu-coder/Kronos",
+      "stars": 49067,
+      "daily": 67,
+      "language": "Python",
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "metadata": {
+        "full_name": "shiyu-coder/Kronos",
+        "language": "Python",
+        "stargazers_count": 49067,
+        "default_branch": "master",
+        "archived": false,
+        "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+        "html_url": "https://github.com/shiyu-coder/Kronos",
+        "readme_url": "https://raw.githubusercontent.com/shiyu-coder/Kronos/master/README.md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/shiyu-coder/Kronos/master/README.md",
+      "category": "金融时序研究模型",
+      "summary_zh": "面向 K 线序列的模型家族，将多维行情数据离散化为分层标记，再用自回归 Transformer 建模；仓库提供预测接口、部分预训练模型和微调脚本。",
+      "editorial_reason_zh": "值得从时序表示学习和领域模型角度研究。当前模型表区分已开放的 mini、small、base 与未开放的 large；研究或回测表现不能直接推导为未来收益，评估还需检查数据泄漏和样本外表现。"
+    },
+    {
+      "rank": 10,
+      "repo": "MervinPraison/PraisonAI",
+      "stars": 10286,
+      "daily": 31,
+      "language": "Python",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "metadata": {
+        "full_name": "MervinPraison/PraisonAI",
+        "language": "Python",
+        "stargazers_count": 10286,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+        "html_url": "https://github.com/MervinPraison/PraisonAI",
+        "readme_url": "https://raw.githubusercontent.com/MervinPraison/PraisonAI/main/README.md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/MervinPraison/PraisonAI/main/README.md",
+      "category": "本地智能体框架",
+      "summary_zh": "Python 智能体框架，组合团队、工作流、记忆和工具，并扩展到消息机器人、终端编码、MCP 及训练，允许采用本地或远程模型。",
+      "editorial_reason_zh": "适合从小型工作流评估本地模型的任务质量和数据流向。安装并下载模型后的相应本地流程可离线运行，在线工具和云模型仍需网络；Private AI 方案在文档中标为早期访问。"
+    },
+    {
+      "rank": 11,
+      "repo": "antoniaci/blackbird",
+      "stars": 10866,
+      "daily": 67,
+      "language": "Python",
+      "description": "An OSINT tool to search for accounts by username and email in social networks.",
+      "metadata": {
+        "full_name": "antoniaci/blackbird",
+        "language": "Python",
+        "stargazers_count": 10866,
+        "default_branch": "main",
+        "archived": false,
+        "description": "An OSINT tool to search for accounts by username and email in social networks.",
+        "html_url": "https://github.com/antoniaci/blackbird",
+        "readme_url": "https://raw.githubusercontent.com/antoniaci/blackbird/main/README.md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/antoniaci/blackbird/main/README.md",
+      "category": "公开信息检索工具",
+      "summary_zh": "基于用户名或邮箱检索公开平台记录的命令行工具，集成社区维护的站点数据，并支持筛选和 PDF、CSV 导出，可用于经授权的公开暴露面检查。",
+      "editorial_reason_zh": "可关注跨站点检测规则和误报处理方法。相同用户名并不能证明属于同一人，自动分析也不能替代来源核对；更适合在明确授权范围内检查自己的公开账号足迹。"
+    },
+    {
+      "rank": 12,
+      "repo": "abhinavxd/libredesk",
+      "stars": 4205,
+      "daily": 134,
+      "language": "Go",
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "metadata": {
+        "full_name": "abhinavxd/libredesk",
+        "language": "Go",
+        "stargazers_count": 4205,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+        "html_url": "https://github.com/abhinavxd/libredesk",
+        "readme_url": "https://raw.githubusercontent.com/abhinavxd/libredesk/main/README.md"
+      },
+      "readme_url": "https://raw.githubusercontent.com/abhinavxd/libredesk/main/README.md",
+      "category": "自托管客服工作台",
+      "summary_zh": "整合邮件、在线聊天和 WhatsApp 的共享收件箱，提供知识库、AI 助手、回复辅助、自动分派、SLA 与统计功能，后端采用 Go，前端采用 Vue。",
+      "editorial_reason_zh": "展示 AI 如何融入已有客服流程，并在需要时交还人工。单二进制交付有利于部署，但完整服务仍涉及 PostgreSQL、Redis 等配套组件，应连同备份、权限和知识库质量一起评估。"
+    }
+  ]
+}
