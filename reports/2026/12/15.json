@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-15",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-15T08:55:59.872729+08:00",
+  "verified_at": "2026-12-15T08:58:22.124796+08:00",
+  "trending_returned_count": 13,
+  "selection_note": "从本次 Trending 返回的 13 个项目中，按视频制作、智能体、本地模型、开发资料与桌面应用等主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "heygen-com/hyperframes",
+      "language": "TypeScript",
+      "stars": 104196,
+      "daily": 1514,
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "metadata": {
+        "full_name": "heygen-com/hyperframes",
+        "language": "TypeScript",
+        "stargazers_count": 104200,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "html_url": "https://github.com/heygen-com/hyperframes",
+        "readme_url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/README.md"
+      },
+      "readme_url": "https://github.com/heygen-com/hyperframes/blob/main/README.md",
+      "category": "可编程视频制作",
+      "summary_zh": "将 HTML、CSS、JavaScript、媒体素材与可定位时间的动画渲染为 MP4，提供本地 CLI、编码智能体技能，以及网页和桌面 Studio 入口，可从现有素材制作可继续编辑的视频项目。",
+      "editorial_reason_zh": "适合关注前端技术如何用于视频模板、字幕和产品演示。开源渲染框架采用 Apache 2.0；Studio 的账户、额度和模型服务属于另一层使用条件，不能把框架开源理解为所有云端能力无限免费。"
+    },
+    {
+      "rank": 2,
+      "repo": "mksglu/context-mode",
+      "language": "JavaScript",
+      "stars": 40323,
+      "daily": 1527,
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "metadata": {
+        "full_name": "mksglu/context-mode",
+        "language": "JavaScript",
+        "stargazers_count": 40324,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "html_url": "https://github.com/mksglu/context-mode",
+        "readme_url": "https://raw.githubusercontent.com/mksglu/context-mode/main/README.md"
+      },
+      "readme_url": "https://github.com/mksglu/context-mode/blob/main/README.md",
+      "category": "智能体上下文管理",
+      "summary_zh": "把工具完整输出保留在本机沙箱与 SQLite 索引中，再按搜索需求向编码智能体返回片段，减少长日志和大文件直接占用上下文；支持 Codex、Claude Code 等多种工具。",
+      "editorial_reason_zh": "可借鉴先索引、再检索的工作方式，并检查压缩后是否仍能找到关键证据。需注意它明确采用 ELv2 的 source-available 许可；本地插件与单独收费的 Gateway 服务也应区分，文档中的节省比例来自项目自身基准。"
+    },
+    {
+      "rank": 3,
+      "repo": "abhinavxd/libredesk",
+      "language": "Go",
+      "stars": 4967,
+      "daily": 768,
+      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+      "metadata": {
+        "full_name": "abhinavxd/libredesk",
+        "language": "Go",
+        "stargazers_count": 4967,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+        "html_url": "https://github.com/abhinavxd/libredesk",
+        "readme_url": "https://raw.githubusercontent.com/abhinavxd/libredesk/main/README.md"
+      },
+      "readme_url": "https://github.com/abhinavxd/libredesk/blob/main/README.md",
+      "category": "自托管客服工作台",
+      "summary_zh": "以共享收件箱处理邮件、网页聊天与 WhatsApp，结合知识库问答、回复草稿、对话摘要、规则分配和服务时限管理，将客服沟通与团队工作流放在一起。",
+      "editorial_reason_zh": "值得评估 AI 回答如何交接人工、知识库如何维护，以及权限和日志是否覆盖团队需要。应用以单个二进制分发，但部署仍涉及 Postgres、Redis 和渠道配置，不能只按一个可执行文件估计运维成本。"
+    },
+    {
+      "rank": 4,
+      "repo": "horizon-rust/horizon",
+      "language": "Rust",
+      "stars": 12904,
+      "daily": 85,
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "metadata": {
+        "full_name": "horizon-rust/horizon",
+        "language": "Rust",
+        "stargazers_count": 12908,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "html_url": "https://github.com/horizon-rust/horizon",
+        "readme_url": "https://raw.githubusercontent.com/horizon-rust/horizon/main/README.md"
+      },
+      "readme_url": "https://github.com/horizon-rust/horizon/blob/main/README.md",
+      "category": "Rust 游戏与服务端",
+      "summary_zh": "以 Rust 重写 Minecraft Java Edition 的客户端与服务端，文档描述了既有存档和服务器兼容、自有模组系统、控制器与图形功能，并提供跨平台启动器。",
+      "editorial_reason_zh": "可从原生渲染、游戏协议兼容和模组接口角度研究。项目要求用户拥有 Minecraft Java Edition，不附带原游戏文件；官方展示的性能提升基于指定机器和测试配置，自己的存档、模组与设备仍需验证。"
+    },
+    {
+      "rank": 5,
+      "repo": "openai/skills",
+      "language": "Python",
+      "stars": 29856,
+      "daily": 95,
+      "description": "Skills Catalog for Codex",
+      "metadata": {
+        "full_name": "openai/skills",
+        "language": "Python",
+        "stargazers_count": 29856,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Skills Catalog for Codex",
+        "html_url": "https://github.com/openai/skills",
+        "readme_url": "https://raw.githubusercontent.com/openai/skills/main/README.md"
+      },
+      "readme_url": "https://github.com/openai/skills/blob/main/README.md",
+      "category": "技能目录迁移提醒",
+      "summary_zh": "这个曾用于分发 Codex 技能的目录，将指令、脚本和资源按任务打包。当前 README 顶部已明确标为弃用，并引导读者转向 openai/plugins 获取现行技能与插件示例。",
+      "editorial_reason_zh": "今天入榜的价值在于提醒维护者检查依赖文档是否过时。新建集成应先阅读 README 指向的新仓库与插件构建指南；仓库仍能访问、仍有星标增长，并不代表旧安装说明继续是推荐入口。"
+    },
+    {
+      "rank": 8,
+      "repo": "AlexsJones/llmfit",
+      "language": "Rust",
+      "stars": 40754,
+      "daily": 547,
+      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+      "metadata": {
+        "full_name": "AlexsJones/llmfit",
+        "language": "Rust",
+        "stargazers_count": 40754,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "html_url": "https://github.com/AlexsJones/llmfit",
+        "readme_url": "https://raw.githubusercontent.com/AlexsJones/llmfit/main/README.md"
+      },
+      "readme_url": "https://github.com/AlexsJones/llmfit/blob/main/README.md",
+      "category": "模型与硬件适配",
+      "summary_zh": "检测 CPU、内存、GPU 与显存，结合量化格式和上下文长度估算模型适配程度，提供终端、网页和 API，并支持本机基准测量及集群部署规划。",
+      "editorial_reason_zh": "适合在下载大模型前缩小候选范围，再用本机测量校正速度估算。当前文档还强调模型副本和多模型如何放入空闲 GPU；推荐结果应区分理论估算、社区测量与本机实际表现。"
+    },
+    {
+      "rank": 10,
+      "repo": "NousResearch/hermes-agent",
+      "language": "Python",
+      "stars": 272301,
+      "daily": 671,
+      "description": "The agent that grows with you",
+      "metadata": {
+        "full_name": "NousResearch/hermes-agent",
+        "language": "Python",
+        "stargazers_count": 272301,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The agent that grows with you",
+        "html_url": "https://github.com/NousResearch/hermes-agent",
+        "readme_url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md"
+      },
+      "readme_url": "https://github.com/NousResearch/hermes-agent/blob/main/README.md",
+      "category": "长期任务智能体",
+      "summary_zh": "将终端界面、多聊天渠道网关、记忆、技能积累和定时任务组合在一起，可连接多种模型服务，并选择本地、容器或远程等执行环境。",
+      "editorial_reason_zh": "适合观察跨会话任务如何延续，以及重复操作如何沉淀为可复用技能。评估时可用固定任务检查记忆准确性、调度结果和失败恢复；具备自我改进流程并不等于每次执行都会自动变得更可靠。"
+    },
+    {
+      "rank": 11,
+      "repo": "qbittorrent/qBittorrent",
+      "language": "C++",
+      "stars": 42601,
+      "daily": 45,
+      "description": "qBittorrent BitTorrent client",
+      "metadata": {
+        "full_name": "qbittorrent/qBittorrent",
+        "language": "C++",
+        "stargazers_count": 42602,
+        "default_branch": "master",
+        "archived": false,
+        "description": "qBittorrent BitTorrent client",
+        "html_url": "https://github.com/qbittorrent/qBittorrent",
+        "readme_url": "https://raw.githubusercontent.com/qbittorrent/qBittorrent/master/README.md"
+      },
+      "readme_url": "https://github.com/qbittorrent/qBittorrent/blob/master/README.md",
+      "category": "桌面网络应用",
+      "summary_zh": "使用 C++、Qt 与 libtorrent 构建的 BitTorrent 客户端，提供 Unicode 支持等桌面使用能力，仓库还说明了源码包与二进制的签名验证信息。",
+      "editorial_reason_zh": "在智能体项目之外，它提供一个长期维护的原生网络应用样本，适合研究界面、协议库与跨平台发行的分工。对使用者而言，应从官方发行入口获取版本，并按当前签名信息核对下载包。"
+    },
+    {
+      "rank": 12,
+      "repo": "openai/openai-cookbook",
+      "language": "Jupyter Notebook",
+      "stars": 78125,
+      "daily": 61,
+      "description": "Examples and guides for using the OpenAI API",
+      "metadata": {
+        "full_name": "openai/openai-cookbook",
+        "language": "Jupyter Notebook",
+        "stargazers_count": 78125,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Examples and guides for using the OpenAI API",
+        "html_url": "https://github.com/openai/openai-cookbook",
+        "readme_url": "https://raw.githubusercontent.com/openai/openai-cookbook/main/README.md"
+      },
+      "readme_url": "https://github.com/openai/openai-cookbook/blob/main/README.md",
+      "category": "API 开发示例",
+      "summary_zh": "汇集 OpenAI API 常见任务的示例代码与指南，主要以 Python 和 Notebook 组织，并通过 Cookbook 网站提供导航，便于从可运行范例理解接口用法。",
+      "editorial_reason_zh": "适合作为小规模验证的起点，再迁移到自己的应用。运行相关示例需要账户和 API 密钥；选择示例时仍应核对它使用的模型、接口和依赖版本，不把演示代码直接当作完整生产实现。"
+    },
+    {
+      "rank": 13,
+      "repo": "Genymobile/scrcpy",
+      "language": "C",
+      "stars": 157796,
+      "daily": 174,
+      "description": "Display and control your Android device",
+      "metadata": {
+        "full_name": "Genymobile/scrcpy",
+        "language": "C",
+        "stargazers_count": 157796,
+        "default_branch": "master",
+        "archived": false,
+        "description": "Display and control your Android device",
+        "html_url": "https://github.com/Genymobile/scrcpy",
+        "readme_url": "https://raw.githubusercontent.com/Genymobile/scrcpy/master/README.md"
+      },
+      "readme_url": "https://github.com/Genymobile/scrcpy/blob/master/README.md",
+      "category": "Android 显示与控制",
+      "summary_zh": "通过 USB 或 TCP/IP 把 Android 设备画面映射到电脑，并使用键鼠控制；支持录制、虚拟显示等功能，可在 Linux、Windows 和 macOS 使用，不要求 root。",
+      "editorial_reason_zh": "适合设备演示、录屏和桌面协作，也能减少开发时频繁切换设备的成本。功能前提需分别查看：基础要求为 Android 5.0，音频转发要求 Android 11 及以上，常规镜像控制需要启用 USB 调试。"
+    }
+  ]
+}
