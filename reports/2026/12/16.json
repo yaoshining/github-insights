@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-16",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-16T08:58:08.053248+08:00",
+  "verified_at": "2026-12-16T08:59:41.093332+08:00",
+  "trending_returned_count": 11,
+  "selection_note": "从本次 Trending 返回的 11 个项目中，按智能体工作流、视频制作、Rust 应用、安全测试与领域模型等主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "BitterSecurity/Decepticon",
+      "language": "Python",
+      "stars": 16068,
+      "daily": 1685,
+      "description": "Autonomous Hacking Agent for Red Team",
+      "metadata": {
+        "full_name": "BitterSecurity/Decepticon",
+        "language": "Python",
+        "stargazers_count": 16069,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Autonomous Hacking Agent for Red Team",
+        "html_url": "https://github.com/BitterSecurity/Decepticon",
+        "readme_url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/README.md"
+      },
+      "readme_url": "https://github.com/BitterSecurity/Decepticon/blob/main/README.md",
+      "category": "授权安全测试智能体",
+      "summary_zh": "面向获授权的红队演练，把多智能体协作、持久化会话、隔离执行环境和调查记录组织在一起；当前开源版本以本地服务栈配合终端界面运行，也提供客户端 SDK。",
+      "editorial_reason_zh": "值得关注的是测试范围、执行过程和证据如何被记录与复核。README 将 Rust 重写、桌面应用和自托管网页工作区列为进行中或即将推出，不能当作已经交付；此类主动测试工具适用于明确授权的隔离演练环境。"
+    },
+    {
+      "rank": 2,
+      "repo": "heygen-com/hyperframes",
+      "language": "TypeScript",
+      "stars": 106755,
+      "daily": 3193,
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "metadata": {
+        "full_name": "heygen-com/hyperframes",
+        "language": "TypeScript",
+        "stargazers_count": 106756,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "html_url": "https://github.com/heygen-com/hyperframes",
+        "readme_url": "https://raw.githubusercontent.com/heygen-com/hyperframes/main/README.md"
+      },
+      "readme_url": "https://github.com/heygen-com/hyperframes/blob/main/README.md",
+      "category": "视频创作与渲染",
+      "summary_zh": "把 HTML、CSS、JavaScript、媒体和可定位时间的动画转换成 MP4，使编码智能体能够创建可编辑的视频工程，也支持导入自己的素材继续剪辑。",
+      "editorial_reason_zh": "可用于探索把产品页面、数据图表和字幕制作纳入代码工作流。关注点应包括逐帧预览、素材管理与重复渲染的一致性；开源框架与 Studio 托管服务的账户、额度应分别理解。"
+    },
+    {
+      "rank": 3,
+      "repo": "NousResearch/hermes-agent",
+      "language": "Python",
+      "stars": 273028,
+      "daily": 672,
+      "description": "The agent that grows with you",
+      "metadata": {
+        "full_name": "NousResearch/hermes-agent",
+        "language": "Python",
+        "stargazers_count": 273028,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The agent that grows with you",
+        "html_url": "https://github.com/NousResearch/hermes-agent",
+        "readme_url": "https://raw.githubusercontent.com/NousResearch/hermes-agent/main/README.md"
+      },
+      "readme_url": "https://github.com/NousResearch/hermes-agent/blob/main/README.md",
+      "category": "跨会话任务助手",
+      "summary_zh": "结合终端界面、聊天平台网关、定时任务、会话搜索和可复用技能，支持多种模型服务与执行后端，便于把持续任务放在本机或远程环境运行。",
+      "editorial_reason_zh": "其价值在于把任务历史和操作经验连接起来。可以用固定任务检验上下文延续、失败恢复与输出验收，而不是仅凭记忆和自动化功能的存在判断长期运行质量。"
+    },
+    {
+      "rank": 4,
+      "repo": "horizon-rust/horizon",
+      "language": "Rust",
+      "stars": 14002,
+      "daily": 1216,
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "metadata": {
+        "full_name": "horizon-rust/horizon",
+        "language": "Rust",
+        "stargazers_count": 14002,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "html_url": "https://github.com/horizon-rust/horizon",
+        "readme_url": "https://raw.githubusercontent.com/horizon-rust/horizon/main/README.md"
+      },
+      "readme_url": "https://github.com/horizon-rust/horizon/blob/main/README.md",
+      "category": "Rust 游戏实现",
+      "summary_zh": "以 Rust 实现 Minecraft Java Edition 客户端和服务端，文档覆盖既有存档、多人服务器、自有模组体系以及图形和控制器功能，并提供跨平台入口。",
+      "editorial_reason_zh": "适合研究原生游戏架构、协议兼容和渲染性能。需要用户持有原版 Java Edition，项目不分发原游戏文件；硬件基准、存档兼容与模组兼容应分别验证，不能由语言选择直接推断体验。"
+    },
+    {
+      "rank": 6,
+      "repo": "obra/superpowers",
+      "language": "Shell",
+      "stars": 338516,
+      "daily": 588,
+      "description": "An agentic skills framework & software development methodology that works.",
+      "metadata": {
+        "full_name": "obra/superpowers",
+        "language": "Shell",
+        "stargazers_count": 338517,
+        "default_branch": "main",
+        "archived": false,
+        "description": "An agentic skills framework & software development methodology that works.",
+        "html_url": "https://github.com/obra/superpowers",
+        "readme_url": "https://raw.githubusercontent.com/obra/superpowers/main/README.md"
+      },
+      "readme_url": "https://github.com/obra/superpowers/blob/main/README.md",
+      "category": "智能体开发流程",
+      "summary_zh": "将需求澄清、设计、实现计划、测试和代码审查组织为可组合技能，供多个编码智能体环境使用，让开发任务按明确的阶段推进。",
+      "editorial_reason_zh": "可借鉴其把设计意图转成实施和验证步骤的方式。采用时应结合仓库已有规则选择合适环节，并评估流程成本；文档描述的自主执行能力仍需要通过实际变更和检查结果确认。"
+    },
+    {
+      "rank": 7,
+      "repo": "mksglu/context-mode",
+      "language": "JavaScript",
+      "stars": 41188,
+      "daily": 968,
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "metadata": {
+        "full_name": "mksglu/context-mode",
+        "language": "JavaScript",
+        "stargazers_count": 41188,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "html_url": "https://github.com/mksglu/context-mode",
+        "readme_url": "https://raw.githubusercontent.com/mksglu/context-mode/main/README.md"
+      },
+      "readme_url": "https://github.com/mksglu/context-mode/blob/main/README.md",
+      "category": "上下文检索工具",
+      "summary_zh": "在本机保存工具完整输出并建立 SQLite 搜索索引，让编码智能体按需取回片段，减少大段日志和文件内容直接进入上下文窗口。",
+      "editorial_reason_zh": "适合输出量大、会话较长的开发任务，关键是减少输入后仍能检索到错误和证据。项目采用 ELv2 源码可见许可；本地插件与独立订阅的 Gateway 服务不同，宣传中的节省比例来自项目自测。"
+    },
+    {
+      "rank": 8,
+      "repo": "shiyu-coder/Kronos",
+      "language": "Python",
+      "stars": 49453,
+      "daily": 76,
+      "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+      "metadata": {
+        "full_name": "shiyu-coder/Kronos",
+        "language": "Python",
+        "stargazers_count": 49453,
+        "default_branch": "master",
+        "archived": false,
+        "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+        "html_url": "https://github.com/shiyu-coder/Kronos",
+        "readme_url": "https://raw.githubusercontent.com/shiyu-coder/Kronos/master/README.md"
+      },
+      "readme_url": "https://github.com/shiyu-coder/Kronos/blob/master/README.md",
+      "category": "领域时序模型",
+      "summary_zh": "针对金融 K 线序列，将连续多维数据转为分层离散标记，再以自回归 Transformer 建模；提供预测接口、部分预训练模型和微调脚本。",
+      "editorial_reason_zh": "可从领域数据表示与时序评估角度研究。模型表中 mini、small 和 base 已开放，large 未开放；历史拟合或回测结果不能直接作为未来收益依据，需要检查数据泄漏、时间切分和样本外表现。"
+    },
+    {
+      "rank": 9,
+      "repo": "mattpocock/skills",
+      "language": "Shell",
+      "stars": 348295,
+      "daily": 953,
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "metadata": {
+        "full_name": "mattpocock/skills",
+        "language": "Shell",
+        "stargazers_count": 348295,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "html_url": "https://github.com/mattpocock/skills",
+        "readme_url": "https://raw.githubusercontent.com/mattpocock/skills/main/README.md"
+      },
+      "readme_url": "https://github.com/mattpocock/skills/blob/main/README.md",
+      "category": "可组合工程技能",
+      "summary_zh": "将需求梳理、规范整理、任务拆分、架构改进、调试、测试和审查等经验整理为较小的技能，强调可修改与组合，并区分用户主动调用和模型按任务调用的入口。",
+      "editorial_reason_zh": "适合逐项吸收已有团队缺少的工程约束。当前 README 区分自动更新的插件与手工维护的技能文件，并提醒同一智能体避免同时安装两种来源造成重复；集成方式也会影响后续维护。"
+    },
+    {
+      "rank": 10,
+      "repo": "danieldaeschle/rusty-teams",
+      "language": "Rust",
+      "stars": 1876,
+      "daily": 621,
+      "description": "A fast, native Microsoft Teams chat client.",
+      "metadata": {
+        "full_name": "danieldaeschle/rusty-teams",
+        "language": "Rust",
+        "stargazers_count": 1876,
+        "default_branch": "main",
+        "archived": false,
+        "description": "A fast, native Microsoft Teams chat client.",
+        "html_url": "https://github.com/danieldaeschle/rusty-teams",
+        "readme_url": "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/main/README.md"
+      },
+      "readme_url": "https://github.com/danieldaeschle/rusty-teams/blob/main/README.md",
+      "category": "Rust 原生协作客户端",
+      "summary_zh": "基于 Rust 与 GPUI 的非官方 Teams 客户端，结合本地 SQLite 缓存、离线全文搜索、聊天频道和会议功能，并提供默认关闭的本地 MCP 接口。",
+      "editorial_reason_zh": "可观察原生界面和本地缓存如何组织协作应用。README 明确其依赖 Teams 网页接口，兼容性可能变化；MCP 设计为读取获准会话并提出草稿，由用户发送，适合研究人工确认的边界。"
+    },
+    {
+      "rank": 11,
+      "repo": "openai/plugins",
+      "language": "JavaScript",
+      "stars": 9207,
+      "daily": 106,
+      "description": "OpenAI Plugins",
+      "metadata": {
+        "full_name": "openai/plugins",
+        "language": "JavaScript",
+        "stargazers_count": 9207,
+        "default_branch": "main",
+        "archived": false,
+        "description": "OpenAI Plugins",
+        "html_url": "https://github.com/openai/plugins",
+        "readme_url": "https://raw.githubusercontent.com/openai/plugins/main/README.md"
+      },
+      "readme_url": "https://github.com/openai/plugins/blob/main/README.md",
+      "category": "Codex 插件示例",
+      "summary_zh": "汇集 Codex 插件示例，将插件清单、技能、MCP 配置、命令、钩子和资源放在可分发目录中，包含设计工具、Web、iOS、macOS 与 Expo 等不同场景。",
+      "editorial_reason_zh": "可作为把零散技能整理成团队插件的结构参考。README 还区分默认市场目录与 API 密钥登录使用的目录；落地时应逐个核对插件所需连接和依赖，而不是只复制整个示例集合。"
+    }
+  ]
+}
