@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-17",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-17T09:02:58.923688+08:00",
+  "verified_at": "2026-12-17T09:04:42.303396+08:00",
+  "trending_returned_count": 12,
+  "selection_note": "从本次 Trending 返回的 12 个项目中，按智能体工程、开发工具、检索与推理部署、安全扫描及 Web 框架等主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "openai/plugins",
+      "language": "JavaScript",
+      "stars": 10095,
+      "daily": 620,
+      "description": "OpenAI Plugins",
+      "metadata": {
+        "full_name": "openai/plugins",
+        "language": "JavaScript",
+        "stargazers_count": 10096,
+        "default_branch": "main",
+        "archived": false,
+        "description": "OpenAI Plugins",
+        "html_url": "https://github.com/openai/plugins",
+        "readme_url": "https://github.com/openai/plugins/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/openai/plugins/blob/main/README.md",
+      "category": "智能体插件",
+      "summary_zh": "OpenAI 维护的 Codex 插件示例集合，以清单文件组织技能、MCP 配置、命令、钩子和资源。当前 README 列出 Figma、Notion、iOS、macOS、Web 与 Expo 等示例，并区分默认市场与 API Key 登录市场。",
+      "editorial_reason_zh": "适合插件作者参考能力打包与目录约定。把任务流程和工具接入放在同一插件中，便于按场景分发；示例所需账户、权限和外部服务仍需分别核对。"
+    },
+    {
+      "rank": 2,
+      "repo": "danieldaeschle/rusty-teams",
+      "language": "Rust",
+      "stars": 2611,
+      "daily": 825,
+      "description": "A fast, native Microsoft Teams chat client.",
+      "metadata": {
+        "full_name": "danieldaeschle/rusty-teams",
+        "language": "Rust",
+        "stargazers_count": 2611,
+        "default_branch": "main",
+        "archived": false,
+        "description": "A fast, native Microsoft Teams chat client.",
+        "html_url": "https://github.com/danieldaeschle/rusty-teams",
+        "readme_url": "https://github.com/danieldaeschle/rusty-teams/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/danieldaeschle/rusty-teams/blob/main/README.md",
+      "category": "原生协作客户端",
+      "summary_zh": "使用 Rust 和 GPUI 构建的非官方 Microsoft Teams 客户端，支持聊天、频道、本地缓存与离线全文搜索。可选本地 MCP 默认关闭，智能体读取获准聊天并提出回复，实际发送仍由用户完成。",
+      "editorial_reason_zh": "展示原生界面和本地数据如何改善协作体验。当前 README 明确提示通话与会议仍不稳定，且依赖可能变化的 Teams 网页接口；适合先评估聊天场景。"
+    },
+    {
+      "rank": 3,
+      "repo": "heygen-com/hyperframes",
+      "language": "TypeScript",
+      "stars": 108579,
+      "daily": 2118,
+      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+      "metadata": {
+        "full_name": "heygen-com/hyperframes",
+        "language": "TypeScript",
+        "stargazers_count": 108579,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "html_url": "https://github.com/heygen-com/hyperframes",
+        "readme_url": "https://github.com/heygen-com/hyperframes/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/heygen-com/hyperframes/blob/main/README.md",
+      "category": "视频制作",
+      "summary_zh": "HeyGen 的开源视频框架，用 HTML、CSS、JavaScript 和媒体素材生成可重复渲染的 MP4；可由命令行或编码智能体创建和编辑项目，也为 Studio 编辑体验提供渲染基础。",
+      "editorial_reason_zh": "适合需要反复改字幕、节奏和版式的视频工作流，可编辑工程便于迭代。Apache 2.0 框架与 Studio 的账户、方案和生成服务应分别理解，本期未实测输出质量。"
+    },
+    {
+      "rank": 4,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "language": "HTML",
+      "stars": 71309,
+      "daily": 753,
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "metadata": {
+        "full_name": "shanraisshan/claude-code-best-practice",
+        "language": "HTML",
+        "stargazers_count": 71309,
+        "default_branch": "main",
+        "archived": false,
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
+        "readme_url": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/README.md",
+      "category": "智能体工程实践",
+      "summary_zh": "整理 Claude Code 的技能、命令、子智能体、钩子、MCP、设置和记忆等概念，提供实践说明与实现示例，并展示 Command → Agent → Skill 的编排结构及多种开发流程。",
+      "editorial_reason_zh": "适合需要厘清配置边界和团队工作方式的开发者。可从一个已有任务对照示例，检查计划、执行和审查如何衔接；这是社区实践整理，具体功能仍以当前官方文档为准。"
+    },
+    {
+      "rank": 5,
+      "repo": "mattpocock/skills",
+      "language": "Shell",
+      "stars": 349613,
+      "daily": 1313,
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "metadata": {
+        "full_name": "mattpocock/skills",
+        "language": "Shell",
+        "stargazers_count": 349613,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "html_url": "https://github.com/mattpocock/skills",
+        "readme_url": "https://github.com/mattpocock/skills/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/mattpocock/skills/blob/main/README.md",
+      "category": "工程技能库",
+      "summary_zh": "面向编码智能体的可组合技能集合，覆盖需求澄清、领域建模、规格拆解、实现与评审等工作。支持插件分发，也支持复制为项目内可修改的技能文件。",
+      "editorial_reason_zh": "适合把团队已有工程习惯拆成小流程，而不是一次引入整套开发方法。当前文档区分插件自动更新和文件手动更新，并提醒同一智能体避免重复安装两种形式。"
+    },
+    {
+      "rank": 7,
+      "repo": "Zaneris/passenger",
+      "language": "C#",
+      "stars": 1898,
+      "daily": 523,
+      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+      "metadata": {
+        "full_name": "Zaneris/passenger",
+        "language": "C#",
+        "stargazers_count": 1898,
+        "default_branch": "main",
+        "archived": false,
+        "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+        "html_url": "https://github.com/Zaneris/passenger",
+        "readme_url": "https://github.com/Zaneris/passenger/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/Zaneris/passenger/blob/main/README.md",
+      "category": "C# 与 .NET 开发",
+      "summary_zh": "基于 Avalonia 的跨平台 C#/.NET IDE，采用 MIT 许可。官方说明包括 Roslyn 编辑支持、自有调试器与 Hot Reload、CPU/内存分析、XAML 工具，以及让编码智能体调用构建、测试和调试能力的 MCP 接口。",
+      "editorial_reason_zh": "值得关注的是把调试与性能观测直接开放给智能体，帮助检验生成代码的实际行为。桌面附加和无界面运行的交互方式不同，选型时应先用真实项目验证平台支持与工具权限。"
+    },
+    {
+      "rank": 9,
+      "repo": "jamwithai/production-agentic-rag-course",
+      "language": "Python",
+      "stars": 10901,
+      "daily": 173,
+      "description": "",
+      "metadata": {
+        "full_name": "jamwithai/production-agentic-rag-course",
+        "language": "Python",
+        "stargazers_count": 10901,
+        "default_branch": "main",
+        "archived": false,
+        "description": null,
+        "html_url": "https://github.com/jamwithai/production-agentic-rag-course",
+        "readme_url": "https://github.com/jamwithai/production-agentic-rag-course/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/jamwithai/production-agentic-rag-course/blob/main/README.md",
+      "category": "RAG 工程学习",
+      "summary_zh": "以 arXiv 论文研究助手为主线的实践课程：从 Docker、FastAPI、PostgreSQL、OpenSearch 和 Airflow 起步，逐步加入 BM25、分块与混合检索、RAG 问答、Langfuse 追踪、缓存以及 LangGraph 智能体流程。",
+      "editorial_reason_zh": "适合想理解检索系统完整链路的开发者。先建立关键词检索基线，再比较向量与智能体策略，便于定位质量问题；课程的 production 定位不等于已满足具体业务的生产验收。"
+    },
+    {
+      "rank": 10,
+      "repo": "vllm-project/vllm-ascend",
+      "language": "Python",
+      "stars": 3366,
+      "daily": 6,
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "metadata": {
+        "full_name": "vllm-project/vllm-ascend",
+        "language": "Python",
+        "stargazers_count": 3366,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+        "html_url": "https://github.com/vllm-project/vllm-ascend",
+        "readme_url": "https://github.com/vllm-project/vllm-ascend/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/vllm-project/vllm-ascend/blob/main/README.md",
+      "category": "昇腾模型推理",
+      "summary_zh": "社区维护的 vLLM 华为昇腾 NPU 硬件插件，通过可插拔后端衔接推理框架与硬件。README 覆盖 Transformer、MoE、Embedding 和多模态模型，并提供模型与功能支持矩阵。",
+      "editorial_reason_zh": "为昇腾环境部署开源模型提供具体适配路径。评估时应同时核对目标模型、设备以及 vLLM、插件、CANN 和 PyTorch/TorchNPU 的版本组合，不能仅凭模型名称判断兼容性。"
+    },
+    {
+      "rank": 11,
+      "repo": "aquasecurity/trivy",
+      "language": "Go",
+      "stars": 40488,
+      "daily": 48,
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "metadata": {
+        "full_name": "aquasecurity/trivy",
+        "language": "Go",
+        "stargazers_count": 40488,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "html_url": "https://github.com/aquasecurity/trivy",
+        "readme_url": "https://github.com/aquasecurity/trivy/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/aquasecurity/trivy/blob/main/README.md",
+      "category": "软件供应链安全",
+      "summary_zh": "面向容器镜像、文件系统、Git 仓库、虚拟机镜像和 Kubernetes 的安全扫描器，可发现已知漏洞、基础设施配置问题与敏感信息，并提供软件物料清单及许可证信息。",
+      "editorial_reason_zh": "适合把安全检查嵌入构建与交付流程，让依赖和配置问题在发布前可见。扫描结果需要结合实际使用与修复情况复核；官方也区分常规发布与可能存在严重缺陷的 canary 构建。"
+    },
+    {
+      "rank": 12,
+      "repo": "gofiber/fiber",
+      "language": "Go",
+      "stars": 40689,
+      "daily": 33,
+      "description": "⚡️ Express inspired web framework written in Go",
+      "metadata": {
+        "full_name": "gofiber/fiber",
+        "language": "Go",
+        "stargazers_count": 40689,
+        "default_branch": "main",
+        "archived": false,
+        "description": "⚡️ Express inspired web framework written in Go",
+        "html_url": "https://github.com/gofiber/fiber",
+        "readme_url": "https://github.com/gofiber/fiber/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/gofiber/fiber/blob/main/README.md",
+      "category": "Go Web 服务",
+      "summary_zh": "受 Express 启发、基于 fasthttp 的 Go Web 框架，提供路由、中间件和常见服务端开发能力。当前 README 使用 v3 模块路径，并提供从 v2 迁移的工具和指南。",
+      "editorial_reason_zh": "适合熟悉 Express 风格且希望使用 Go 构建 HTTP 服务的团队。性能之外需注意上下文值会跨请求复用，不能在处理函数结束后继续保留引用；迁移仍需代码审查和业务测试。"
+    }
+  ]
+}
