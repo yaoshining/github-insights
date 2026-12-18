@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-18",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-18T08:59:12.270946+08:00",
+  "verified_at": "2026-12-18T09:00:41.759112+08:00",
+  "trending_returned_count": 11,
+  "selection_note": "从本次 Trending 返回的 11 个项目中，按插件与技能、开发工具、辅助驾驶工程、安全扫描及 Web 框架等主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "openai/plugins",
+      "language": "JavaScript",
+      "stars": 11243,
+      "daily": 1248,
+      "description": "OpenAI Plugins",
+      "metadata": {
+        "full_name": "openai/plugins",
+        "language": "JavaScript",
+        "stargazers_count": 11243,
+        "default_branch": "main",
+        "archived": false,
+        "description": "OpenAI Plugins",
+        "html_url": "https://github.com/openai/plugins",
+        "readme_url": "https://github.com/openai/plugins/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/openai/plugins/blob/main/README.md",
+      "category": "插件分发",
+      "summary_zh": "OpenAI 维护的 Codex 插件示例集合，用清单文件连接技能、MCP 配置、命令、钩子与资源。README 提供设计、文档协作、移动端和 Web 开发等示例，并区分默认市场与 API Key 登录市场。",
+      "editorial_reason_zh": "适合参考如何把任务流程和工具接入封装为可分发插件。选型时应同时查看插件内容、所需账户和服务权限；目录中的示例不代表每种登录方式都具有相同能力。"
+    },
+    {
+      "rank": 2,
+      "repo": "mattpocock/skills",
+      "language": "Shell",
+      "stars": 350854,
+      "daily": 1347,
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "metadata": {
+        "full_name": "mattpocock/skills",
+        "language": "Shell",
+        "stargazers_count": 350854,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "html_url": "https://github.com/mattpocock/skills",
+        "readme_url": "https://github.com/mattpocock/skills/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/mattpocock/skills/blob/main/README.md",
+      "category": "可组合工程技能",
+      "summary_zh": "面向编码智能体的小型技能集合，覆盖需求澄清、领域建模、规格拆解、实现和评审等环节。技能可以组合和修改，支持插件分发或复制到项目中维护。",
+      "editorial_reason_zh": "适合从团队已有的一个工作环节开始改进。当前文档明确区分插件自动更新和文件手动更新，避免同一智能体以两种方式重复加载同一套技能。"
+    },
+    {
+      "rank": 3,
+      "repo": "shanraisshan/claude-code-best-practice",
+      "language": "HTML",
+      "stars": 72512,
+      "daily": 1265,
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "metadata": {
+        "full_name": "shanraisshan/claude-code-best-practice",
+        "language": "HTML",
+        "stargazers_count": 72512,
+        "default_branch": "main",
+        "archived": false,
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "html_url": "https://github.com/shanraisshan/claude-code-best-practice",
+        "readme_url": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/README.md",
+      "category": "工程实践资料",
+      "summary_zh": "社区维护的 Claude Code 实践索引，梳理技能、命令、子智能体、钩子、MCP、设置和记忆，并提供说明与实现示例。文档还对照多种开发流程，展示 Command → Agent → Skill 的编排方式。",
+      "editorial_reason_zh": "适合用于理解配置放在哪里、任务如何分工，以及研究、计划、执行和审查怎样衔接。可把示例作为对照材料，具体产品行为仍需核对当前官方文档。"
+    },
+    {
+      "rank": 4,
+      "repo": "google-gemini/gemini-skills",
+      "language": "Python",
+      "stars": 5955,
+      "daily": 265,
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "metadata": {
+        "full_name": "google-gemini/gemini-skills",
+        "language": "Python",
+        "stargazers_count": 5955,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "html_url": "https://github.com/google-gemini/gemini-skills",
+        "readme_url": "https://github.com/google-gemini/gemini-skills/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/google-gemini/gemini-skills/blob/main/README.md",
+      "category": "Gemini API 技能",
+      "summary_zh": "围绕 Gemini API、SDK 与模型交互的技能库，包含应用开发、命令行调用、Embedding/RAG 和实时音视频等主题。当前 README 特别说明，vertex-ai-api-dev 已迁移到 google/skills 的 skills/cloud/gemini-api。",
+      "editorial_reason_zh": "适合为编码智能体补充持续变化的 SDK 用法和接口上下文。迁移提示有助于避免继续使用旧入口；仓库声明它不是 Google 官方支持产品，不能把技能说明等同于服务可用性保证。"
+    },
+    {
+      "rank": 5,
+      "repo": "danieldaeschle/rusty-teams",
+      "language": "Rust",
+      "stars": 3060,
+      "daily": 670,
+      "description": "A fast, native Microsoft Teams chat client.",
+      "metadata": {
+        "full_name": "danieldaeschle/rusty-teams",
+        "language": "Rust",
+        "stargazers_count": 3061,
+        "default_branch": "main",
+        "archived": false,
+        "description": "A fast, native Microsoft Teams chat client.",
+        "html_url": "https://github.com/danieldaeschle/rusty-teams",
+        "readme_url": "https://github.com/danieldaeschle/rusty-teams/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/danieldaeschle/rusty-teams/blob/main/README.md",
+      "category": "原生协作工具",
+      "summary_zh": "Rust 与 GPUI 构建的非官方 Teams 客户端，支持聊天、频道、本地缓存和离线搜索。可选 MCP 默认关闭，只向智能体开放获准聊天和回复建议，发送仍由用户完成。",
+      "editorial_reason_zh": "值得关注的是本地优先的聊天体验和明确的人为发送环节。README 仍提示通话与会议不稳定，并依赖可能变化的 Teams 网页接口，适合先从聊天场景验证。"
+    },
+    {
+      "rank": 6,
+      "repo": "gofiber/fiber",
+      "language": "Go",
+      "stars": 40973,
+      "daily": 385,
+      "description": "⚡️ Express inspired web framework written in Go",
+      "metadata": {
+        "full_name": "gofiber/fiber",
+        "language": "Go",
+        "stargazers_count": 40973,
+        "default_branch": "main",
+        "archived": false,
+        "description": "⚡️ Express inspired web framework written in Go",
+        "html_url": "https://github.com/gofiber/fiber",
+        "readme_url": "https://github.com/gofiber/fiber/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/gofiber/fiber/blob/main/README.md",
+      "category": "Go Web 框架",
+      "summary_zh": "基于 fasthttp、采用 Express 风格的 Go Web 框架，提供路由、中间件等常见服务端能力。当前主分支文档使用 v3 模块路径，并给出 v2 迁移工具与指南。",
+      "editorial_reason_zh": "适合熟悉 Express 的团队评估 Go 服务实现。文档提醒上下文返回值会复用，不能在处理函数结束后保留其引用；性能目标需要和实际业务测试、迁移兼容性一起衡量。"
+    },
+    {
+      "rank": 7,
+      "repo": "commaai/openpilot",
+      "language": "Python",
+      "stars": 65330,
+      "daily": 218,
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "metadata": {
+        "full_name": "commaai/openpilot",
+        "language": "Python",
+        "stargazers_count": 65330,
+        "default_branch": "master",
+        "archived": false,
+        "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "html_url": "https://github.com/commaai/openpilot",
+        "readme_url": "https://github.com/commaai/openpilot/blob/master/README.md"
+      },
+      "readme_url": "https://github.com/commaai/openpilot/blob/master/README.md",
+      "category": "机器人与辅助驾驶",
+      "summary_zh": "comma 的机器人软件平台，当前主要用于支持车型的驾驶辅助系统。README 列出车型与设备要求、每次提交的软件在环测试、针对车型的安全测试，以及内部硬件在环测试与路线回放。",
+      "editorial_reason_zh": "适合研究感知、控制、车辆适配和测试如何组成完整工程系统。这里关注公开代码与验证方法，不作道路使用建议；仓库将软件标为研究用途，不能将其等同于无人驾驶或安全认证。"
+    },
+    {
+      "rank": 8,
+      "repo": "aquasecurity/trivy",
+      "language": "Go",
+      "stars": 40810,
+      "daily": 369,
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "metadata": {
+        "full_name": "aquasecurity/trivy",
+        "language": "Go",
+        "stargazers_count": 40810,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "html_url": "https://github.com/aquasecurity/trivy",
+        "readme_url": "https://github.com/aquasecurity/trivy/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/aquasecurity/trivy/blob/main/README.md",
+      "category": "交付安全检查",
+      "summary_zh": "扫描容器镜像、文件系统、Git 仓库、虚拟机镜像与 Kubernetes 的安全工具，覆盖已知漏洞、配置问题、敏感信息、软件物料清单和许可证信息，并提供常见流水线集成。",
+      "editorial_reason_zh": "适合在开发和交付阶段形成可复核的依赖与配置清单。扫描发现需要结合使用路径和修复情况判断；选择构建时也应区分正式发布与官方不建议用于生产的 canary。"
+    },
+    {
+      "rank": 9,
+      "repo": "Zaneris/passenger",
+      "language": "C#",
+      "stars": 2155,
+      "daily": 386,
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "metadata": {
+        "full_name": "Zaneris/passenger",
+        "language": "C#",
+        "stargazers_count": 2155,
+        "default_branch": "main",
+        "archived": false,
+        "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+        "html_url": "https://github.com/Zaneris/passenger",
+        "readme_url": "https://github.com/Zaneris/passenger/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/Zaneris/passenger/blob/main/README.md",
+      "category": "C# 与 .NET IDE",
+      "summary_zh": "跨平台、MIT 许可的 C#/.NET IDE，提供调试与 Hot Reload、CPU/内存分析、XAML 预览、数据库工具和 MCP。与上次采集相比，README 增补了 Azure SQL 使用 Microsoft Entra ID 浏览器登录、并将登录信息保存在系统凭据库的说明。",
+      "editorial_reason_zh": "开发工作台正在把代码、运行状态和数据访问放到同一处。此次文档增补值得需要 Azure SQL 的团队核对；它是说明变化，本期未验证相应发行包或真实数据库连接。"
+    },
+    {
+      "rank": 11,
+      "repo": "obra/superpowers",
+      "language": "Shell",
+      "stars": 339790,
+      "daily": 571,
+      "description": "An agentic skills framework & software development methodology that works.",
+      "metadata": {
+        "full_name": "obra/superpowers",
+        "language": "Shell",
+        "stargazers_count": 339791,
+        "default_branch": "main",
+        "archived": false,
+        "description": "An agentic skills framework & software development methodology that works.",
+        "html_url": "https://github.com/obra/superpowers",
+        "readme_url": "https://github.com/obra/superpowers/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/obra/superpowers/blob/main/README.md",
+      "category": "智能体开发方法",
+      "summary_zh": "通过可组合技能组织软件开发：先澄清设计，再拆解计划，接着实现、测试、审查与收尾。README 同时描述分任务委派和同一会话内执行的路径，并提供系统化调试与完成前验证等技能。",
+      "editorial_reason_zh": "适合希望把验证要求融入智能体工作流程的团队。评估重点是计划、测试和审查是否留下可检查结果；不同智能体的安装与触发方式有差异，接入后仍需验证实际行为。"
+    }
+  ]
+}
