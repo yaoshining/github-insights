@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-19",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-19T08:57:19.148199+08:00",
+  "verified_at": "2026-12-19T08:57:46.451025+08:00",
+  "trending_returned_count": 13,
+  "selection_note": "从本次 Trending 返回的 13 个项目中，按智能体技能、动效制作、数据治理、本地应用、语言运行时、安全扫描与 AI 基础设施等主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "mattpocock/skills",
+      "language": "Shell",
+      "stars": 352059,
+      "daily": 1243,
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "metadata": {
+        "full_name": "mattpocock/skills",
+        "language": "Shell",
+        "stargazers_count": 352060,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "html_url": "https://github.com/mattpocock/skills",
+        "readme_url": "https://github.com/mattpocock/skills/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/mattpocock/skills/blob/main/README.md",
+      "category": "工程工作流技能",
+      "summary_zh": "面向编码智能体的工程技能集合，把需求访谈、领域建模、规格拆解、实现与评审组织成可组合流程。当前 README 区分由用户触发的编排技能和可由模型按需调用的基础技能。",
+      "editorial_reason_zh": "适合检查团队工作流中哪些环节缺少明确输入和验收标准。技能的调用边界也是设计的一部分：自动触发的通用能力与需要人明确启动的流程，可以分别管理。"
+    },
+    {
+      "rank": 2,
+      "repo": "Leonxlnx/cinetic",
+      "language": "TypeScript",
+      "stars": 4022,
+      "daily": 677,
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "metadata": {
+        "full_name": "Leonxlnx/cinetic",
+        "language": "TypeScript",
+        "stargazers_count": 4026,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "html_url": "https://github.com/Leonxlnx/cinetic",
+        "readme_url": "https://github.com/Leonxlnx/cinetic/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/Leonxlnx/cinetic/blob/main/README.md",
+      "category": "代码驱动动效",
+      "summary_zh": "Cinetic Studio 为编码智能体提供动效制作流程，覆盖脚本、图形动画、音乐剪辑与导出检查，交付视频和可继续修改的源代码。README 展示 v3 Studio，以及仍可用于既有项目的 Cinetic 2 Remotion 工具包。",
+      "editorial_reason_zh": "值得关注的是把分镜、节奏和最终文件检查纳入可修改的代码工程。适合产品演示和解释性短片；技能包许可与音乐、演示片素材许可分开，复用时要逐项核对。"
+    },
+    {
+      "rank": 3,
+      "repo": "openai/plugins",
+      "language": "JavaScript",
+      "stars": 12002,
+      "daily": 1136,
+      "description": "OpenAI Plugins",
+      "metadata": {
+        "full_name": "openai/plugins",
+        "language": "JavaScript",
+        "stargazers_count": 12003,
+        "default_branch": "main",
+        "archived": false,
+        "description": "OpenAI Plugins",
+        "html_url": "https://github.com/openai/plugins",
+        "readme_url": "https://github.com/openai/plugins/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/openai/plugins/blob/main/README.md",
+      "category": "Codex 插件示例",
+      "summary_zh": "OpenAI 的 Codex 插件示例仓库，以插件清单组织技能、MCP 配置、命令、钩子和资源。示例覆盖设计协作、文档工作、移动应用与 Web 开发，并提供标准登录和 API Key 登录的不同市场入口。",
+      "editorial_reason_zh": "适合研究如何把多个工具与任务说明封装为可分发单元。评估插件时可以同时检查清单、配套资源和账户要求，避免只复制一段提示词而遗漏实际工具依赖。"
+    },
+    {
+      "rank": 4,
+      "repo": "php/php-src",
+      "language": "C",
+      "stars": 41983,
+      "daily": 24,
+      "description": "The PHP Interpreter",
+      "metadata": {
+        "full_name": "php/php-src",
+        "language": "C",
+        "stargazers_count": 41983,
+        "default_branch": "master",
+        "archived": false,
+        "description": "The PHP Interpreter",
+        "html_url": "https://github.com/php/php-src",
+        "readme_url": "https://github.com/php/php-src/blob/master/README.md"
+      },
+      "readme_url": "https://github.com/php/php-src/blob/master/README.md",
+      "category": "语言运行时",
+      "summary_zh": "PHP 解释器源码仓库，主要以 C 实现，提供从源码配置、编译和测试的入口。它面向 Web 开发所使用的语言运行时，与用 PHP 编写的应用框架处于不同层次。",
+      "editorial_reason_zh": "适合需要理解解释器行为、扩展开发或排查运行时问题的开发者。成熟语言也在本次 Trending 中出现，说明本期观察不应只围绕 AI 工具；入榜本身不表示今天发布了新版 PHP。"
+    },
+    {
+      "rank": 5,
+      "repo": "google-gemini/gemini-skills",
+      "language": "Python",
+      "stars": 6579,
+      "daily": 718,
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "metadata": {
+        "full_name": "google-gemini/gemini-skills",
+        "language": "Python",
+        "stargazers_count": 6580,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "html_url": "https://github.com/google-gemini/gemini-skills",
+        "readme_url": "https://github.com/google-gemini/gemini-skills/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/google-gemini/gemini-skills/blob/main/README.md",
+      "category": "API 开发上下文",
+      "summary_zh": "围绕 Gemini API、SDK 和模型交互的技能库，涵盖应用开发、命令行、Embedding/RAG 与实时音视频。README 还明确提示 Vertex AI 相关技能已迁移至 google/skills 的对应目录。",
+      "editorial_reason_zh": "适合补充模型训练知识之外的接口和 SDK 用法。持续变化的能力需要配合当前官方文档核对；仓库声明并非 Google 官方支持产品，技能存在不等于所涉服务均已对每个账户开放。"
+    },
+    {
+      "rank": 9,
+      "repo": "unitycatalog/unitycatalog",
+      "language": "Java",
+      "stars": 4018,
+      "daily": 68,
+      "description": "Open, Multi-modal Catalog for Data & AI",
+      "metadata": {
+        "full_name": "unitycatalog/unitycatalog",
+        "language": "Java",
+        "stargazers_count": 4020,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open, Multi-modal Catalog for Data & AI",
+        "html_url": "https://github.com/unitycatalog/unitycatalog",
+        "readme_url": "https://github.com/unitycatalog/unitycatalog/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/unitycatalog/unitycatalog/blob/main/README.md",
+      "category": "数据与 AI 资产治理",
+      "summary_zh": "提供表、文件、函数和 AI 模型等资产的统一目录，以及开放 API 实现。README 介绍 Hive Metastore 与 Iceberg REST Catalog 兼容性，并将带 MCP 入口的 Unity Ontology 标为独立分支原型、计划进入 1.0。",
+      "editorial_reason_zh": "适合思考智能体读取业务数据时，资产目录、业务定义和访问范围如何关联。评估时需区分现有目录能力与 Ontology 原型，不能把路线图功能当成稳定版本的既有交付。"
+    },
+    {
+      "rank": 10,
+      "repo": "fastrepl/anarlog",
+      "language": "Rust",
+      "stars": 10568,
+      "daily": 24,
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "metadata": {
+        "full_name": "fastrepl/anarlog",
+        "language": "Rust",
+        "stargazers_count": 10569,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "html_url": "https://github.com/fastrepl/anarlog",
+        "readme_url": "https://github.com/fastrepl/anarlog/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/fastrepl/anarlog/blob/main/README.md",
+      "category": "本地会议笔记",
+      "summary_zh": "以 Rust/GPUI 构建的 AI 会议笔记应用，通过设备音频采集而非会议机器人获取内容，笔记存入本地 SQLite。转写和摘要可选择本地模型、自带 API Key 或可选云服务，并提供本地 CLI/MCP 访问。",
+      "editorial_reason_zh": "适合重视可导出记录和模型选择权的用户。文档明确区分实时与批量转写的平台要求，Windows/Linux 仍标为 Beta；本地优先也不意味着使用云端摘要、搜索或同步时完全不联网。"
+    },
+    {
+      "rank": 11,
+      "repo": "aquasecurity/trivy",
+      "language": "Go",
+      "stars": 41102,
+      "daily": 323,
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "metadata": {
+        "full_name": "aquasecurity/trivy",
+        "language": "Go",
+        "stargazers_count": 41102,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "html_url": "https://github.com/aquasecurity/trivy",
+        "readme_url": "https://github.com/aquasecurity/trivy/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/aquasecurity/trivy/blob/main/README.md",
+      "category": "交付安全检查",
+      "summary_zh": "面向容器镜像、文件系统、Git 仓库和 Kubernetes 等目标的安全扫描器，可整理软件依赖与 SBOM，检查已知漏洞、配置问题、泄露的敏感信息和许可证。提供命令行及多种开发平台集成。",
+      "editorial_reason_zh": "适合把依赖与配置检查纳入交付流程，并留下可追踪的扫描结果。报告需要结合实际使用路径判断；日常集成应区分正式版本与文档明确不建议用于生产的 canary 构建。"
+    },
+    {
+      "rank": 12,
+      "repo": "vllm-project/vllm-ascend",
+      "language": "Python",
+      "stars": 3511,
+      "daily": 22,
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "metadata": {
+        "full_name": "vllm-project/vllm-ascend",
+        "language": "Python",
+        "stargazers_count": 3511,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+        "html_url": "https://github.com/vllm-project/vllm-ascend",
+        "readme_url": "https://github.com/vllm-project/vllm-ascend/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/vllm-project/vllm-ascend/blob/main/README.md",
+      "category": "昇腾推理后端",
+      "summary_zh": "由社区维护的 vLLM 硬件插件，将华为 Ascend NPU 接入 vLLM，支持范围通过模型与功能矩阵列明。README 分别列出主分支、版本分支和推荐稳定版本，强调与 vLLM 及底层软件栈的匹配。",
+      "editorial_reason_zh": "适合已有昇腾硬件、希望采用 vLLM 接口的团队研究。选型关键是设备、CANN、TorchNPU 和 vLLM 版本组合，而不是仅判断是否能安装插件；本期未进行 NPU 部署或吞吐测试。"
+    },
+    {
+      "rank": 13,
+      "repo": "NVIDIA/physicsnemo",
+      "language": "Python",
+      "stars": 3821,
+      "daily": 38,
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "metadata": {
+        "full_name": "NVIDIA/physicsnemo",
+        "language": "Python",
+        "stargazers_count": 3823,
+        "default_branch": "main",
+        "archived": false,
+        "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+        "html_url": "https://github.com/NVIDIA/physicsnemo",
+        "readme_url": "https://github.com/NVIDIA/physicsnemo/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/NVIDIA/physicsnemo/blob/main/README.md",
+      "category": "科学机器学习",
+      "summary_zh": "基于 PyTorch 的物理机器学习框架，提供可复用组件与端到端训练配方。支持网格、点云、图等科学数据表示，并展示空气动力学、天气、结构与制造等领域的模型工作流。",
+      "editorial_reason_zh": "适合从已有仿真数据探索代理模型和科学 AI 训练。框架强调可组合组件及跨 GPU 切分高分辨率样本；具体精度、外推能力和收益仍需在自己的数据与物理问题上验证。"
+    }
+  ]
+}
