@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-20",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-20T09:04:08.409099+08:00",
+  "verified_at": "2026-12-20T09:04:34.738366+08:00",
+  "trending_returned_count": 14,
+  "selection_note": "从本次 Trending 返回的 14 个项目中，按三维模型、动效制作、智能体知识与技能、本地推理、科学计算及自托管应用等主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "google/GNM",
+      "language": "Python",
+      "stars": 2960,
+      "daily": 351,
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "metadata": {
+        "full_name": "google/GNM",
+        "language": "Python",
+        "stargazers_count": 2961,
+        "default_branch": "main",
+        "archived": false,
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "html_url": "https://github.com/google/GNM",
+        "readme_url": "https://github.com/google/GNM/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/google/GNM/blob/main/README.md",
+      "category": "三维人体建模",
+      "summary_zh": "Google 的参数化人体模型与感知工具生态，目前包括 GNM Head 三维人头统计模型，以及单目推断和拟合套件 GNM Prediction。官方 README 将 Prediction 的首个版本公告标为 2026 年 12 月 17 日，属于近期动态，并非今天新发布。",
+      "editorial_reason_zh": "适合关注计算机视觉、数字人和三维图形的开发者研究形状表示与图像拟合如何衔接。项目仍在逐步扩展，当前已交付的人头与感知组件应与完整人体生态的路线图区分。"
+    },
+    {
+      "rank": 2,
+      "repo": "Leonxlnx/cinetic",
+      "language": "TypeScript",
+      "stars": 5331,
+      "daily": 1319,
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "metadata": {
+        "full_name": "Leonxlnx/cinetic",
+        "language": "TypeScript",
+        "stargazers_count": 5332,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "html_url": "https://github.com/Leonxlnx/cinetic",
+        "readme_url": "https://github.com/Leonxlnx/cinetic/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/Leonxlnx/cinetic/blob/main/README.md",
+      "category": "代码驱动动效",
+      "summary_zh": "Cinetic Studio 为编码智能体提供动效制作流程，覆盖脚本、图形动画、音乐剪辑与导出检查，交付视频和可继续修改的源代码。README 展示 v3 Studio，以及仍可用于既有项目的 Cinetic 2 Remotion 工具包。",
+      "editorial_reason_zh": "值得关注的是把分镜、节奏和最终文件检查纳入可修改的代码工程。适合产品演示和解释性短片；技能包许可与音乐、演示片素材许可分开，复用时要逐项核对。"
+    },
+    {
+      "rank": 3,
+      "repo": "sickn33/agentic-awesome-skills",
+      "language": "Python",
+      "stars": 52163,
+      "daily": 91,
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "metadata": {
+        "full_name": "sickn33/agentic-awesome-skills",
+        "language": "Python",
+        "stargazers_count": 52163,
+        "default_branch": "main",
+        "archived": false,
+        "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "html_url": "https://github.com/sickn33/agentic-awesome-skills",
+        "readme_url": "https://github.com/sickn33/agentic-awesome-skills/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/sickn33/agentic-awesome-skills/blob/main/README.md",
+      "category": "技能目录与选择工具",
+      "summary_zh": "社区维护的 AI 编码技能库，面向 Codex、Claude Code、Cursor、Gemini CLI 等工具。配套 AAS Core 支持本地目录检查、由智能体选择技能、组合校验和计划预览，README 将应用与恢复操作标为实验性。",
+      "editorial_reason_zh": "适合在大量技能中先比较范围、依赖和调用方式，再决定采用哪些。原始代码、原创文档和引入的第三方技能使用不同许可条件；技能数量与目录可检索性也不能替代实际任务效果验证。"
+    },
+    {
+      "rank": 4,
+      "repo": "HiveForensics-AI/knolo-core",
+      "language": "JavaScript",
+      "stars": 463,
+      "daily": 21,
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "metadata": {
+        "full_name": "HiveForensics-AI/knolo-core",
+        "language": "JavaScript",
+        "stargazers_count": 464,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+        "html_url": "https://github.com/HiveForensics-AI/knolo-core",
+        "readme_url": "https://github.com/HiveForensics-AI/knolo-core/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/HiveForensics-AI/knolo-core/blob/main/README.md",
+      "category": "可携带知识包",
+      "summary_zh": "将知识打包为 Knowledge Image，由其他智能体在本地挂载和检索，并保留来源与使用回执。框架强调可检查的知识资产、确定性检索和可迁移存储；模型调用与智能体运行仍由宿主负责。",
+      "editorial_reason_zh": "值得关注的是把知识内容及使用记录从单一应用中分离。README 明确区分完整性核验、证据要求满足和事实正确性：能追溯用了哪些材料，并不意味着材料中的主张或最终答案已被证明。"
+    },
+    {
+      "rank": 5,
+      "repo": "mattpocock/skills",
+      "language": "Shell",
+      "stars": 353070,
+      "daily": 1170,
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "metadata": {
+        "full_name": "mattpocock/skills",
+        "language": "Shell",
+        "stargazers_count": 353070,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "html_url": "https://github.com/mattpocock/skills",
+        "readme_url": "https://github.com/mattpocock/skills/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/mattpocock/skills/blob/main/README.md",
+      "category": "工程工作流技能",
+      "summary_zh": "面向编码智能体的工程技能集合，把需求访谈、领域建模、规格拆解、实现与评审组织成可组合流程。当前 README 区分由用户触发的编排技能和可由模型按需调用的基础技能。",
+      "editorial_reason_zh": "适合检查团队工作流中哪些环节缺少明确输入和验收标准。技能的调用边界也是设计的一部分：自动触发的通用能力与需要人明确启动的流程，可以分别管理。"
+    },
+    {
+      "rank": 7,
+      "repo": "fastrepl/anarlog",
+      "language": "Rust",
+      "stars": 11098,
+      "daily": 595,
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "metadata": {
+        "full_name": "fastrepl/anarlog",
+        "language": "Rust",
+        "stargazers_count": 11098,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "html_url": "https://github.com/fastrepl/anarlog",
+        "readme_url": "https://github.com/fastrepl/anarlog/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/fastrepl/anarlog/blob/main/README.md",
+      "category": "本地会议笔记",
+      "summary_zh": "基于 Rust/GPUI 的会议笔记应用，直接采集设备音频，笔记与转写存入本地 SQLite。支持选择设备端模型、自带 API Key 或可选云服务，并通过本地 CLI/MCP 提供会议资料访问。",
+      "editorial_reason_zh": "适合需要控制资料存放位置和模型选择的用户。今天采集的 README 将语音与智能设置分别列为 Voice 和 Intelligence，同步设置列为 Sync；这些是当前文档入口，本期未验证对应发行包界面。"
+    },
+    {
+      "rank": 8,
+      "repo": "NVIDIA/physicsnemo",
+      "language": "Python",
+      "stars": 4132,
+      "daily": 304,
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "metadata": {
+        "full_name": "NVIDIA/physicsnemo",
+        "language": "Python",
+        "stargazers_count": 4132,
+        "default_branch": "main",
+        "archived": false,
+        "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+        "html_url": "https://github.com/NVIDIA/physicsnemo",
+        "readme_url": "https://github.com/NVIDIA/physicsnemo/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/NVIDIA/physicsnemo/blob/main/README.md",
+      "category": "科学机器学习",
+      "summary_zh": "基于 PyTorch 的物理机器学习框架，提供可复用组件与端到端训练配方。支持网格、点云、图等科学数据表示，并展示空气动力学、天气、结构与制造等领域的模型工作流。",
+      "editorial_reason_zh": "适合从已有仿真数据探索代理模型和科学 AI 训练。框架强调可组合组件及跨 GPU 切分高分辨率样本；具体精度、外推能力和收益仍需在自己的数据与物理问题上验证。"
+    },
+    {
+      "rank": 9,
+      "repo": "antirez/ds4",
+      "language": "C",
+      "stars": 24865,
+      "daily": 77,
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "metadata": {
+        "full_name": "antirez/ds4",
+        "language": "C",
+        "stargazers_count": 24865,
+        "default_branch": "main",
+        "archived": false,
+        "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+        "html_url": "https://github.com/antirez/ds4",
+        "readme_url": "https://github.com/antirez/ds4/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/antirez/ds4/blob/main/README.md",
+      "category": "本地模型推理",
+      "summary_zh": "当前 README 将项目称为 DwarfStar：一个以 C 构建、面向少量模型做专门优化的原生推理引擎，提供 Metal、CUDA 和部分 ROCm 硬件路径，以及命令行、HTTP 服务和编码智能体入口。",
+      "editorial_reason_zh": "适合研究高内存个人设备上的本地模型运行与硬件取舍。它并非通用 GGUF 运行器，需要项目配套的模型文件；README 仍标为 Beta，硬件范围、内存需求和模型支持应按当前指南核对。"
+    },
+    {
+      "rank": 12,
+      "repo": "immich-app/immich",
+      "language": "TypeScript",
+      "stars": 122328,
+      "daily": 165,
+      "description": "High performance self-hosted photo and video management solution.",
+      "metadata": {
+        "full_name": "immich-app/immich",
+        "language": "TypeScript",
+        "stargazers_count": 122329,
+        "default_branch": "main",
+        "archived": false,
+        "description": "High performance self-hosted photo and video management solution.",
+        "html_url": "https://github.com/immich-app/immich",
+        "readme_url": "https://github.com/immich-app/immich/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/immich-app/immich/blob/main/README.md",
+      "category": "自托管照片与视频",
+      "summary_zh": "自托管照片和视频管理系统，提供移动端上传与备份、相册共享、元数据浏览，以及按对象、人脸和 CLIP 搜索。README 列出移动端和 Web 的能力差异，也提供多用户、只读图库和自定义存储结构等功能。",
+      "editorial_reason_zh": "适合希望掌握个人媒体存储、同时保留便捷检索体验的用户。媒体管理服务与独立备份承担不同职责；项目自身提醒保留 3-2-1 备份，迁移前可先用少量样本核对元数据、目录和恢复流程。"
+    },
+    {
+      "rank": 13,
+      "repo": "google-gemini/gemini-skills",
+      "language": "Python",
+      "stars": 7099,
+      "daily": 464,
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "metadata": {
+        "full_name": "google-gemini/gemini-skills",
+        "language": "Python",
+        "stargazers_count": 7100,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "html_url": "https://github.com/google-gemini/gemini-skills",
+        "readme_url": "https://github.com/google-gemini/gemini-skills/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/google-gemini/gemini-skills/blob/main/README.md",
+      "category": "API 开发上下文",
+      "summary_zh": "围绕 Gemini API、SDK 和模型交互的技能库，涵盖应用开发、命令行、Embedding/RAG 与实时音视频。README 还明确提示 Vertex AI 相关技能已迁移至 google/skills 的对应目录。",
+      "editorial_reason_zh": "适合补充模型训练知识之外的接口和 SDK 用法。持续变化的能力需要配合当前官方文档核对；仓库声明并非 Google 官方支持产品，技能存在不等于所涉服务均已对每个账户开放。"
+    }
+  ]
+}
