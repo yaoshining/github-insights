@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-21",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-21T09:03:28.666713+08:00",
+  "verified_at": "2026-12-21T09:03:56.254441+08:00",
+  "trending_returned_count": 14,
+  "selection_note": "从本次 Trending 返回的 14 个项目中，按三维模型、动效与语音制作、智能体交互与运行框架、本地推理及自托管应用等主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "google/GNM",
+      "language": "Python",
+      "stars": 4245,
+      "daily": 1240,
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "metadata": {
+        "full_name": "google/GNM",
+        "language": "Python",
+        "stargazers_count": 4245,
+        "default_branch": "main",
+        "archived": false,
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "html_url": "https://github.com/google/GNM",
+        "readme_url": "https://github.com/google/GNM/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/google/GNM/blob/main/README.md",
+      "category": "三维人体建模",
+      "summary_zh": "Google 的参数化人体模型与感知工具生态，目前包括 GNM Head 三维人头统计模型，以及单目推断和拟合套件 GNM Prediction。官方 README 将 Prediction 的首个版本公告标为 2026 年 12 月 17 日，属于近期动态，并非今天新发布。",
+      "editorial_reason_zh": "适合关注计算机视觉、数字人和三维图形的开发者研究形状表示与图像拟合如何衔接。项目仍在逐步扩展，当前已交付的人头与感知组件应与完整人体生态的路线图区分。"
+    },
+    {
+      "rank": 2,
+      "repo": "HiveForensics-AI/knolo-core",
+      "language": "JavaScript",
+      "stars": 821,
+      "daily": 327,
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "metadata": {
+        "full_name": "HiveForensics-AI/knolo-core",
+        "language": "JavaScript",
+        "stargazers_count": 822,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+        "html_url": "https://github.com/HiveForensics-AI/knolo-core",
+        "readme_url": "https://github.com/HiveForensics-AI/knolo-core/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/HiveForensics-AI/knolo-core/blob/main/README.md",
+      "category": "可携带知识包",
+      "summary_zh": "将知识打包为 Knowledge Image，由其他智能体在本地挂载和检索，并保留来源与使用回执。框架强调可检查的知识资产、确定性检索和可迁移存储；模型调用与智能体运行仍由宿主负责。",
+      "editorial_reason_zh": "值得关注的是把知识内容及使用记录从单一应用中分离。README 明确区分完整性核验、证据要求满足和事实正确性：能追溯用了哪些材料，并不意味着材料中的主张或最终答案已被证明。"
+    },
+    {
+      "rank": 3,
+      "repo": "Leonxlnx/cinetic",
+      "language": "TypeScript",
+      "stars": 6889,
+      "daily": 1369,
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "metadata": {
+        "full_name": "Leonxlnx/cinetic",
+        "language": "TypeScript",
+        "stargazers_count": 6889,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "html_url": "https://github.com/Leonxlnx/cinetic",
+        "readme_url": "https://github.com/Leonxlnx/cinetic/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/Leonxlnx/cinetic/blob/main/README.md",
+      "category": "代码驱动动效",
+      "summary_zh": "Cinetic Studio 为编码智能体提供动效制作流程，覆盖脚本、图形动画、音乐剪辑与导出检查，交付视频和可继续修改的源代码。README 展示 v3 Studio，以及仍可用于既有项目的 Cinetic 2 Remotion 工具包。",
+      "editorial_reason_zh": "值得关注的是把分镜、节奏和最终文件检查纳入可修改的代码工程。适合产品演示和解释性短片；技能包许可与音乐、演示片素材许可分开，复用时要逐项核对。"
+    },
+    {
+      "rank": 4,
+      "repo": "ag-ui-protocol/ag-ui",
+      "language": "TypeScript",
+      "stars": 23348,
+      "daily": 57,
+      "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+      "metadata": {
+        "full_name": "ag-ui-protocol/ag-ui",
+        "language": "TypeScript",
+        "stargazers_count": 23348,
+        "default_branch": "main",
+        "archived": false,
+        "description": "AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.",
+        "html_url": "https://github.com/ag-ui-protocol/ag-ui",
+        "readme_url": "https://github.com/ag-ui-protocol/ag-ui/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/ag-ui-protocol/ag-ui/blob/main/README.md",
+      "category": "智能体交互协议",
+      "summary_zh": "AG-UI 用双向事件流连接智能体与用户应用，统一流式消息、工具调用、共享状态和人工介入等交互。当前 README 介绍稳定的 1.0 规范，以及 TypeScript、Python 和 .NET SDK；可与 MCP、A2A 等协议配合。",
+      "editorial_reason_zh": "适合需要让同一智能体服务 Web、移动端或终端的团队。协议把交互状态从具体框架中抽离，但接入后仍需验证中断恢复、工具结果和状态同步；这里记录当前文档能力，不将 1.0 视作今天的新发布。"
+    },
+    {
+      "rank": 5,
+      "repo": "1jehuang/jcode",
+      "language": "Rust",
+      "stars": 23063,
+      "daily": 180,
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "metadata": {
+        "full_name": "1jehuang/jcode",
+        "language": "Rust",
+        "stargazers_count": 23063,
+        "default_branch": "master",
+        "archived": false,
+        "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+        "html_url": "https://github.com/1jehuang/jcode",
+        "readme_url": "https://github.com/1jehuang/jcode/blob/master/README.md"
+      },
+      "readme_url": "https://github.com/1jehuang/jcode/blob/master/README.md",
+      "category": "编码智能体运行框架",
+      "summary_zh": "Rust 编写的编码智能体工具，通过共享后台进程运行多个会话，支持智能体间消息协作、多种模型提供方，以及修改、构建和重载自身代码的开发模式。",
+      "editorial_reason_zh": "适合关注多会话资源开销与长时间编码工作流的开发者。README 公布了 12 月 20 日的内存测量方法和原始记录，其中部分负载使用脚本化模型回复；这些条件不能直接代表真实项目中的综合性能。"
+    },
+    {
+      "rank": 6,
+      "repo": "antirez/ds4",
+      "language": "C",
+      "stars": 25048,
+      "daily": 202,
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "metadata": {
+        "full_name": "antirez/ds4",
+        "language": "C",
+        "stargazers_count": 25048,
+        "default_branch": "main",
+        "archived": false,
+        "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+        "html_url": "https://github.com/antirez/ds4",
+        "readme_url": "https://github.com/antirez/ds4/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/antirez/ds4/blob/main/README.md",
+      "category": "本地模型推理",
+      "summary_zh": "当前 README 将项目称为 DwarfStar：一个以 C 构建、面向少量模型做专门优化的原生推理引擎，提供 Metal、CUDA 和部分 ROCm 硬件路径，以及命令行、HTTP 服务和编码智能体入口。",
+      "editorial_reason_zh": "适合研究高内存个人设备上的本地模型运行与硬件取舍。它并非通用 GGUF 运行器，需要项目配套的模型文件；README 仍标为 Beta，硬件范围、内存需求和模型支持应按当前指南核对。"
+    },
+    {
+      "rank": 8,
+      "repo": "google-research/harness2",
+      "language": "Python",
+      "stars": 30920,
+      "daily": 352,
+      "description": "",
+      "metadata": {
+        "full_name": "google-research/harness2",
+        "language": "Python",
+        "stargazers_count": 30920,
+        "default_branch": "main",
+        "archived": false,
+        "description": null,
+        "html_url": "https://github.com/google-research/harness2",
+        "readme_url": "https://github.com/google-research/harness2/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/google-research/harness2/blob/main/README.md",
+      "category": "智能体运行框架研究",
+      "summary_zh": "Harness² 在固定模型权重的情况下优化提示、工具指引、记忆和技能等外围组件。通过提出修改、试运行与组合结果来改进当前任务的执行框架，并保留经证据支持的经验；支持并行和顺序迭代及 OpenCode、Codex 执行器。",
+      "editorial_reason_zh": "适合研究模型之外的工程配置如何影响任务表现。复现时应区分改进过程与独立评估，限制对公开答案和评分规则的网络访问，并核对执行器权限及 API 成本；项目声明并非 Google 官方支持产品。"
+    },
+    {
+      "rank": 10,
+      "repo": "fastrepl/anarlog",
+      "language": "Rust",
+      "stars": 11784,
+      "daily": 533,
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "metadata": {
+        "full_name": "fastrepl/anarlog",
+        "language": "Rust",
+        "stargazers_count": 11785,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "html_url": "https://github.com/fastrepl/anarlog",
+        "readme_url": "https://github.com/fastrepl/anarlog/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/fastrepl/anarlog/blob/main/README.md",
+      "category": "本地会议笔记",
+      "summary_zh": "基于 Rust/GPUI 的会议笔记应用，直接采集设备音频，笔记与转写存入本地 SQLite。支持选择设备端模型、自带 API Key 或可选云服务，并通过本地 CLI/MCP 提供会议资料访问。",
+      "editorial_reason_zh": "值得关注的是把录音、转写和资料检索连接为个人工作流，并允许选择推理位置。设备端、自带密钥与云服务的数据路径不同；Windows 和 Linux 的 Beta 状态、实时与批量能力应按平台说明核对。"
+    },
+    {
+      "rank": 11,
+      "repo": "immich-app/immich",
+      "language": "TypeScript",
+      "stars": 122977,
+      "daily": 682,
+      "description": "High performance self-hosted photo and video management solution.",
+      "metadata": {
+        "full_name": "immich-app/immich",
+        "language": "TypeScript",
+        "stargazers_count": 122977,
+        "default_branch": "main",
+        "archived": false,
+        "description": "High performance self-hosted photo and video management solution.",
+        "html_url": "https://github.com/immich-app/immich",
+        "readme_url": "https://github.com/immich-app/immich/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/immich-app/immich/blob/main/README.md",
+      "category": "自托管照片与视频",
+      "summary_zh": "自托管照片和视频管理系统，提供移动端上传与备份、相册共享、元数据浏览，以及按对象、人脸和 CLIP 搜索。README 列出移动端和 Web 的能力差异，也提供多用户、只读图库和自定义存储结构等功能。",
+      "editorial_reason_zh": "适合希望掌握个人媒体存储、同时保留便捷检索体验的用户。媒体管理服务与独立备份承担不同职责；项目自身提醒保留 3-2-1 备份，迁移前可先用少量样本核对元数据、目录和恢复流程。"
+    },
+    {
+      "rank": 14,
+      "repo": "debpalash/VoiceStudio",
+      "language": "Python",
+      "stars": 131521,
+      "daily": 659,
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "metadata": {
+        "full_name": "debpalash/VoiceStudio",
+        "language": "Python",
+        "stargazers_count": 131523,
+        "default_branch": "main",
+        "archived": false,
+        "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "html_url": "https://github.com/debpalash/VoiceStudio",
+        "readme_url": "https://github.com/debpalash/VoiceStudio/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/debpalash/VoiceStudio/blob/main/README.md",
+      "category": "本地语音制作",
+      "summary_zh": "在自有设备上提供语音设计、视频配音、听写、转写和有声内容批处理，并可通过本地 API、MCP、配方和监控目录串联工作流。模型管理器允许按需选择并下载不同语音引擎。",
+      "editorial_reason_zh": "适合把语音生成与后期处理接入本地创作流程。应用代码与模型权重许可需分别检查：当前 README 将默认 OmniVoice 权重标为非商用；平台与加速支持也随引擎而异，不能把应用可运行等同于所有模型能力一致。"
+    }
+  ]
+}
