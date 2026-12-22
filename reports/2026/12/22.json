@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-22",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-22T08:58:31.887878+08:00",
+  "verified_at": "2026-12-22T08:58:53.938450+08:00",
+  "trending_returned_count": 15,
+  "selection_note": "从本次 Trending 返回的 15 个项目中，按三维模型、动效与语音制作、智能体技能与知识管理、家庭设备及 AI 存储等主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "Leonxlnx/cinetic",
+      "language": "TypeScript",
+      "stars": 8849,
+      "daily": 1926,
+      "metadata": {
+        "full_name": "Leonxlnx/cinetic",
+        "language": "TypeScript",
+        "stargazers_count": 8851,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "html_url": "https://github.com/Leonxlnx/cinetic",
+        "readme_url": "https://github.com/Leonxlnx/cinetic/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/Leonxlnx/cinetic/blob/main/README.md",
+      "category": "代码驱动动效",
+      "summary_zh": "Cinetic Studio 为编码智能体提供动效制作流程，覆盖脚本、图形动画、音乐剪辑与导出检查，交付视频和可继续修改的源代码。README 展示 v3 Studio，以及仍可用于既有项目的 Cinetic 2 Remotion 工具包。",
+      "editorial_reason_zh": "值得关注的是把分镜、节奏和最终文件检查纳入可修改的代码工程。适合产品演示和解释性短片；技能包许可与音乐、演示片素材许可分开，复用时要逐项核对。"
+    },
+    {
+      "rank": 2,
+      "repo": "google/GNM",
+      "language": "Python",
+      "stars": 6657,
+      "daily": 1839,
+      "metadata": {
+        "full_name": "google/GNM",
+        "language": "Python",
+        "stargazers_count": 6660,
+        "default_branch": "main",
+        "archived": false,
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "html_url": "https://github.com/google/GNM",
+        "readme_url": "https://github.com/google/GNM/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/google/GNM/blob/main/README.md",
+      "category": "三维人体模型预览",
+      "summary_zh": "Google 的参数化人体模型生态已扩展到 GNM Shape：包含 GNM Head，以及统一身体、头部和双手的 GNM Body 预览；感知套件当前称为 GNM Head Prediction。README 将人体模型预览公告标为 2026 年 12 月 21 日，是昨天发布的近期动态。",
+      "editorial_reason_zh": "从人头几何扩展到全身与手部表示，值得三维视觉和数字人开发者关注。人体部分仍明确标为预览，不能把形状模型的范围直接当成单目预测套件已支持的全部范围；选型时需分别核对模型与感知组件。"
+    },
+    {
+      "rank": 4,
+      "repo": "debpalash/VoiceStudio",
+      "language": "Python",
+      "stars": 133161,
+      "daily": 1640,
+      "metadata": {
+        "full_name": "debpalash/VoiceStudio",
+        "language": "Python",
+        "stargazers_count": 133162,
+        "default_branch": "main",
+        "archived": false,
+        "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "html_url": "https://github.com/debpalash/VoiceStudio",
+        "readme_url": "https://github.com/debpalash/VoiceStudio/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/debpalash/VoiceStudio/blob/main/README.md",
+      "category": "本地语音制作",
+      "summary_zh": "在自有设备上提供语音设计、视频配音、听写、转写和有声内容批处理，并可通过本地 API、MCP、配方和监控目录串联工作流。模型管理器允许按需选择并下载不同语音引擎。",
+      "editorial_reason_zh": "适合把语音生成与后期处理接入本地创作流程。应用代码与模型权重许可需分别检查：当前 README 将默认 OmniVoice 权重标为非商用；平台与加速支持也随引擎而异，不能把应用可运行等同于所有模型能力一致。"
+    },
+    {
+      "rank": 5,
+      "repo": "fastrepl/anarlog",
+      "language": "Rust",
+      "stars": 12542,
+      "daily": 793,
+      "metadata": {
+        "full_name": "fastrepl/anarlog",
+        "language": "Rust",
+        "stargazers_count": 12542,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "html_url": "https://github.com/fastrepl/anarlog",
+        "readme_url": "https://github.com/fastrepl/anarlog/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/fastrepl/anarlog/blob/main/README.md",
+      "category": "本地会议笔记",
+      "summary_zh": "基于 Rust/GPUI 的会议笔记应用，直接采集设备音频，笔记与转写存入本地 SQLite。支持选择设备端模型、自带 API Key 或可选云服务，并通过本地 CLI/MCP 提供会议资料访问。",
+      "editorial_reason_zh": "值得关注的是把录音、转写和资料检索连接为个人工作流，并允许选择推理位置。设备端、自带密钥与云服务的数据路径不同；Windows 和 Linux 的 Beta 状态、实时与批量能力应按平台说明核对。"
+    },
+    {
+      "rank": 8,
+      "repo": "scenario-labs/skills",
+      "language": "Python",
+      "stars": 5684,
+      "daily": 115,
+      "metadata": {
+        "full_name": "scenario-labs/skills",
+        "language": "Python",
+        "stargazers_count": 5685,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
+        "html_url": "https://github.com/scenario-labs/skills",
+        "readme_url": "https://github.com/scenario-labs/skills/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/scenario-labs/skills/blob/main/README.md",
+      "category": "创作技能与工具集",
+      "summary_zh": "为编码智能体提供图像、视频、音频、纹理和三维资产等创作技能，通过 Scenario MCP 调用相应服务。仓库另有驱动本机 Blender、Maya、Unity 等软件的专家工具集，后者依赖对应应用而非 Scenario MCP。",
+      "editorial_reason_zh": "适合将素材生成、模型选择和后期处理组织成可复用流程。两类工具的连接方式与前提不同，服务类技能需要账户或 API 接入；应先按具体任务选择，再检查工具族文档中已验证的范围。"
+    },
+    {
+      "rank": 9,
+      "repo": "affaan-m/ECC",
+      "language": "JavaScript",
+      "stars": 326317,
+      "daily": 616,
+      "metadata": {
+        "full_name": "affaan-m/ECC",
+        "language": "JavaScript",
+        "stargazers_count": 326317,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
+        "html_url": "https://github.com/affaan-m/ECC",
+        "readme_url": "https://github.com/affaan-m/ECC/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/affaan-m/ECC/blob/main/README.md",
+      "category": "智能体工程工作流",
+      "summary_zh": "面向 Claude Code、Codex 等编码工具的工程工作流集合，覆盖计划、测试、实现、评审、验证与经验保留，提供技能、专用智能体、规则、Hooks 和记忆组件。README 明确不同宿主的支持程度并不相同。",
+      "editorial_reason_zh": "适合将重复的工程要求沉淀成团队可检查的流程。采用时可先选常用语言规则和少量技能，核对宿主支持矩阵与安装范围；同一宿主叠加完整手动安装和插件安装，可能重复加载命令、Hooks 或配置。"
+    },
+    {
+      "rank": 10,
+      "repo": "1jehuang/jcode",
+      "language": "Rust",
+      "stars": 23438,
+      "daily": 442,
+      "metadata": {
+        "full_name": "1jehuang/jcode",
+        "language": "Rust",
+        "stargazers_count": 23438,
+        "default_branch": "master",
+        "archived": false,
+        "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+        "html_url": "https://github.com/1jehuang/jcode",
+        "readme_url": "https://github.com/1jehuang/jcode/blob/master/README.md"
+      },
+      "readme_url": "https://github.com/1jehuang/jcode/blob/master/README.md",
+      "category": "编码智能体运行框架",
+      "summary_zh": "Rust 编写的编码智能体工具，通过共享后台进程运行多个会话，支持智能体间消息协作、多种模型提供方，以及修改、构建和重载自身代码的开发模式。",
+      "editorial_reason_zh": "适合关注多会话资源开销与长时间编码工作流的开发者。README 公布了 12 月 20 日的内存测量方法和原始记录，其中部分负载使用脚本化模型回复；这些条件不能直接代表真实项目中的综合性能。"
+    },
+    {
+      "rank": 11,
+      "repo": "HuskerMinion/techo5",
+      "language": "Go",
+      "stars": 1722,
+      "daily": 159,
+      "metadata": {
+        "full_name": "HuskerMinion/techo5",
+        "language": "Go",
+        "stargazers_count": 1722,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open firmware for the Echo Show 5, 1st and 2nd gen: Alpine Linux instead of Android, no Alexa. A local Home Assistant voice satellite with its own touch screen, on-device wake word, SSH and A/B over-the-air updates.",
+        "html_url": "https://github.com/HuskerMinion/techo5",
+        "readme_url": "https://github.com/HuskerMinion/techo5/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/HuskerMinion/techo5/blob/main/README.md",
+      "category": "本地家庭语音终端",
+      "summary_zh": "为部分 Echo 和智能屏提供基于 Alpine Linux 的固件，将设备接入 Home Assistant，支持本机唤醒词、触屏界面、媒体播放及 A/B 更新回退。README 另列 TECHO5 Panel Android 应用，用于部分平板和 Meta Portal。",
+      "editorial_reason_zh": "适合关注旧硬件再利用与家庭本地语音交互的开发者。设备型号和支持成熟度需逐项核对，部分仅在少量设备上验证；断网语音控制还要求 Home Assistant 使用本地处理流程，不能只看终端是否本地运行。"
+    },
+    {
+      "rank": 12,
+      "repo": "HiveForensics-AI/knolo-core",
+      "language": "JavaScript",
+      "stars": 1199,
+      "daily": 471,
+      "metadata": {
+        "full_name": "HiveForensics-AI/knolo-core",
+        "language": "JavaScript",
+        "stargazers_count": 1199,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+        "html_url": "https://github.com/HiveForensics-AI/knolo-core",
+        "readme_url": "https://github.com/HiveForensics-AI/knolo-core/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/HiveForensics-AI/knolo-core/blob/main/README.md",
+      "category": "可携带知识包",
+      "summary_zh": "将知识打包为 Knowledge Image，由其他智能体在本地挂载和检索，并保留来源与使用回执。框架强调可检查的知识资产、确定性检索和可迁移存储；模型调用与智能体运行仍由宿主负责。",
+      "editorial_reason_zh": "值得关注的是把知识内容及使用记录从单一应用中分离。README 明确区分完整性核验、证据要求满足和事实正确性：能追溯用了哪些材料，并不意味着材料中的主张或最终答案已被证明。"
+    },
+    {
+      "rank": 13,
+      "repo": "deepseek-ai/3FS",
+      "language": "C++",
+      "stars": 11603,
+      "daily": 396,
+      "metadata": {
+        "full_name": "deepseek-ai/3FS",
+        "language": "C++",
+        "stargazers_count": 11603,
+        "default_branch": "vnext",
+        "archived": false,
+        "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+        "html_url": "https://github.com/deepseek-ai/3FS",
+        "readme_url": "https://github.com/deepseek-ai/3FS/blob/vnext/README.md"
+      },
+      "readme_url": "https://github.com/deepseek-ai/3FS/blob/vnext/README.md",
+      "category": "AI 分布式存储",
+      "summary_zh": "Fire-Flyer File System 面向 AI 训练和推理，利用 SSD 与 RDMA 网络提供共享存储，覆盖训练数据、检查点与推理 KVCache。当前默认 vnext 分支的 README 明确新增纠删码支持和直接访问存储块接口的专用 KVCache 客户端。",
+      "editorial_reason_zh": "适合研究计算与存储分离，以及模型推理缓存如何扩展容量。本期介绍的是当前 vnext 分支，不能等同于旧 main 的功能；官方性能数据基于大规模专用集群，不能直接外推到普通服务器或家庭 NAS。"
+    }
+  ]
+}
