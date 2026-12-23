@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-23",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-23T08:59:11.148512+08:00",
+  "verified_at": "2026-12-23T08:59:37.190611+08:00",
+  "trending_returned_count": 20,
+  "selection_note": "从本次 Trending 返回的 20 个项目中，按电脑操作智能体、三维模型、AI 存储、开发技能与评审、前端框架及界面动效等主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "NVIDIA/NOCA",
+      "language": "Python",
+      "stars": 8776,
+      "daily": 2518,
+      "metadata": {
+        "full_name": "NVIDIA/NOCA",
+        "language": "Python",
+        "stargazers_count": 8780,
+        "default_branch": "main",
+        "archived": false,
+        "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "html_url": "https://github.com/NVIDIA/NOCA",
+        "readme_url": "https://github.com/NVIDIA/NOCA/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/NVIDIA/NOCA/blob/main/README.md",
+      "category": "电脑操作智能体实验",
+      "summary_zh": "NVIDIA Open Computer Agent 是面向研究的实验性工具包，可通过 CLI 在隔离目标机器上组织桌面、浏览器与终端任务，配置规划和执行模型，并检查工具审批、行动记录与结果。智能体运行在 OpenShell 沙箱中，目标机器与沙箱相互分离。",
+      "editorial_reason_zh": "适合研究跨应用任务的执行过程和失败原因。值得注意的是目标机器控制器使用目标用户会话，不能把智能体沙箱边界直接等同于目标桌面的权限边界；可先用隔离环境中的可重复样例评估。"
+    },
+    {
+      "rank": 2,
+      "repo": "google/GNM",
+      "language": "Python",
+      "stars": 8214,
+      "daily": 2312,
+      "metadata": {
+        "full_name": "google/GNM",
+        "language": "Python",
+        "stargazers_count": 8214,
+        "default_branch": "main",
+        "archived": false,
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "html_url": "https://github.com/google/GNM",
+        "readme_url": "https://github.com/google/GNM/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/google/GNM/blob/main/README.md",
+      "category": "三维人体模型预览",
+      "summary_zh": "Google 的参数化人体模型生态已扩展到 GNM Shape：包含 GNM Head，以及统一身体、头部和双手的 GNM Body 预览；感知套件当前称为 GNM Head Prediction。README 将人体模型预览公告标为 2026 年 12 月 21 日，属于近期发布动态，并非今天的新发布。",
+      "editorial_reason_zh": "从人头几何扩展到全身与手部表示，值得三维视觉和数字人开发者关注。人体部分仍明确标为预览，不能把形状模型的范围直接当成单目预测套件已支持的全部范围；选型时需分别核对模型与感知组件。"
+    },
+    {
+      "rank": 3,
+      "repo": "deepseek-ai/3FS",
+      "language": "C++",
+      "stars": 12133,
+      "daily": 568,
+      "metadata": {
+        "full_name": "deepseek-ai/3FS",
+        "language": "C++",
+        "stargazers_count": 12133,
+        "default_branch": "vnext",
+        "archived": false,
+        "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+        "html_url": "https://github.com/deepseek-ai/3FS",
+        "readme_url": "https://github.com/deepseek-ai/3FS/blob/vnext/README.md"
+      },
+      "readme_url": "https://github.com/deepseek-ai/3FS/blob/vnext/README.md",
+      "category": "AI 分布式存储",
+      "summary_zh": "Fire-Flyer File System 面向 AI 训练和推理，利用 SSD 与 RDMA 网络提供共享存储，覆盖训练数据、检查点与推理 KVCache。当前默认 vnext 分支的 README 明确新增纠删码支持和直接访问存储块接口的专用 KVCache 客户端。",
+      "editorial_reason_zh": "适合研究计算与存储分离，以及模型推理缓存如何扩展容量。本期介绍的是当前 vnext 分支，不能等同于旧 main 的功能；官方性能数据基于大规模专用集群，不能直接外推到普通服务器或家庭 NAS。"
+    },
+    {
+      "rank": 5,
+      "repo": "google/skills",
+      "language": "Python",
+      "stars": 26734,
+      "daily": 117,
+      "metadata": {
+        "full_name": "google/skills",
+        "language": "Python",
+        "stargazers_count": 26735,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Agent Skills for Google products and technologies",
+        "html_url": "https://github.com/google/skills",
+        "readme_url": "https://github.com/google/skills/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/google/skills/blob/main/README.md",
+      "category": "产品与云服务技能",
+      "summary_zh": "Google 产品与技术的 Agent Skills 集合，涵盖 Google Cloud 入门、身份与权限、架构方案、AI 开发和基础设施等任务。可按具体技能、目标智能体及项目或全局范围选择安装，并通过更新命令维护已有技能。",
+      "editorial_reason_zh": "适合为常用产品工作流补充可检索的操作知识。技能目录包含跨产品方案，采用前应核对所依赖服务、账户权限和当前接口；安装技能本身并不意味着相应云资源已经配置完成。"
+    },
+    {
+      "rank": 8,
+      "repo": "google-research/harness2",
+      "language": "Python",
+      "stars": 32444,
+      "daily": 510,
+      "metadata": {
+        "full_name": "google-research/harness2",
+        "language": "Python",
+        "stargazers_count": 32444,
+        "default_branch": "main",
+        "archived": false,
+        "description": null,
+        "html_url": "https://github.com/google-research/harness2",
+        "readme_url": "https://github.com/google-research/harness2/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/google-research/harness2/blob/main/README.md",
+      "category": "智能体运行框架研究",
+      "summary_zh": "Harness² 在固定模型权重的情况下优化提示、工具指引、记忆和技能等外围组件。通过提出修改、试运行与组合结果来改进当前任务的执行框架，并保留经证据支持的经验；支持并行和顺序迭代及 OpenCode、Codex 执行器。",
+      "editorial_reason_zh": "适合研究模型之外的工程配置如何影响任务表现。复现时应区分改进过程与独立评估，限制对公开答案和评分规则的网络访问，并核对执行器权限及 API 成本；项目声明并非 Google 官方支持产品。"
+    },
+    {
+      "rank": 9,
+      "repo": "alibaba/open-code-review",
+      "language": "Go",
+      "stars": 59995,
+      "daily": 63,
+      "metadata": {
+        "full_name": "alibaba/open-code-review",
+        "language": "Go",
+        "stargazers_count": 59995,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "html_url": "https://github.com/alibaba/open-code-review",
+        "readme_url": "https://github.com/alibaba/open-code-review/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/alibaba/open-code-review/blob/main/README.md",
+      "category": "结构化代码评审",
+      "summary_zh": "AI 代码评审 CLI，读取 Git diff 后结合代码搜索和完整文件上下文生成行级评审意见，也可扫描整个文件。架构将文件选择、关联文件分组和规则匹配等确定性步骤，与模型驱动的上下文检索结合。",
+      "editorial_reason_zh": "适合希望把评审结果接入工程流程的团队。可用真实变更同时检查意见定位、误报、遗漏、耗时和 Token 开销；配置模型端点时也需确认代码传输范围，模型输出仍需人工复核。"
+    },
+    {
+      "rank": 13,
+      "repo": "twbs/bootstrap",
+      "language": "JavaScript",
+      "stars": 175396,
+      "daily": 22,
+      "metadata": {
+        "full_name": "twbs/bootstrap",
+        "language": "JavaScript",
+        "stargazers_count": 175396,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+        "html_url": "https://github.com/twbs/bootstrap",
+        "readme_url": "https://github.com/twbs/bootstrap/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/twbs/bootstrap/blob/main/README.md",
+      "category": "响应式界面框架",
+      "summary_zh": "提供响应式布局、CSS 工具类和 JavaScript 组件的前端框架。当前默认分支用于 Bootstrap 6 开发，README 的快速开始指向 6.0.0-alpha.2；Bootstrap 5 的源码与文档入口位于 v5-dev 分支。",
+      "editorial_reason_zh": "适合跟踪成熟组件体系的下一代开发方向。比较或迁移时应先锁定所用大版本，再核对组件行为、依赖与样式兼容性；本期记录开发分支状态，不将 alpha 版本称为稳定发行版。"
+    },
+    {
+      "rank": 16,
+      "repo": "earendil-works/pi",
+      "language": "TypeScript",
+      "stars": 128540,
+      "daily": 321,
+      "metadata": {
+        "full_name": "earendil-works/pi",
+        "language": "TypeScript",
+        "stargazers_count": 128540,
+        "default_branch": "main",
+        "archived": false,
+        "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
+        "html_url": "https://github.com/earendil-works/pi",
+        "readme_url": "https://github.com/earendil-works/pi/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/earendil-works/pi/blob/main/README.md",
+      "category": "可扩展智能体工具包",
+      "summary_zh": "Pi 提供精简的编码智能体 CLI，以及统一模型 API、工具调用运行时和终端界面等 TypeScript 库。可通过扩展、技能、提示模板和主题定制，并支持交互、JSON 输出、RPC 与 SDK 集成。",
+      "editorial_reason_zh": "适合需要自行组合智能体行为和应用接口的开发者。README 明确未内置限制文件、进程、网络或凭据访问的权限系统；运行边界需要由容器、沙箱或宿主环境承担，不能仅凭精简架构假定隔离已完成。"
+    },
+    {
+      "rank": 17,
+      "repo": "Jakubantalik/transitions.dev",
+      "language": "HTML",
+      "stars": 7459,
+      "daily": 127,
+      "metadata": {
+        "full_name": "Jakubantalik/transitions.dev",
+        "language": "HTML",
+        "stargazers_count": 7460,
+        "default_branch": "main",
+        "archived": false,
+        "description": "UI motion agent, a library of 43+ crafted transitions, a skill that fits your workflow.",
+        "html_url": "https://github.com/Jakubantalik/transitions.dev",
+        "readme_url": "https://github.com/Jakubantalik/transitions.dev/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/Jakubantalik/transitions.dev/blob/main/README.md",
+      "category": "可复用界面动效",
+      "summary_zh": "交互式 CSS 过渡效果集合，为卡片、菜单、模态框和状态变化等场景提供可复制代码、CLI 与智能体技能。代码片段使用语义化自定义属性和独立类名，并包含 prefers-reduced-motion 适配；Refine 工具可在运行中的应用里预览可撤销的调整。",
+      "editorial_reason_zh": "适合把动效细节从演示转化为可检查的组件行为。可先用免费片段验证现有页面的布局和减少动画偏好；仓库也包含需登录获取的 Pro 内容，公开 CLI 与全部效果源码的可用范围应分开判断。"
+    },
+    {
+      "rank": 18,
+      "repo": "vitejs/vite",
+      "language": "TypeScript",
+      "stars": 84785,
+      "daily": 42,
+      "metadata": {
+        "full_name": "vitejs/vite",
+        "language": "TypeScript",
+        "stargazers_count": 84785,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Next generation frontend tooling. It's fast!",
+        "html_url": "https://github.com/vitejs/vite",
+        "readme_url": "https://github.com/vitejs/vite/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/vitejs/vite/blob/main/README.md",
+      "category": "前端开发与构建",
+      "summary_zh": "现代 Web 项目的开发和构建工具，开发服务器基于原生 ES 模块提供热更新，当前 README 将生产构建描述为使用 Rolldown 打包，并提供带类型的插件接口与 JavaScript API。",
+      "editorial_reason_zh": "适合关注开发反馈速度、生产构建和插件生态的团队。评估应落到自身依赖图、插件兼容和产物行为；README 描述的是当前仓库状态，不能据此假定旧项目锁定的 Vite 版本已经采用相同构建实现。"
+    }
+  ]
+}
