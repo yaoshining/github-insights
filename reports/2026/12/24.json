@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-24",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-24T08:56:09.757705+08:00",
+  "verified_at": "2026-12-24T08:56:54.796978+08:00",
+  "trending_returned_count": 23,
+  "selection_note": "从本次 Trending 返回的 23 个项目中，按AI 推理与评测、数据校验与事件流、前端与桌面应用、身份管理、应用后端和三维图形等主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "mlflow/mlflow",
+      "language": "Python",
+      "stars": 29447,
+      "daily": 14,
+      "metadata": {
+        "full_name": "mlflow/mlflow",
+        "language": "Python",
+        "stargazers_count": 29450,
+        "default_branch": "master",
+        "archived": false,
+        "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "html_url": "https://github.com/mlflow/mlflow",
+        "readme_url": "https://github.com/mlflow/mlflow/blob/master/README.md"
+      },
+      "readme_url": "https://github.com/mlflow/mlflow/blob/master/README.md",
+      "category": "AI 应用追踪与评测",
+      "summary_zh": "MLflow 提供面向智能体、LLM 应用和机器学习模型的工程平台，涵盖调用追踪、评测、提示词管理及模型实验记录，也支持在自有基础设施上部署。可用于定位调用链问题、比较实验结果和跟踪应用质量。",
+      "editorial_reason_zh": "适合把演示项目推进到持续迭代的团队：先记录失败样本与评测标准，再比较模型或提示词变化，能让改进有据可查。"
+    },
+    {
+      "rank": 2,
+      "repo": "pydantic/pydantic",
+      "language": "Python",
+      "stars": 30135,
+      "daily": 34,
+      "metadata": {
+        "full_name": "pydantic/pydantic",
+        "language": "Python",
+        "stargazers_count": 30136,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Data validation using Python type hints",
+        "html_url": "https://github.com/pydantic/pydantic",
+        "readme_url": "https://github.com/pydantic/pydantic/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/pydantic/pydantic/blob/main/README.md",
+      "category": "Python 数据校验",
+      "summary_zh": "Pydantic 利用 Python 类型提示定义数据结构，并在运行时解析与校验输入。官方示例展示了字符串到数值、日期等类型的转换，适用于接口入参、配置以及结构化数据处理。",
+      "editorial_reason_zh": "推荐关注数据进入系统的边界。类型转换与严格拒绝是不同需求，接入时应明确期望；从 V1 迁移到 V2 也需核对兼容性变化。"
+    },
+    {
+      "rank": 3,
+      "repo": "apache/kafka",
+      "language": "Java",
+      "stars": 34447,
+      "daily": 17,
+      "metadata": {
+        "full_name": "apache/kafka",
+        "language": "Java",
+        "stargazers_count": 34448,
+        "default_branch": "trunk",
+        "archived": false,
+        "description": "Apache Kafka - A distributed event streaming platform",
+        "html_url": "https://github.com/apache/kafka",
+        "readme_url": "https://github.com/apache/kafka/blob/trunk/README.md"
+      },
+      "readme_url": "https://github.com/apache/kafka/blob/trunk/README.md",
+      "category": "事件流与数据管道",
+      "summary_zh": "Apache Kafka 是分布式事件流平台，面向数据管道、流式分析和系统间数据集成。它适合在多个生产与消费系统之间传递事件，让业务数据持续进入下游处理流程。",
+      "editorial_reason_zh": "当多个服务需要围绕同一批事件协作时值得评估；先确定消息保留、消费方式和运维能力，再判断是否需要这类基础设施。"
+    },
+    {
+      "rank": 5,
+      "repo": "sveltejs/svelte",
+      "language": "JavaScript",
+      "stars": 90228,
+      "daily": 24,
+      "metadata": {
+        "full_name": "sveltejs/svelte",
+        "language": "JavaScript",
+        "stargazers_count": 90230,
+        "default_branch": "main",
+        "archived": false,
+        "description": "web development for the rest of us",
+        "html_url": "https://github.com/sveltejs/svelte",
+        "readme_url": "https://github.com/sveltejs/svelte/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/sveltejs/svelte/blob/main/README.md",
+      "category": "编译式前端框架",
+      "summary_zh": "Svelte 将声明式组件编译为更新 DOM 的 JavaScript，用于构建交互式 Web 应用。其核心思路是把组件表达与运行时代码生成连接起来，让开发者从组件层组织页面。",
+      "editorial_reason_zh": "适合用一个实际交互页面比较组件写法与构建产物。这里介绍的是 Svelte 编译器项目，具体应用的路由与部署方案仍应单独选型。"
+    },
+    {
+      "rank": 8,
+      "repo": "vllm-project/vllm",
+      "language": "Python",
+      "stars": 99415,
+      "daily": 55,
+      "metadata": {
+        "full_name": "vllm-project/vllm",
+        "language": "Python",
+        "stargazers_count": 99416,
+        "default_branch": "main",
+        "archived": false,
+        "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+        "html_url": "https://github.com/vllm-project/vllm",
+        "readme_url": "https://github.com/vllm-project/vllm/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/vllm-project/vllm/blob/main/README.md",
+      "category": "大模型推理与服务",
+      "summary_zh": "vLLM 是大模型推理和服务引擎，提供连续批处理、前缀缓存、量化及多种并行能力，并支持兼容 OpenAI 的 API 服务等接口。可用于将模型部署为供应用调用的推理服务。",
+      "editorial_reason_zh": "适合关注吞吐、时延与显存占用的部署团队。应使用目标模型、硬件及真实请求分布测量，不能把引擎功能列表直接视作本地性能保证。"
+    },
+    {
+      "rank": 10,
+      "repo": "electron/electron",
+      "language": "C++",
+      "stars": 124508,
+      "daily": 17,
+      "metadata": {
+        "full_name": "electron/electron",
+        "language": "C++",
+        "stargazers_count": 124510,
+        "default_branch": "main",
+        "archived": false,
+        "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+        "html_url": "https://github.com/electron/electron",
+        "readme_url": "https://github.com/electron/electron/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/electron/electron/blob/main/README.md",
+      "category": "跨平台桌面应用",
+      "summary_zh": "Electron 基于 Chromium 与 Node.js，让开发者使用 JavaScript、HTML 和 CSS 构建桌面应用，并提供 macOS、Windows 和 Linux 的发行二进制。适合将 Web 技术栈用于桌面产品开发。",
+      "editorial_reason_zh": "前端团队可先用 Electron Fiddle 验证桌面 API 和小型交互，再评估完整应用的安装包、资源使用及各平台适配成本。"
+    },
+    {
+      "rank": 16,
+      "repo": "keycloak/keycloak",
+      "language": "Java",
+      "stars": 38578,
+      "daily": 23,
+      "metadata": {
+        "full_name": "keycloak/keycloak",
+        "language": "Java",
+        "stargazers_count": 38580,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open Source Identity and Access Management For Modern Applications and Services",
+        "html_url": "https://github.com/keycloak/keycloak",
+        "readme_url": "https://github.com/keycloak/keycloak/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/keycloak/keycloak/blob/main/README.md",
+      "category": "身份与访问管理",
+      "summary_zh": "Keycloak 提供开源身份与访问管理能力，包括用户联合、身份认证、用户管理和细粒度授权。可作为应用与服务的统一身份基础设施，减少各业务重复建设账户管理流程。",
+      "editorial_reason_zh": "适合需要多个应用共享身份管理能力的团队。先梳理用户来源、授权规则及运维责任，再验证与现有应用的集成流程。"
+    },
+    {
+      "rank": 18,
+      "repo": "NVIDIA/NOCA",
+      "language": "Python",
+      "stars": 11172,
+      "daily": 2957,
+      "metadata": {
+        "full_name": "NVIDIA/NOCA",
+        "language": "Python",
+        "stargazers_count": 11173,
+        "default_branch": "main",
+        "archived": false,
+        "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "html_url": "https://github.com/NVIDIA/NOCA",
+        "readme_url": "https://github.com/NVIDIA/NOCA/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/NVIDIA/NOCA/blob/main/README.md",
+      "category": "电脑操作智能体实验",
+      "summary_zh": "NOCA 是面向研究者的实验性工具包，用于让 AI 智能体操作隔离目标机器上的桌面、浏览器与终端。它提供 CLI、模型配置和任务记录，便于检查工具审批、执行动作及结果。",
+      "editorial_reason_zh": "值得关注其可检查的实验流程。智能体沙箱与目标机器是分开的，目标控制器使用目标用户会话；评估时应同时核对两端的权限与任务记录。"
+    },
+    {
+      "rank": 20,
+      "repo": "appwrite/appwrite",
+      "language": "TypeScript",
+      "stars": 59213,
+      "daily": 34,
+      "metadata": {
+        "full_name": "appwrite/appwrite",
+        "language": "TypeScript",
+        "stargazers_count": 59214,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more",
+        "html_url": "https://github.com/appwrite/appwrite",
+        "readme_url": "https://github.com/appwrite/appwrite/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/appwrite/appwrite/blob/main/README.md",
+      "category": "应用后端与 MCP",
+      "summary_zh": "Appwrite 将认证、数据库、存储、函数、消息、实时事件和托管能力整合为应用平台，支持托管云和自托管。当前 README 也介绍了 MCP 接入，供编码智能体操作项目资源。",
+      "editorial_reason_zh": "适合希望集中管理应用后端能力的团队。可先以一个小项目验证服务边界；云端与自托管的 MCP 接入方式不同，应按实际部署选择。"
+    },
+    {
+      "rank": 22,
+      "repo": "mrdoob/three.js",
+      "language": "JavaScript",
+      "stars": 122280,
+      "daily": 150,
+      "metadata": {
+        "full_name": "mrdoob/three.js",
+        "language": "JavaScript",
+        "stargazers_count": 122281,
+        "default_branch": "dev",
+        "archived": false,
+        "description": "JavaScript 3D Library.",
+        "html_url": "https://github.com/mrdoob/three.js",
+        "readme_url": "https://github.com/mrdoob/three.js/blob/dev/README.md"
+      },
+      "readme_url": "https://github.com/mrdoob/three.js/blob/dev/README.md",
+      "category": "浏览器三维图形",
+      "summary_zh": "Three.js 是通用 JavaScript 三维库，提供场景、相机、几何体和渲染器等构件。当前构建包含 WebGL 与 WebGPU 渲染器，SVG 和 CSS3D 渲染器则以附加模块提供。",
+      "editorial_reason_zh": "适合产品展示、交互模型和三维可视化原型。先在目标浏览器与设备上验证渲染效果及性能，再决定所需渲染器和附加模块。"
+    }
+  ]
+}
