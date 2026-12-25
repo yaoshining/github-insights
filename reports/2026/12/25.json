@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-25",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-25T09:02:58.124223+08:00",
+  "verified_at": "2026-12-25T09:03:27.620347+08:00",
+  "trending_returned_count": 18,
+  "selection_note": "从本次 Trending 返回的 18 个项目中，按设计与研究技能、智能体工作空间、电脑操作、代码评审、模型网关、本地会议笔记和运行隔离等主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "language": "Python",
+      "stars": 170041,
+      "daily": 1251,
+      "metadata": {
+        "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "language": "Python",
+        "stargazers_count": 170041,
+        "default_branch": "main",
+        "archived": false,
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "readme_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.md",
+      "category": "界面设计技能",
+      "summary_zh": "UI UX Pro Max 为编码智能体提供跨平台界面设计指导，可检索风格、配色等设计资料，并依据项目需求组织设计系统。适合在生成页面之前统一视觉方向和设计约束。",
+      "editorial_reason_zh": "可把它作为需求到设计方案之间的辅助环节。用真实页面检查字号、对比度和交互一致性，才能判断生成的设计系统是否适合当前产品。"
+    },
+    {
+      "rank": 2,
+      "repo": "google-gemini/demolab",
+      "language": "JavaScript",
+      "stars": 9395,
+      "daily": 560,
+      "metadata": {
+        "full_name": "google-gemini/demolab",
+        "language": "JavaScript",
+        "stargazers_count": 9396,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "html_url": "https://github.com/google-gemini/demolab",
+        "readme_url": "https://github.com/google-gemini/demolab/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/google-gemini/demolab/blob/main/README.md",
+      "category": "研究与前端实验技能",
+      "summary_zh": "Gemini 团队的 DemoLab 收录面向研究、前端设计、视差叙事和研究可视化的技能，提供可复用的设计方向与工作流程。它适合为编码助手补充特定任务的执行指导。",
+      "editorial_reason_zh": "值得观察研究证据如何转化为界面和视觉表达。仓库中的效果比较来自作者评测，使用者仍需用自己的任务验收；技能本身也不包含所依赖的模型服务。"
+    },
+    {
+      "rank": 3,
+      "repo": "google/skills",
+      "language": "Python",
+      "stars": 27449,
+      "daily": 267,
+      "metadata": {
+        "full_name": "google/skills",
+        "language": "Python",
+        "stargazers_count": 27449,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Agent Skills for Google products and technologies",
+        "html_url": "https://github.com/google/skills",
+        "readme_url": "https://github.com/google/skills/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/google/skills/blob/main/README.md",
+      "category": "Google 技术技能库",
+      "summary_zh": "该仓库汇集 Google 产品和技术的 Agent Skills，涵盖 Google Cloud 入门、方案架构、AI 平台管理和应用开发等领域，可按具体任务选择技能供编码智能体使用。",
+      "editorial_reason_zh": "适合已经使用相关技术栈的团队按需补充操作指导。优先选择与当前服务和部署环境匹配的技能，执行云端变更前仍要明确凭据与资源范围。"
+    },
+    {
+      "rank": 4,
+      "repo": "NVIDIA/NOCA",
+      "language": "Python",
+      "stars": 12311,
+      "daily": 1669,
+      "metadata": {
+        "full_name": "NVIDIA/NOCA",
+        "language": "Python",
+        "stargazers_count": 12311,
+        "default_branch": "main",
+        "archived": false,
+        "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "html_url": "https://github.com/NVIDIA/NOCA",
+        "readme_url": "https://github.com/NVIDIA/NOCA/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/NVIDIA/NOCA/blob/main/README.md",
+      "category": "电脑操作实验",
+      "summary_zh": "NOCA 是用于研究 AI 智能体电脑操作的实验性工具包，可通过 CLI 配置任务和模型，在隔离目标机器上操作桌面、浏览器与终端，并检查审批、动作记录和执行结果。",
+      "editorial_reason_zh": "本期把它与运行隔离工具一同观察：任务可复现、过程可检查，比单次演示更利于定位失败。目标机器与智能体沙箱分离，需分别核对访问范围。"
+    },
+    {
+      "rank": 6,
+      "repo": "stablyai/orca",
+      "language": "TypeScript",
+      "stars": 210803,
+      "daily": 3035,
+      "metadata": {
+        "full_name": "stablyai/orca",
+        "language": "TypeScript",
+        "stargazers_count": 210804,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
+        "html_url": "https://github.com/stablyai/orca",
+        "readme_url": "https://github.com/stablyai/orca/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/stablyai/orca/blob/main/README.md",
+      "category": "智能体工作空间",
+      "summary_zh": "Orca 将聊天、原始 CLI、机器人和智能体任务组织在开发工作空间中，可接入用户自己的 Claude Code 或 Codex，并支持本地、SSH 或远程运行环境及手机端协作入口。",
+      "editorial_reason_zh": "适合需要管理多个任务和执行环境的开发者。可先验证从任务分派、查看变更到人工接手的完整流程；实际模型和订阅能力仍取决于所接入服务。"
+    },
+    {
+      "rank": 10,
+      "repo": "alibaba/open-code-review",
+      "language": "Go",
+      "stars": 60852,
+      "daily": 444,
+      "metadata": {
+        "full_name": "alibaba/open-code-review",
+        "language": "Go",
+        "stargazers_count": 60852,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "html_url": "https://github.com/alibaba/open-code-review",
+        "readme_url": "https://github.com/alibaba/open-code-review/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/alibaba/open-code-review/blob/main/README.md",
+      "category": "结构化代码评审",
+      "summary_zh": "Open Code Review 将确定性的文件选择、分组和规则匹配流程与 LLM 智能体结合，用于分析代码变更并形成定位到代码行的评审意见，支持兼容 OpenAI 与 Anthropic 的模型接口。",
+      "editorial_reason_zh": "适合把评审过程纳入团队工作流。建议用已有缺陷与已知正确的改动同时评估，关注误报和定位准确性；作者提供的基准结果不能替代本项目验收。"
+    },
+    {
+      "rank": 11,
+      "repo": "BerriAI/litellm",
+      "language": "Python",
+      "stars": 65775,
+      "daily": 75,
+      "metadata": {
+        "full_name": "BerriAI/litellm",
+        "language": "Python",
+        "stargazers_count": 65775,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+        "html_url": "https://github.com/BerriAI/litellm",
+        "readme_url": "https://github.com/BerriAI/litellm/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/BerriAI/litellm/blob/main/README.md",
+      "category": "多模型 API 网关",
+      "summary_zh": "LiteLLM 提供 Python SDK 和可部署的 AI Gateway，以统一接口连接多个模型提供方，配套调用费用跟踪、日志、路由和负载分配等能力。可用于集中管理应用的模型访问层。",
+      "editorial_reason_zh": "当团队同时接入多个模型时，统一调用与观测入口值得评估。先核对目标模型的参数、流式行为和错误处理，再判断接口兼容程度。"
+    },
+    {
+      "rank": 12,
+      "repo": "fastrepl/anarlog",
+      "language": "Rust",
+      "stars": 14178,
+      "daily": 373,
+      "metadata": {
+        "full_name": "fastrepl/anarlog",
+        "language": "Rust",
+        "stargazers_count": 14178,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "html_url": "https://github.com/fastrepl/anarlog",
+        "readme_url": "https://github.com/fastrepl/anarlog/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/fastrepl/anarlog/blob/main/README.md",
+      "category": "本地优先会议笔记",
+      "summary_zh": "anarlog 通过设备音频进行会议记录，无需让机器人加入通话，笔记保存在本地 SQLite 中。它提供本机转写选项，并可分别选择转写服务和用于摘要、对话的模型。",
+      "editorial_reason_zh": "适合希望控制笔记存储与模型选择的用户。实时本地转写有设备限制，Windows 和 Linux 版本仍标为 Beta；本地存储也不意味着所有 AI 处理都会留在本机。"
+    },
+    {
+      "rank": 15,
+      "repo": "anthropics/sandbox-runtime",
+      "language": "TypeScript",
+      "stars": 8365,
+      "daily": 435,
+      "metadata": {
+        "full_name": "anthropics/sandbox-runtime",
+        "language": "TypeScript",
+        "stargazers_count": 8365,
+        "default_branch": "main",
+        "archived": false,
+        "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
+        "html_url": "https://github.com/anthropics/sandbox-runtime",
+        "readme_url": "https://github.com/anthropics/sandbox-runtime/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/anthropics/sandbox-runtime/blob/main/README.md",
+      "category": "进程运行隔离",
+      "summary_zh": "Sandbox Runtime 使用操作系统原生隔离机制和网络过滤，为智能体、本地 MCP 服务、Shell 命令等进程配置文件与网络访问限制，提供 CLI 与库两种使用方式，无需容器。",
+      "editorial_reason_zh": "可用于把工具权限落实到进程边界。项目仍是研究预览，API 和配置可能变化；接入时应依据平台支持情况验证实际可读写目录及网络访问规则。"
+    },
+    {
+      "rank": 16,
+      "repo": "pydantic/monty",
+      "language": "Rust",
+      "stars": 9860,
+      "daily": 118,
+      "metadata": {
+        "full_name": "pydantic/monty",
+        "language": "Rust",
+        "stargazers_count": 9860,
+        "default_branch": "main",
+        "archived": false,
+        "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+        "html_url": "https://github.com/pydantic/monty",
+        "readme_url": "https://github.com/pydantic/monty/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/pydantic/monty/blob/main/README.md",
+      "category": "Python 执行沙箱",
+      "summary_zh": "Monty 是用 Rust 编写、面向 AI 生成 Python 代码的执行沙箱，提供 Python、JavaScript/TypeScript 和 Rust 接入方式。宿主通过显式提供的函数与挂载连接外部能力。",
+      "editorial_reason_zh": "适合需要让模型执行受约束计算的应用。先检查支持的 Python 子集、资源限制及宿主函数权限，再验证实际代码；不能直接假定所有 CPython 程序都可运行。"
+    }
+  ]
+}
