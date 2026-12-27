@@ -1,0 +1,220 @@
+{
+  "date": "2026-12-27",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-27T14:57:01.646730+08:00",
+  "verified_at": "2026-12-27T14:57:39.428113+08:00",
+  "trending_returned_count": 15,
+  "selection_note": "本次日榜共有 15 个项目。按工具用途和技术领域精选 10 个，覆盖 AI 应用、软件开发、数字创作与运筹优化。卡片按原榜顺序排列，保留各自的榜单位置。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "Thysrael/Horizon",
+      "language": "Python",
+      "stars": 19965,
+      "daily": 1276,
+      "metadata": {
+        "full_name": "Thysrael/Horizon",
+        "language": "Python",
+        "stargazers_count": 19965,
+        "default_branch": "main",
+        "archived": false,
+        "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+        "html_url": "https://github.com/Thysrael/Horizon",
+        "readme_url": "https://github.com/Thysrael/Horizon/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/Thysrael/Horizon/blob/main/README.md",
+      "category": "个性化简报",
+      "summary_zh": "Horizon 汇集 RSS、Hacker News、GitHub 等来源。读者可以给不同类型的文章分别设定打分标准和入选门槛，让它合并重复报道，再按模板提取背景或实践要点。",
+      "editorial_reason_zh": "同一条模型发布消息，快讯读者关心发布时间，工程师关心迁移成本。给两种读者各配一套筛选规则，就能比较哪些信息值得保留。"
+    },
+    {
+      "rank": 2,
+      "repo": "0x0funky/agent-sprite-forge",
+      "language": "Python",
+      "stars": 8244,
+      "daily": 512,
+      "metadata": {
+        "full_name": "0x0funky/agent-sprite-forge",
+        "language": "Python",
+        "stargazers_count": 8244,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "html_url": "https://github.com/0x0funky/agent-sprite-forge",
+        "readme_url": "https://github.com/0x0funky/agent-sprite-forge/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/0x0funky/agent-sprite-forge/blob/main/README.md",
+      "category": "游戏美术与原型",
+      "summary_zh": "这套智能体技能可以从一张角色图扩展出多组动作素材，还能把角色、地图和场景组合成可在浏览器里运行的游戏原型。",
+      "editorial_reason_zh": "做横版关卡时，可以先检查同一角色从奔跑到攻击的过渡是否连贯，再决定要不要批量生产素材。仓库的 MIT 许可覆盖代码和文档，生成素材另受所用模型服务的条款约束。"
+    },
+    {
+      "rank": 4,
+      "repo": "google/or-tools",
+      "language": "C++",
+      "stars": 15478,
+      "daily": 207,
+      "metadata": {
+        "full_name": "google/or-tools",
+        "language": "C++",
+        "stargazers_count": 15478,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Google's Operations Research tools:",
+        "html_url": "https://github.com/google/or-tools",
+        "readme_url": "https://github.com/google/or-tools/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/google/or-tools/blob/main/README.md",
+      "category": "运筹优化",
+      "summary_zh": "Google 的 OR-Tools 提供约束规划、线性规划和图算法，能处理装箱、车辆路径等问题。核心用 C++ 编写，也提供 Python、Java 和 C# 接口。",
+      "editorial_reason_zh": "以排班为例，把每班最低人数、个人可用时间写成约束，再把加班时数设为优化目标。这样可以逐条检查求解结果，也便于找出哪些要求难以同时满足。"
+    },
+    {
+      "rank": 6,
+      "repo": "anthropics/claude-code-action",
+      "language": "TypeScript",
+      "stars": 11089,
+      "daily": 253,
+      "metadata": {
+        "full_name": "anthropics/claude-code-action",
+        "language": "TypeScript",
+        "stargazers_count": 11089,
+        "default_branch": "main",
+        "archived": false,
+        "description": null,
+        "html_url": "https://github.com/anthropics/claude-code-action",
+        "readme_url": "https://github.com/anthropics/claude-code-action/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/anthropics/claude-code-action/blob/main/README.md",
+      "category": "GitHub 协作",
+      "summary_zh": "这项 GitHub Action 让 Claude 在议题和拉取请求中回答代码问题、评审变更或实现修复。工作流还可以把符合指定格式的 JSON 结果交给后续步骤。",
+      "editorial_reason_zh": "如果团队已有固定的审查清单，可以先让它逐项报告结果，并附上相关文件。后续步骤便能按字段汇总，减少从评论里手动摘录的工作。"
+    },
+    {
+      "rank": 7,
+      "repo": "thesysdev/openui",
+      "language": "TypeScript",
+      "stars": 26995,
+      "daily": 938,
+      "metadata": {
+        "full_name": "thesysdev/openui",
+        "language": "TypeScript",
+        "stargazers_count": 26995,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The Open Standard for Generative UI",
+        "html_url": "https://github.com/thesysdev/openui",
+        "readme_url": "https://github.com/thesysdev/openui/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/thesysdev/openui/blob/main/README.md",
+      "category": "生成式界面",
+      "summary_zh": "OpenUI 从开发者提供的组件库生成模型指令。模型通过 OpenUI Lang 描述界面，客户端边接收边渲染，支持 React、Vue、SwiftUI 和 Jetpack Compose 等框架。",
+      "editorial_reason_zh": "拿一次行程查询做测试，先显示车次表，再逐步补齐筛选项。尤其要观察网络中断时，用户是否还能区分已确认的选项和未加载完的内容。"
+    },
+    {
+      "rank": 8,
+      "repo": "alibaba/open-code-review",
+      "language": "Go",
+      "stars": 62000,
+      "daily": 433,
+      "metadata": {
+        "full_name": "alibaba/open-code-review",
+        "language": "Go",
+        "stargazers_count": 62000,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "html_url": "https://github.com/alibaba/open-code-review",
+        "readme_url": "https://github.com/alibaba/open-code-review/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/alibaba/open-code-review/blob/main/README.md",
+      "category": "代码评审",
+      "summary_zh": "Open Code Review 从 Git 差异开始审查，允许模型查阅完整文件和搜索代码库，最后把结构化意见定位到变更行。",
+      "editorial_reason_zh": "一次函数签名修改可能影响多个调用方。用这类历史变更检验它能否找到跨文件影响，同时统计误报，比只数生成了几条评论更有参考价值。"
+    },
+    {
+      "rank": 10,
+      "repo": "future-agi/future-agi",
+      "language": "Python",
+      "stars": 6642,
+      "daily": 906,
+      "metadata": {
+        "full_name": "future-agi/future-agi",
+        "language": "Python",
+        "stargazers_count": 6642,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+        "html_url": "https://github.com/future-agi/future-agi",
+        "readme_url": "https://github.com/future-agi/future-agi/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/future-agi/future-agi/blob/main/README.md",
+      "category": "智能体评测",
+      "summary_zh": "Future AGI 将调用轨迹、数据集、评测和模拟对话放在同一平台，便于复现失败任务、调整提示词并比较前后结果。核心可自托管，部分功能需要企业许可或云服务。",
+      "editorial_reason_zh": "当客服助手在多轮对话中忘了前文限制，可以把那段对话收录为回归样本。改动后同时检查原案例和相似问法，判断修复能否推广。"
+    },
+    {
+      "rank": 12,
+      "repo": "meta/astryx",
+      "language": "TypeScript",
+      "stars": 37918,
+      "daily": 183,
+      "metadata": {
+        "full_name": "meta/astryx",
+        "language": "TypeScript",
+        "stargazers_count": 37918,
+        "default_branch": "main",
+        "archived": false,
+        "description": "An open source design system that's fully customizable and agent ready",
+        "html_url": "https://github.com/meta/astryx",
+        "readme_url": "https://github.com/meta/astryx/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/meta/astryx/blob/main/README.md",
+      "category": "设计系统",
+      "summary_zh": "Meta 的 Astryx 提供带类型定义的 React 组件、预编译 CSS、主题和页面模板，支持深色模式。团队也能组合底层组件，沿用现有样式工具。",
+      "editorial_reason_zh": "如果几个产品共用一套表单，可以先用同一组控件分别套用两种品牌主题，再检查焦点、错误提示和深色对比度，估算定制所需的工作量。"
+    },
+    {
+      "rank": 14,
+      "repo": "opendatalab/MinerU",
+      "language": "Python",
+      "stars": 86556,
+      "daily": 71,
+      "metadata": {
+        "full_name": "opendatalab/MinerU",
+        "language": "Python",
+        "stargazers_count": 86558,
+        "default_branch": "master",
+        "archived": false,
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "html_url": "https://github.com/opendatalab/MinerU",
+        "readme_url": "https://github.com/opendatalab/MinerU/blob/master/README.md"
+      },
+      "readme_url": "https://github.com/opendatalab/MinerU/blob/master/README.md",
+      "category": "文档解析",
+      "summary_zh": "MinerU 可把 PDF、Office 文件和扫描图转换为 Markdown 或结构化 JSON，提取正文、表格、公式和插图。项目采用带附加条件的 MinerU 许可证。",
+      "editorial_reason_zh": "给知识库导入年报前，先抽查跨页表格的列名、金额单位和脚注。即使正文识别准确，错位的表头也会改变下游回答的含义。"
+    },
+    {
+      "rank": 15,
+      "repo": "agegr/pi-web",
+      "language": "TypeScript",
+      "stars": 9383,
+      "daily": 157,
+      "metadata": {
+        "full_name": "agegr/pi-web",
+        "language": "TypeScript",
+        "stargazers_count": 9383,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Web UI for the pi coding agent",
+        "html_url": "https://github.com/agegr/pi-web",
+        "readme_url": "https://github.com/agegr/pi-web/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/agegr/pi-web/blob/main/README.md",
+      "category": "编程会话管理",
+      "summary_zh": "Pi Web 为 pi 编程智能体提供网页界面，按项目组织会话。用户可以从历史消息另开会话或在原会话内分支，还能切换 Git 工作树、查看差异和预览文件。",
+      "editorial_reason_zh": "同一需求有两种实现方案时，可以从相同的讨论起点分开尝试，再用独立工作树比较代码。对话分支和代码变更都能追溯，便于回看取舍。"
+    }
+  ]
+}
