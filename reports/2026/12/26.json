@@ -1,0 +1,221 @@
+{
+  "date": "2026-12-26",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-26T09:04:59.215953+08:00",
+  "verified_at": "2026-12-26T09:05:37.157471+08:00",
+  "trending_returned_count": 15,
+  "selection_note": "从本次 Trending 返回的 15 个项目中，按新闻筛选、跨设备智能体、设计研究技能、代码评审、AI 评测、模型访问、受约束执行和生成式界面等主题选取 10 个，保留原始位置；不是完整榜单或前十名。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "Thysrael/Horizon",
+      "language": "Python",
+      "stars": 18074,
+      "daily": 950,
+      "metadata": {
+        "full_name": "Thysrael/Horizon",
+        "language": "Python",
+        "stargazers_count": 18078,
+        "default_branch": "main",
+        "archived": false,
+        "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+        "html_url": "https://github.com/Thysrael/Horizon",
+        "readme_url": "https://github.com/Thysrael/Horizon/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/Thysrael/Horizon/blob/main/README.md",
+      "category": "个性化新闻简报",
+      "summary_zh": "Horizon 聚合 RSS、Hacker News、Reddit、GitHub 等信息源，通过可配置的处理档案组织评分、过滤、主题去重和分类配额，再生成多语言简报。可从 CLI 运行流程，也提供供助手调用的 MCP 接口。",
+      "editorial_reason_zh": "适合希望把选题标准和信息采集分开维护的读者或编辑。可以先定义不同内容类型的评分与摘要规则，再抽样核对来源、重复事件和遗漏情况。"
+    },
+    {
+      "rank": 2,
+      "repo": "ccch1mneyyy/dsh-Go",
+      "language": "Dart",
+      "stars": 77660,
+      "daily": 2375,
+      "metadata": {
+        "full_name": "ccch1mneyyy/dsh-Go",
+        "language": "Dart",
+        "stargazers_count": 77661,
+        "default_branch": "main",
+        "archived": false,
+        "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+        "html_url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "readme_url": "https://github.com/ccch1mneyyy/dsh-Go/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/ccch1mneyyy/dsh-Go/blob/main/README.md",
+      "category": "跨设备智能体入口",
+      "summary_zh": "dsh-Go 提供统一应用界面，可在手机上使用 DSH，并接入 Claude Code、Codex、Antigravity 等智能体或通过 SSH 连接其他机器；Agent Hive 用于组织跨设备任务与待审批操作。",
+      "editorial_reason_zh": "适合需要在手机和电脑之间接续任务的用户。先区分手机本机执行与远程控制两种方式，再核对所用平台的安装条件；README 中 iOS 和 HarmonyOS 包标为未签名。"
+    },
+    {
+      "rank": 3,
+      "repo": "google-gemini/demolab",
+      "language": "JavaScript",
+      "stars": 10204,
+      "daily": 870,
+      "metadata": {
+        "full_name": "google-gemini/demolab",
+        "language": "JavaScript",
+        "stargazers_count": 10206,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "html_url": "https://github.com/google-gemini/demolab",
+        "readme_url": "https://github.com/google-gemini/demolab/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/google-gemini/demolab/blob/main/README.md",
+      "category": "研究与前端设计技能",
+      "summary_zh": "DemoLab 是 Gemini 团队维护的技能集合，覆盖深度研究、前端设计、视差叙事和研究可视化，为编码助手提供可复用的任务流程及设计指导。它可作为制作交互演示和研究呈现的参考。",
+      "editorial_reason_zh": "可对照同一份需求在不同技能下的产出，检查证据引用、页面结构和可读性。作者给出的偏好评测有特定模型与任务条件，不能直接代表自己的项目效果。"
+    },
+    {
+      "rank": 4,
+      "repo": "alibaba/open-code-review",
+      "language": "Go",
+      "stars": 61271,
+      "daily": 469,
+      "metadata": {
+        "full_name": "alibaba/open-code-review",
+        "language": "Go",
+        "stargazers_count": 61272,
+        "default_branch": "main",
+        "archived": false,
+        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "html_url": "https://github.com/alibaba/open-code-review",
+        "readme_url": "https://github.com/alibaba/open-code-review/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/alibaba/open-code-review/blob/main/README.md",
+      "category": "代码变更评审",
+      "summary_zh": "Open Code Review 将文件选择、相关文件分组和规则匹配等工程流程与 LLM 智能体组合，用于审查代码变更并给出定位到代码行的意见，支持兼容 OpenAI 和 Anthropic 的接口。",
+      "editorial_reason_zh": "对于自动化评审，值得分别衡量覆盖范围、定位准确性和误报。可用团队已知的缺陷样本与正常改动验证，逐步决定哪些结果适合进入评审流程。"
+    },
+    {
+      "rank": 5,
+      "repo": "mlflow/mlflow",
+      "language": "Python",
+      "stars": 30311,
+      "daily": 69,
+      "metadata": {
+        "full_name": "mlflow/mlflow",
+        "language": "Python",
+        "stargazers_count": 30312,
+        "default_branch": "master",
+        "archived": false,
+        "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "html_url": "https://github.com/mlflow/mlflow",
+        "readme_url": "https://github.com/mlflow/mlflow/blob/master/README.md"
+      },
+      "readme_url": "https://github.com/mlflow/mlflow/blob/master/README.md",
+      "category": "AI 应用追踪与评测",
+      "summary_zh": "MLflow 为智能体、LLM 应用和机器学习模型提供工程管理能力，包括调用追踪、评测、提示词管理和实验记录，也支持在自有基础设施上部署。适合比较模型或提示词迭代前后的表现。",
+      "editorial_reason_zh": "当一个任务会经过多次模型与工具调用时，追踪记录能帮助找出失败环节。建议先建立稳定的样本和质量标准，再把性能、费用与结果质量一起观察。"
+    },
+    {
+      "rank": 6,
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "language": "Python",
+      "stars": 171780,
+      "daily": 1962,
+      "metadata": {
+        "full_name": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "language": "Python",
+        "stargazers_count": 171781,
+        "default_branch": "main",
+        "archived": false,
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "html_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "readme_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.md",
+      "category": "界面设计指导",
+      "summary_zh": "UI UX Pro Max 为编码助手提供设计资料检索与设计系统生成指导，涉及风格、配色和跨平台界面需求。可在实现之前帮助整理页面的视觉方向和一致性规则。",
+      "editorial_reason_zh": "适合将模糊的界面需求转为可讨论的方案。设计指导仍要落到真实页面验收，尤其应检查小屏文字、对比度及不同组件之间的一致性。"
+    },
+    {
+      "rank": 10,
+      "repo": "pydantic/monty",
+      "language": "Rust",
+      "stars": 10221,
+      "daily": 294,
+      "metadata": {
+        "full_name": "pydantic/monty",
+        "language": "Rust",
+        "stargazers_count": 10223,
+        "default_branch": "main",
+        "archived": false,
+        "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+        "html_url": "https://github.com/pydantic/monty",
+        "readme_url": "https://github.com/pydantic/monty/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/pydantic/monty/blob/main/README.md",
+      "category": "受约束 Python 执行",
+      "summary_zh": "Monty 是 Rust 编写的 Python 执行沙箱，面向 AI 生成代码，提供多种语言接入方式。代码通过宿主显式提供的函数和挂载使用外部能力，可用于受约束的计算与工具组合。",
+      "editorial_reason_zh": "应先核对支持的 Python 子集、资源限制以及宿主接口，而后再测试目标代码。执行环境和对外开放的函数需要分别设计，不能默认兼容所有 CPython 程序。"
+    },
+    {
+      "rank": 12,
+      "repo": "thesysdev/openui",
+      "language": "TypeScript",
+      "stars": 26018,
+      "daily": 354,
+      "metadata": {
+        "full_name": "thesysdev/openui",
+        "language": "TypeScript",
+        "stargazers_count": 26019,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The Open Standard for Generative UI",
+        "html_url": "https://github.com/thesysdev/openui",
+        "readme_url": "https://github.com/thesysdev/openui/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/thesysdev/openui/blob/main/README.md",
+      "category": "生成式用户界面",
+      "summary_zh": "OpenUI 围绕面向流式输出的 OpenUI Lang 构建生成式界面框架，可从允许使用的组件库生成模型指令，并逐步解析、渲染结构化输出；提供多个 Web 和原生平台的运行时。",
+      "editorial_reason_zh": "适合探索让助手返回表单、图表和交互卡片的产品。先限定可生成的组件与动作，再验证流式中间状态和实际交互，比只检查最终截图更完整。"
+    },
+    {
+      "rank": 13,
+      "repo": "BerriAI/litellm",
+      "language": "Python",
+      "stars": 66051,
+      "daily": 271,
+      "metadata": {
+        "full_name": "BerriAI/litellm",
+        "language": "Python",
+        "stargazers_count": 66051,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
+        "html_url": "https://github.com/BerriAI/litellm",
+        "readme_url": "https://github.com/BerriAI/litellm/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/BerriAI/litellm/blob/main/README.md",
+      "category": "统一模型访问层",
+      "summary_zh": "LiteLLM 提供 Python SDK 与独立 AI Gateway，连接多个模型提供方，并提供费用跟踪、日志、路由和负载分配等能力。可将分散在应用中的模型访问收拢到统一入口。",
+      "editorial_reason_zh": "多模型应用可先用它统一调用与观测方式，再逐项验证参数、错误和流式响应。相同接口格式并不意味着每个模型的功能与行为完全一致。"
+    },
+    {
+      "rank": 15,
+      "repo": "pingdotgg/t3code",
+      "language": "TypeScript",
+      "stars": 112271,
+      "daily": 1281,
+      "metadata": {
+        "full_name": "pingdotgg/t3code",
+        "language": "TypeScript",
+        "stargazers_count": 112272,
+        "default_branch": "main",
+        "archived": false,
+        "description": "The best way to control Claude Code, Codex and more from any computer or phone",
+        "html_url": "https://github.com/pingdotgg/t3code",
+        "readme_url": "https://github.com/pingdotgg/t3code/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/pingdotgg/t3code/blob/main/README.md",
+      "category": "编码智能体控制界面",
+      "summary_zh": "T3 Code 为运行在用户机器上的编码智能体提供统一界面，支持桌面、Web 和手机查看同一组会话，并集成独立 worktree、差异审查及 Git 操作。它驱动用户已配置和登录的智能体。",
+      "editorial_reason_zh": "适合希望从电脑发起任务、再从手机接续审批的开发者。可重点检查实际执行机器、会话同步和变更审阅流程；模型使用能力仍由已接入的智能体与订阅决定。"
+    }
+  ],
+  "publication_note": "补发说明：本期数据采集于 2026 年 12 月 26 日。浏览器验收工具异常导致发布延后至 12 月 27 日，以下内容保留原榜单日期，并非 12 月 27 日快照。"
+}
