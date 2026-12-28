@@ -1,0 +1,290 @@
+{
+  "date": "2026-12-28",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-28T09:02:06.062213+08:00",
+  "verified_at": "2026-12-28T09:02:34.014879+08:00",
+  "trending_returned_count": 13,
+  "selection_note": "本次日榜共有 13 个项目。按工具用途和技术领域精选 10 个，覆盖信息整理、语音与文档处理、数字创作、开发测试、运筹优化和科学计算。卡片按原榜顺序排列，保留各自的榜单位置。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "Thysrael/Horizon",
+      "language": "Python",
+      "stars": 21054,
+      "daily": 1579,
+      "metadata": {
+        "full_name": "Thysrael/Horizon",
+        "language": "Python",
+        "stargazers_count": 21055,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+        "html_url": "https://github.com/Thysrael/Horizon",
+        "readme_url": "https://github.com/Thysrael/Horizon/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/Thysrael/Horizon/blob/main/README.md",
+      "category": "新闻筛选",
+      "summary_zh": "Horizon 从 RSS、GitHub、Hacker News 等来源收集内容，按不同主题的评分规则筛选和合并报道。它能限制每类内容的篇数，并输出多语言 Markdown 简报。",
+      "editorial_reason_zh": "热门发布容易挤掉小众技术文章。可以给数据库、编译器等主题留出固定名额，再用过去几期简报检查同一新闻是否反复出现。"
+    },
+    {
+      "rank": 2,
+      "repo": "0x0funky/agent-sprite-forge",
+      "language": "Python",
+      "stars": 9009,
+      "daily": 770,
+      "metadata": {
+        "full_name": "0x0funky/agent-sprite-forge",
+        "language": "Python",
+        "stargazers_count": 9011,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "html_url": "https://github.com/0x0funky/agent-sprite-forge",
+        "readme_url": "https://github.com/0x0funky/agent-sprite-forge/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/0x0funky/agent-sprite-forge/blob/main/README.md",
+      "category": "游戏美术",
+      "summary_zh": "这套智能体技能把角色动作拆成一组画面，输出带有时序信息的 PNG 帧和精灵图集。它还提供 Godot 4、Aseprite 等工具可用的素材，以及浏览器可玩的原型。",
+      "editorial_reason_zh": "准备一段跳跃动作时，先在引擎里看起跳、滞空和落地各占多少帧。这样能尽早判断手感问题来自画面衔接还是播放时长。"
+    },
+    {
+      "rank": 3,
+      "repo": "Panniantong/Agent-Reach",
+      "language": "Python",
+      "stars": 126723,
+      "daily": 1913,
+      "metadata": {
+        "full_name": "Panniantong/Agent-Reach",
+        "language": "Python",
+        "stargazers_count": 126723,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "html_url": "https://github.com/Panniantong/Agent-Reach",
+        "readme_url": "https://github.com/Panniantong/Agent-Reach/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/Panniantong/Agent-Reach/blob/main/README.md",
+      "category": "跨平台资料检索",
+      "summary_zh": "Agent Reach 为智能体提供多种信息读取工具，能查找 GitHub 议题、社区讨论和视频字幕。项目提供本地安装方式，也可通过远程 MCP 连接托管服务。",
+      "editorial_reason_zh": "研究一个开源库时，可以把社区里的使用反馈与维护者在议题中的回复对照，看看问题影响哪些版本。引用结论时记得标明原帖时间和处理进度。"
+    },
+    {
+      "rank": 5,
+      "repo": "google/or-tools",
+      "language": "C++",
+      "stars": 15964,
+      "daily": 649,
+      "metadata": {
+        "full_name": "google/or-tools",
+        "language": "C++",
+        "stargazers_count": 15965,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "description": "Google's Operations Research tools:",
+        "html_url": "https://github.com/google/or-tools",
+        "readme_url": "https://github.com/google/or-tools/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/google/or-tools/blob/main/README.md",
+      "category": "组合优化",
+      "summary_zh": "Google 的 OR-Tools 包含约束规划和线性规划求解器，还提供装箱、背包和车辆路径等算法。开发者可以用 Python、Java 或 C# 调用 C++ 实现。",
+      "editorial_reason_zh": "假设货物总体积足够装进两辆车，单件重量和送达时限仍可能让方案不可行。用一批已完成的订单建模，能看出哪些限制对路线影响最大。"
+    },
+    {
+      "rank": 6,
+      "repo": "opendatalab/MinerU",
+      "language": "Python",
+      "stars": 87196,
+      "daily": 963,
+      "metadata": {
+        "full_name": "opendatalab/MinerU",
+        "language": "Python",
+        "stargazers_count": 87197,
+        "default_branch": "master",
+        "archived": false,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "html_url": "https://github.com/opendatalab/MinerU",
+        "readme_url": "https://github.com/opendatalab/MinerU/blob/master/README.md"
+      },
+      "readme_url": "https://github.com/opendatalab/MinerU/blob/master/README.md",
+      "category": "文档结构提取",
+      "summary_zh": "MinerU 从 PDF、Office 文档和扫描图中提取正文、表格、公式及插图，输出 Markdown 或 JSON。项目许可证以 Apache 2.0 为基础，另有附加条件。",
+      "editorial_reason_zh": "一页双栏论文里，图注可能横跨两栏。可以沿着输出文本读一遍，确认段落顺序、图号和引用关系，再决定哪些内容适合直接放进检索库。"
+    },
+    {
+      "rank": 7,
+      "repo": "google-gemini/demolab",
+      "language": "JavaScript",
+      "stars": 11305,
+      "daily": 504,
+      "metadata": {
+        "full_name": "google-gemini/demolab",
+        "language": "JavaScript",
+        "stargazers_count": 11305,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "html_url": "https://github.com/google-gemini/demolab",
+        "readme_url": "https://github.com/google-gemini/demolab/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/google-gemini/demolab/blob/main/README.md",
+      "category": "交互演示",
+      "summary_zh": "Gemini 团队在 DemoLab 里整理了研究、前端设计和滚动视差等技能。每项技能把特定任务的工作步骤和设计要求交给编程智能体。",
+      "editorial_reason_zh": "想把研究报告做成可交互的网页，可以先检查引用能否追溯到原始资料，再单独评估页面层次和动效。分开验收有助于发现展示时丢掉的限定条件。"
+    },
+    {
+      "rank": 8,
+      "repo": "openai/whisper",
+      "language": "Python",
+      "stars": 116296,
+      "daily": 204,
+      "metadata": {
+        "full_name": "openai/whisper",
+        "language": "Python",
+        "stargazers_count": 116296,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "Robust Speech Recognition via Large-Scale Weak Supervision",
+        "html_url": "https://github.com/openai/whisper",
+        "readme_url": "https://github.com/openai/whisper/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/openai/whisper/blob/main/README.md",
+      "category": "语音识别",
+      "summary_zh": "Whisper 支持多语言语音识别、语言检测，以及将其他语言的语音译为英文。官方说明指出，turbo 模型用于转写，翻译成英文时可选 medium 或 large 多语言模型。",
+      "editorial_reason_zh": "制作双语访谈字幕时，可先选一段包含人名、缩写和数字的录音，分别检查原文转写和英文翻译。这样容易定位专有名词在哪一步出了偏差。"
+    },
+    {
+      "rank": 11,
+      "repo": "agegr/pi-web",
+      "language": "TypeScript",
+      "stars": 9524,
+      "daily": 200,
+      "metadata": {
+        "full_name": "agegr/pi-web",
+        "language": "TypeScript",
+        "stargazers_count": 9524,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "Web UI for the pi coding agent",
+        "html_url": "https://github.com/agegr/pi-web",
+        "readme_url": "https://github.com/agegr/pi-web/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/agegr/pi-web/blob/main/README.md",
+      "category": "编程助手工作区",
+      "summary_zh": "Pi Web 在浏览器中按项目管理 pi 的会话，支持引用其他会话的部分记录、预览文件、查看 Git 差异和切换工作树。侧栏还能显示上下文用量和费用。",
+      "editorial_reason_zh": "接手一项搁置的修复时，可以把旧会话中的复现线索带进新对话，再对照当前代码差异检查哪些假设还成立，减少重复排查。"
+    },
+    {
+      "rank": 12,
+      "repo": "lusor-ai/lusor",
+      "language": "TypeScript",
+      "stars": 1752,
+      "daily": 58,
+      "metadata": {
+        "full_name": "lusor-ai/lusor",
+        "language": "TypeScript",
+        "stargazers_count": 1752,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "html_url": "https://github.com/lusor-ai/lusor",
+        "readme_url": "https://github.com/lusor-ai/lusor/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/lusor-ai/lusor/blob/main/README.md",
+      "category": "移动端自动化",
+      "summary_zh": "Lusor 提供在手机或模拟器上执行操作的命令行工具。本地 Android 可通过 ADB 连接，本地 iPhone 命令行方案需要 Mac 和 Xcode。按需开启录制后可保留视频和操作步骤。",
+      "editorial_reason_zh": "测试一个偶发的导航错误时，把步骤记录与屏幕录像并排看，就能判断点击时页面是否仍在加载。选型时也要把两种平台的设备要求算进去。"
+    },
+    {
+      "rank": 13,
+      "repo": "NVIDIA/warp",
+      "language": "Python",
+      "stars": 8081,
+      "daily": 230,
+      "metadata": {
+        "full_name": "NVIDIA/warp",
+        "language": "Python",
+        "stargazers_count": 8081,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "html_url": "https://github.com/NVIDIA/warp",
+        "readme_url": "https://github.com/NVIDIA/warp/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/NVIDIA/warp/blob/main/README.md",
+      "category": "GPU 仿真",
+      "summary_zh": "Warp 将用 Python 编写的计算函数即时编译为 CPU 或 GPU 内核，提供几何处理、物理仿真和机器人计算所需的基础操作。可微分内核能接入 PyTorch、JAX 等框架。",
+      "editorial_reason_zh": "从粒子运动这类小例子入手，分别记录首次编译、连续迭代和结果回传的耗时。对只跑几步的交互应用，启动成本可能比单次迭代速度更影响体验。"
+    }
+  ]
+}
