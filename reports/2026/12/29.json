@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-29",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-29T09:00:43.868544+08:00",
+  "verified_at": "2026-12-29T09:01:13.041728+08:00",
+  "trending_returned_count": 11,
+  "selection_note": "本次日榜共有 11 个项目。按工具用途和技术领域精选 9 个，覆盖游戏创作、AI 信息整理、开发测试、组合优化与科学计算。卡片按原榜顺序排列，保留各自的榜单位置。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "0x0funky/agent-sprite-forge",
+      "language": "Python",
+      "stars": 10772,
+      "daily": 1492,
+      "metadata": {
+        "full_name": "0x0funky/agent-sprite-forge",
+        "language": "Python",
+        "stargazers_count": 10772,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "html_url": "https://github.com/0x0funky/agent-sprite-forge",
+        "readme_url": "https://github.com/0x0funky/agent-sprite-forge/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/0x0funky/agent-sprite-forge/blob/main/README.md",
+      "category": "游戏地图与角色素材",
+      "summary_zh": "Agent Sprite Forge 提供制作二维游戏素材的智能体技能。除了角色动作帧和精灵图集，它还能为 Tiled、Godot 4 和 LDtk 制作带碰撞信息的地图。",
+      "editorial_reason_zh": "先拿一扇窄门、一座桥和一排树做小样。把地图导入引擎后，逐处检查角色能走到哪里、哪里会被挡住，能及早发现画面和碰撞区域不一致的问题。"
+    },
+    {
+      "rank": 2,
+      "repo": "Thysrael/Horizon",
+      "language": "Python",
+      "stars": 22657,
+      "daily": 1853,
+      "metadata": {
+        "full_name": "Thysrael/Horizon",
+        "language": "Python",
+        "stargazers_count": 22657,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "html_url": "https://github.com/Thysrael/Horizon",
+        "readme_url": "https://github.com/Thysrael/Horizon/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/Thysrael/Horizon/blob/main/README.md",
+      "category": "个性化新闻简报",
+      "summary_zh": "Horizon 汇集 RSS、GitHub 和 Hacker News 等来源。读者可以按主题设置不同的评分标准、入选门槛和摘要格式，还能在简报里补充过往报道与社区讨论。",
+      "editorial_reason_zh": "跟踪同一个开源项目时，可让版本公告保留迁移步骤，让社区讨论提炼用户遇到的问题。两类信息分开评分，有助于留下热度低却影响升级的细节。"
+    },
+    {
+      "rank": 3,
+      "repo": "thisnick/agent-wechat",
+      "language": "Rust",
+      "stars": 3547,
+      "daily": 841,
+      "metadata": {
+        "full_name": "thisnick/agent-wechat",
+        "language": "Rust",
+        "stargazers_count": 3549,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+        "html_url": "https://github.com/thisnick/agent-wechat",
+        "readme_url": "https://github.com/thisnick/agent-wechat/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/thisnick/agent-wechat/blob/main/README.md",
+      "category": "多端消息客户端",
+      "summary_zh": "这是一个用 Rust 编写的非官方微信客户端。桌面应用、命令行、HTTP 与 WebSocket 接口以及 OpenClaw 插件共用后端，能以不同方式处理消息和联系人。",
+      "editorial_reason_zh": "适合研究桌面界面和自动化工具如何共享消息事件。作者提示，使用非官方客户端可能导致账号受限，评估时应把这一点纳入考虑。"
+    },
+    {
+      "rank": 5,
+      "repo": "NVIDIA/warp",
+      "language": "Python",
+      "stars": 8696,
+      "daily": 680,
+      "metadata": {
+        "full_name": "NVIDIA/warp",
+        "language": "Python",
+        "stargazers_count": 8696,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "html_url": "https://github.com/NVIDIA/warp",
+        "readme_url": "https://github.com/NVIDIA/warp/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/NVIDIA/warp/blob/main/README.md",
+      "category": "可微分仿真",
+      "summary_zh": "Warp 把 Python 计算函数即时编译为 CPU 或 GPU 内核，提供物理仿真、机器人和几何处理工具。它的可微分内核可以和 PyTorch、JAX 等框架配合。",
+      "editorial_reason_zh": "假设已知一组粒子的目标落点，可以尝试反过来调整初速度。这个小实验能展示仿真结果如何参与参数优化，也方便核对梯度是否符合直觉。"
+    },
+    {
+      "rank": 6,
+      "repo": "lusor-ai/lusor",
+      "language": "TypeScript",
+      "stars": 2607,
+      "daily": 920,
+      "metadata": {
+        "full_name": "lusor-ai/lusor",
+        "language": "TypeScript",
+        "stargazers_count": 2608,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "html_url": "https://github.com/lusor-ai/lusor",
+        "readme_url": "https://github.com/lusor-ai/lusor/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/lusor-ai/lusor/blob/main/README.md",
+      "category": "移动端操作与回放",
+      "summary_zh": "Lusor 让智能体在 Android 或 iPhone 上执行操作。本地命令行可按需录制视频，并把对应步骤存成 JSON。Android 支持 ADB，本地 iPhone 命令行方案需要 Mac 和 Xcode。",
+      "editorial_reason_zh": "同一按钮在两种屏幕尺寸下表现不同时，可以把两份步骤记录和录像对齐，查看点击前控件是否已经移位，或被新出现的弹窗遮住。"
+    },
+    {
+      "rank": 7,
+      "repo": "google/or-tools",
+      "language": "C++",
+      "stars": 16544,
+      "daily": 605,
+      "metadata": {
+        "full_name": "google/or-tools",
+        "language": "C++",
+        "stargazers_count": 16544,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "description": "Google's Operations Research tools:",
+        "html_url": "https://github.com/google/or-tools",
+        "readme_url": "https://github.com/google/or-tools/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/google/or-tools/blob/main/README.md",
+      "category": "图算法与路径规划",
+      "summary_zh": "OR-Tools 是 Google 的组合优化工具集，提供最短路径、最大流、最小费用流和任务分配等算法，也包含约束规划求解器。核心使用 C++，可从 Python、Java 或 C# 调用。",
+      "editorial_reason_zh": "游戏地图上两条路线的距离相同，经过泥地的耗时却更长。把地形耗时设为边的权重，就能直接比较按距离和按时间选出的路线。"
+    },
+    {
+      "rank": 9,
+      "repo": "Panniantong/Agent-Reach",
+      "language": "Python",
+      "stars": 128643,
+      "daily": 2232,
+      "metadata": {
+        "full_name": "Panniantong/Agent-Reach",
+        "language": "Python",
+        "stargazers_count": 128643,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "html_url": "https://github.com/Panniantong/Agent-Reach",
+        "readme_url": "https://github.com/Panniantong/Agent-Reach/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/Panniantong/Agent-Reach/blob/main/README.md",
+      "category": "跨平台资料检索",
+      "summary_zh": "Agent Reach 为智能体提供读取网页、GitHub 议题、社区讨论和视频字幕的工具。可以在本机运行，也可以通过远程 MCP 使用托管服务。",
+      "editorial_reason_zh": "核对一场产品演示时，可以先从字幕中找出功能名称，再去项目议题里查平台限制。最后附上原视频和对应讨论，读者也能自行查证。"
+    },
+    {
+      "rank": 10,
+      "repo": "opendatalab/MinerU",
+      "language": "Python",
+      "stars": 88335,
+      "daily": 1071,
+      "metadata": {
+        "full_name": "opendatalab/MinerU",
+        "language": "Python",
+        "stargazers_count": 88335,
+        "default_branch": "master",
+        "archived": false,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "html_url": "https://github.com/opendatalab/MinerU",
+        "readme_url": "https://github.com/opendatalab/MinerU/blob/master/README.md"
+      },
+      "readme_url": "https://github.com/opendatalab/MinerU/blob/master/README.md",
+      "category": "文档解析",
+      "summary_zh": "MinerU 将 PDF、Office 文档和扫描图整理成 Markdown 或结构化 JSON，可提取文字、表格、公式和插图。项目使用带附加条件的 MinerU 许可证。",
+      "editorial_reason_zh": "设备手册里的接口图常靠编号与参数表对应。用同一页的图、编号和单位做抽查，可以判断解析结果是否适合直接用于技术问答。"
+    },
+    {
+      "rank": 11,
+      "repo": "sergebulaev/linkedin-skills",
+      "language": "Python",
+      "stars": 8940,
+      "daily": 910,
+      "metadata": {
+        "full_name": "sergebulaev/linkedin-skills",
+        "language": "Python",
+        "stargazers_count": 8940,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "html_url": "https://github.com/sergebulaev/linkedin-skills",
+        "readme_url": "https://github.com/sergebulaev/linkedin-skills/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/sergebulaev/linkedin-skills/blob/main/README.md",
+      "category": "技术写作辅助",
+      "summary_zh": "这个仓库为 Claude Code 和 Codex 提供 12 项 LinkedIn 写作技能，涵盖帖子、评论、回复和草稿检查。作者设计的流程先展示草稿，发布前由用户确认。",
+      "editorial_reason_zh": "准备开源项目更新稿时，可以把版本号、适用环境和已知限制写进审稿标准。再让工具逐项检查草稿，看看精简文字时是否遗漏了必要条件。"
+    }
+  ]
+}
