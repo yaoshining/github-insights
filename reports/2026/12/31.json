@@ -1,0 +1,262 @@
+{
+  "date": "2026-12-31",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2026-12-31T09:05:02.484000+08:00",
+  "verified_at": "2026-12-31T09:05:35.086679+08:00",
+  "trending_returned_count": 16,
+  "selection_note": "本次日榜共有 16 个项目。按工具用途和技术领域精选 9 个，覆盖编程助手、语音合成、数字创作、知识检索与产品设计。卡片按原榜顺序排列，保留各自的榜单位置。",
+  "items": [
+    {
+      "rank": 2,
+      "repo": "0x0funky/agent-sprite-forge",
+      "language": "Python",
+      "stars": 14784,
+      "daily": 2326,
+      "metadata": {
+        "full_name": "0x0funky/agent-sprite-forge",
+        "language": "Python",
+        "stargazers_count": 14784,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "html_url": "https://github.com/0x0funky/agent-sprite-forge",
+        "readme_url": "https://github.com/0x0funky/agent-sprite-forge/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/0x0funky/agent-sprite-forge/blob/main/README.md",
+      "category": "游戏动画制作",
+      "summary_zh": "Agent Sprite Forge 把角色动作分解成单帧素材，检查像素网格、色彩、尺寸和时序，还能导出带播放时长的 PNG 图集以及 Godot 4 可用的文件。",
+      "editorial_reason_zh": "检查跑步循环时，可以先盯住落地的那只脚。若它在接触地面时仍然滑动，就能回到对应帧调整位置，保留已经画好的其他动作。"
+    },
+    {
+      "rank": 3,
+      "repo": "mattpocock/skills",
+      "language": "Shell",
+      "stars": 362403,
+      "daily": 1689,
+      "metadata": {
+        "full_name": "mattpocock/skills",
+        "language": "Shell",
+        "stargazers_count": 362403,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "html_url": "https://github.com/mattpocock/skills",
+        "readme_url": "https://github.com/mattpocock/skills/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/mattpocock/skills/blob/main/README.md",
+      "category": "编程助手技能",
+      "summary_zh": "Matt Pocock 将缺陷诊断、测试驱动开发、任务分派和代码评审拆成可独立采用的技能。诊断流程强调先找到能稳定暴露问题的操作，再缩小排查范围。",
+      "editorial_reason_zh": "如果团队经常收到“刷新后设置没了”这样的反馈，可以先借用诊断步骤，记录浏览器、网址参数和操作顺序。能稳定复现之后，再决定要改哪一层代码。"
+    },
+    {
+      "rank": 4,
+      "repo": "OpenBMB/VoxCPM",
+      "language": "Python",
+      "stars": 46721,
+      "daily": 495,
+      "metadata": {
+        "full_name": "OpenBMB/VoxCPM",
+        "language": "Python",
+        "stargazers_count": 46721,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+        "html_url": "https://github.com/OpenBMB/VoxCPM",
+        "readme_url": "https://github.com/OpenBMB/VoxCPM/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/OpenBMB/VoxCPM/blob/main/README.md",
+      "category": "多语言语音合成",
+      "summary_zh": "VoxCPM 直接生成连续的语音表示。项目文档介绍，VoxCPM2 支持 30 种语言，还允许用户用自然语言描述音色、情绪和语速来设计新声音。",
+      "editorial_reason_zh": "为产品导览做配音时，可以用一段混有版本号、英文缩写和中文说明的文案试音。分别听数字读法、停顿和语速，比只听一句问候更容易发现问题。"
+    },
+    {
+      "rank": 5,
+      "repo": "pbakaus/impeccable",
+      "language": "Rust",
+      "stars": 134019,
+      "daily": 1065,
+      "metadata": {
+        "full_name": "pbakaus/impeccable",
+        "language": "Rust",
+        "stargazers_count": 134021,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "html_url": "https://github.com/pbakaus/impeccable",
+        "readme_url": "https://github.com/pbakaus/impeccable/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/pbakaus/impeccable/blob/main/README.md",
+      "category": "界面设计与检查",
+      "summary_zh": "Impeccable 为编程助手提供界面设计与评审技能。critique 按可用性原则排列修改优先级，audit 检查无障碍、性能、主题与响应式布局。",
+      "editorial_reason_zh": "筛选器折叠到手机菜单后，用户还能看出哪些条件正在生效吗？可以先找出状态提示容易被忽略的位置，再检查键盘焦点和深色主题下的对比度。"
+    },
+    {
+      "rank": 7,
+      "repo": "infiniflow/ragflow",
+      "language": "Go",
+      "stars": 97222,
+      "daily": 635,
+      "metadata": {
+        "full_name": "infiniflow/ragflow",
+        "language": "Go",
+        "stargazers_count": 97222,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+        "html_url": "https://github.com/infiniflow/ragflow",
+        "readme_url": "https://github.com/infiniflow/ragflow/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/infiniflow/ragflow/blob/main/README.md",
+      "category": "知识检索",
+      "summary_zh": "RAGFlow 提供按模板切分文档、多步检索和引用展示等能力。遇到复杂问题时，系统可以拆分问题，分别查找资料并核对证据。",
+      "editorial_reason_zh": "试着问“旧版和新版对同一个参数的默认值有何不同”。两条答案应分别指向对应版本的文档。这样的题目能检验检索系统是否混用了不同时间的资料。"
+    },
+    {
+      "rank": 9,
+      "repo": "coreyhaines31/marketingskills",
+      "language": "JavaScript",
+      "stars": 69934,
+      "daily": 313,
+      "metadata": {
+        "full_name": "coreyhaines31/marketingskills",
+        "language": "JavaScript",
+        "stargazers_count": 69934,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
+        "html_url": "https://github.com/coreyhaines31/marketingskills",
+        "readme_url": "https://github.com/coreyhaines31/marketingskills/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/coreyhaines31/marketingskills/blob/main/README.md",
+      "category": "产品沟通",
+      "summary_zh": "这套营销技能先记录产品定位和目标受众，再让文案撰写、搜索优化、数据分析与 A/B 测试等任务共用这些信息。",
+      "editorial_reason_zh": "发布新功能时，可以把同一份产品说明交给首页文案和邮件写作技能，再对照检查两处对适用人群、价格和功能限制的说法是否一致。"
+    },
+    {
+      "rank": 11,
+      "repo": "firecrawl/firecrawl",
+      "language": "TypeScript",
+      "stars": 226400,
+      "daily": 515,
+      "metadata": {
+        "full_name": "firecrawl/firecrawl",
+        "language": "TypeScript",
+        "stargazers_count": 226401,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "agpl-3.0",
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0",
+          "url": "https://api.github.com/licenses/agpl-3.0",
+          "node_id": "MDc6TGljZW5zZTE="
+        },
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "html_url": "https://github.com/firecrawl/firecrawl",
+        "readme_url": "https://github.com/firecrawl/firecrawl/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
+      "category": "网页内容提取",
+      "summary_zh": "Firecrawl Local 能在本机把网页转换成 Markdown，通过本地 API 或 MCP 提供给智能体。仓库也包含可自行部署的服务端和多种客户端工具。",
+      "editorial_reason_zh": "把技术文档导入知识库之前，先挑一页包含代码块、表格和侧栏的内容。对照原页检查缩进、表头和正文顺序，能提前发现影响后续检索的格式问题。"
+    },
+    {
+      "rank": 12,
+      "repo": "obra/superpowers",
+      "language": "Shell",
+      "stars": 346138,
+      "daily": 541,
+      "metadata": {
+        "full_name": "obra/superpowers",
+        "language": "Shell",
+        "stargazers_count": 346138,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "An agentic skills framework & software development methodology that works.",
+        "html_url": "https://github.com/obra/superpowers",
+        "readme_url": "https://github.com/obra/superpowers/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/obra/superpowers/blob/main/README.md",
+      "category": "软件开发流程",
+      "summary_zh": "Superpowers 把需求讨论、方案确认、任务拆解、独立工作树、测试驱动开发和代码评审组织成一套流程。每个阶段都有对应的智能体技能。",
+      "editorial_reason_zh": "若修复筛选状态涉及网址、缓存和界面三个部分，可以先列出它们各自负责什么，再给每个行为写验收条件。评审时就有依据判断刷新、回退和分享链接是否都按约定工作。"
+    },
+    {
+      "rank": 15,
+      "repo": "NousResearch/hermes-agent",
+      "language": "Python",
+      "stars": 278232,
+      "daily": 776,
+      "metadata": {
+        "full_name": "NousResearch/hermes-agent",
+        "language": "Python",
+        "stargazers_count": 278233,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "description": "The agent that grows with you",
+        "html_url": "https://github.com/NousResearch/hermes-agent",
+        "readme_url": "https://github.com/NousResearch/hermes-agent/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/NousResearch/hermes-agent/blob/main/README.md",
+      "category": "跨会话助手",
+      "summary_zh": "Hermes Agent 可以记住用户偏好、搜索以往对话，并把复杂任务整理为可复用的技能。它能在本机或服务器运行，也支持从手机继续会话。",
+      "editorial_reason_zh": "用它整理每周发布记录时，可以保存固定栏目和措辞偏好，再换一组提交记录测试。重点核对版本号和修复清单，确认新报告引用的是本周材料。"
+    }
+  ]
+}
