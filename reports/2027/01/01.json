@@ -1,0 +1,330 @@
+{
+  "date": "2027-01-01",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2027-01-01T09:03:35.759000+08:00",
+  "verified_at": "2027-01-01T09:05:56.868493+08:00",
+  "trending_returned_count": 11,
+  "selection_note": "综合日榜返回 11 个项目，选取其中 6 个。另从 Go、Rust 日榜各选 1 个，从 TypeScript 日榜选 2 个。按应用场景和技术方向去重选取，优先介绍能结合具体任务评估的项目。卡片标注各自榜单的原始位置，精选序号仅表示阅读顺序。",
+  "items": [
+    {
+      "rank": 1,
+      "repo": "0x0funky/agent-sprite-forge",
+      "language": "Python",
+      "stars": 15954,
+      "daily": 1260,
+      "board": "综合",
+      "board_url": "https://github.com/trending?since=daily",
+      "board_captured_at": "2027-01-01T01:03:35.759Z",
+      "board_size": 11,
+      "metadata": {
+        "full_name": "0x0funky/agent-sprite-forge",
+        "language": "Python",
+        "stargazers_count": 15955,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "html_url": "https://github.com/0x0funky/agent-sprite-forge",
+        "readme_url": "https://github.com/0x0funky/agent-sprite-forge/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/0x0funky/agent-sprite-forge/blob/main/README.md",
+      "category": "游戏美术",
+      "summary_zh": "这组智能体技能把角色和动作描述转成二维动画素材，可导出带帧时长的 PNG 序列、精灵图和 Godot 4 资源。",
+      "editorial_reason_zh": "先让角色原地走一圈，逐帧对照脚底的位置。工具会检查滑步和像素网格，出错时可以只重画有问题的那一帧。"
+    },
+    {
+      "rank": 2,
+      "repo": "mattpocock/skills",
+      "language": "Shell",
+      "stars": 363609,
+      "daily": 1489,
+      "board": "综合",
+      "board_url": "https://github.com/trending?since=daily",
+      "board_captured_at": "2027-01-01T01:03:35.759Z",
+      "board_size": 11,
+      "metadata": {
+        "full_name": "mattpocock/skills",
+        "language": "Shell",
+        "stargazers_count": 363609,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "html_url": "https://github.com/mattpocock/skills",
+        "readme_url": "https://github.com/mattpocock/skills/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/mattpocock/skills/blob/main/README.md",
+      "category": "AI 辅助研发",
+      "summary_zh": "开发者可以按需组合这些小型技能。例如 research 会查找一手资料，把结论和引用写成仓库里的 Markdown 文件。",
+      "editorial_reason_zh": "下次讨论是否升级依赖时，试着让助手给每条不兼容变更附上原文。评审者可以逐项回查，后续也能在版本记录中找到决策依据。"
+    },
+    {
+      "rank": 6,
+      "repo": "firecrawl/firecrawl",
+      "language": "TypeScript",
+      "stars": 227380,
+      "daily": 1189,
+      "board": "综合",
+      "board_url": "https://github.com/trending?since=daily",
+      "board_captured_at": "2027-01-01T01:03:35.759Z",
+      "board_size": 11,
+      "metadata": {
+        "full_name": "firecrawl/firecrawl",
+        "language": "TypeScript",
+        "stargazers_count": 227381,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "agpl-3.0",
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0",
+          "url": "https://api.github.com/licenses/agpl-3.0",
+          "node_id": "MDc6TGljZW5zZTE="
+        },
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "html_url": "https://github.com/firecrawl/firecrawl",
+        "readme_url": "https://github.com/firecrawl/firecrawl/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
+      "category": "网页提取",
+      "summary_zh": "Firecrawl 能把网页正文转成 Markdown。本地版还提供 HTTP API 和 MCP 服务，方便脚本或智能体读取公开文档。",
+      "editorial_reason_zh": "用一篇带表格、代码块和侧栏的发布说明试跑。检查版本号和变更说明是否一一对应、代码缩进是否保留，再决定哪些页面可以自动摘要。"
+    },
+    {
+      "rank": 8,
+      "repo": "hatchet-dev/hatchet",
+      "language": "Go",
+      "stars": 8766,
+      "daily": 35,
+      "board": "综合",
+      "board_url": "https://github.com/trending?since=daily",
+      "board_captured_at": "2027-01-01T01:03:35.759Z",
+      "board_size": 11,
+      "metadata": {
+        "full_name": "hatchet-dev/hatchet",
+        "language": "Go",
+        "stargazers_count": 8766,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "html_url": "https://github.com/hatchet-dev/hatchet",
+        "readme_url": "https://github.com/hatchet-dev/hatchet/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/hatchet-dev/hatchet/blob/main/README.md",
+      "category": "后台任务",
+      "summary_zh": "Hatchet 为后台任务提供队列、重试和并发控制。开发者可以用 Python、TypeScript、Go 或 Ruby 编写工作流。",
+      "editorial_reason_zh": "批量更新文档时，可以为各个来源分别限流。遇到暂时性错误，再让失败的任务按指数退避重试，避免整批请求同时涌回。"
+    },
+    {
+      "rank": 9,
+      "repo": "bytedance/deer-flow",
+      "language": "Python",
+      "stars": 88291,
+      "daily": 376,
+      "board": "综合",
+      "board_url": "https://github.com/trending?since=daily",
+      "board_captured_at": "2027-01-01T01:03:35.759Z",
+      "board_size": 11,
+      "metadata": {
+        "full_name": "bytedance/deer-flow",
+        "language": "Python",
+        "stargazers_count": 88292,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+        "html_url": "https://github.com/bytedance/deer-flow",
+        "readme_url": "https://github.com/bytedance/deer-flow/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/bytedance/deer-flow/blob/main/README.md",
+      "category": "多智能体协作",
+      "summary_zh": "DeerFlow 能把耗时的研究和编程任务分给多个子智能体，并提供记忆、工具和沙箱环境。",
+      "editorial_reason_zh": "比较两个框架时，可以让两个子任务分别整理安装步骤和运行限制。汇总前先看各自引用了哪个版本，避免把不同版本的结论放在一起。"
+    },
+    {
+      "rank": 11,
+      "repo": "OpenBMB/MiniCPM-o",
+      "language": "Python",
+      "stars": 28049,
+      "daily": 213,
+      "board": "综合",
+      "board_url": "https://github.com/trending?since=daily",
+      "board_captured_at": "2027-01-01T01:03:35.759Z",
+      "board_size": 11,
+      "metadata": {
+        "full_name": "OpenBMB/MiniCPM-o",
+        "language": "Python",
+        "stargazers_count": 28049,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "description": "See, listen, and speak while thinking and acting.",
+        "html_url": "https://github.com/OpenBMB/MiniCPM-o",
+        "readme_url": "https://github.com/OpenBMB/MiniCPM-o/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/OpenBMB/MiniCPM-o/blob/main/README.md",
+      "category": "多模态交互",
+      "summary_zh": "团队于 2026 年 12 月 29 日开放了 MiniCPM-o 5.5 的模型权重和部署指南。模型支持在持续接收声音和画面的同时开口回应。",
+      "editorial_reason_zh": "试着在模型讲解画面时打断它，同时把镜头转向另一件物品。观察它何时停下旧回答、能否跟上新画面，比单轮看图问答更能检验对话体验。"
+    },
+    {
+      "rank": 11,
+      "repo": "binwiederhier/ntfy",
+      "language": "Go",
+      "stars": 36567,
+      "daily": 42,
+      "board": "Go",
+      "board_url": "https://github.com/trending/go?since=daily",
+      "board_captured_at": "2027-01-01T01:03:53.244Z",
+      "board_size": 20,
+      "metadata": {
+        "full_name": "binwiederhier/ntfy",
+        "language": "Go",
+        "stargazers_count": 36567,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "description": "Send push notifications to your phone or desktop using PUT/POST",
+        "html_url": "https://github.com/binwiederhier/ntfy",
+        "readme_url": "https://github.com/binwiederhier/ntfy/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/binwiederhier/ntfy/blob/main/README.md",
+      "category": "消息推送",
+      "summary_zh": "脚本用 HTTP POST 或 PUT 向主题发送消息，订阅者就能在手机或电脑上收到通知。也可以自行部署服务。",
+      "editorial_reason_zh": "定时任务可以在最后一次重试失败时再通知值班人。消息里写清失败步骤和运行编号，方便直接定位对应的日志。"
+    },
+    {
+      "rank": 2,
+      "repo": "LadybirdBrowser/ladybird",
+      "language": "Rust",
+      "stars": 73340,
+      "daily": 303,
+      "board": "Rust",
+      "board_url": "https://github.com/trending/rust?since=daily",
+      "board_captured_at": "2027-01-01T01:03:53.201Z",
+      "board_size": 9,
+      "metadata": {
+        "full_name": "LadybirdBrowser/ladybird",
+        "language": "Rust",
+        "stargazers_count": 73341,
+        "default_branch": "master",
+        "archived": false,
+        "license": {
+          "key": "bsd-2-clause",
+          "name": "BSD 2-Clause \"Simplified\" License",
+          "spdx_id": "BSD-2-Clause",
+          "url": "https://api.github.com/licenses/bsd-2-clause",
+          "node_id": "MDc6TGljZW5zZTQ="
+        },
+        "description": "Truly independent web browser",
+        "html_url": "https://github.com/LadybirdBrowser/ladybird",
+        "readme_url": "https://github.com/LadybirdBrowser/ladybird/blob/master/README.md"
+      },
+      "readme_url": "https://github.com/LadybirdBrowser/ladybird/blob/master/README.md",
+      "category": "浏览器引擎",
+      "summary_zh": "Ladybird 是独立开发的浏览器。它将不同站点的文档交给独立的渲染进程，网络请求和图片解码也由其他进程负责。",
+      "editorial_reason_zh": "想理解浏览器如何加载页面，可以从一张跨站图片入手。沿着项目的进程架构文档，追踪从发起请求到解码、合成的分工。"
+    },
+    {
+      "rank": 6,
+      "repo": "motiondivision/motion",
+      "language": "TypeScript",
+      "stars": 38010,
+      "daily": 105,
+      "board": "TypeScript",
+      "board_url": "https://github.com/trending/typescript?since=daily",
+      "board_captured_at": "2027-01-01T01:03:53.283Z",
+      "board_size": 15,
+      "metadata": {
+        "full_name": "motiondivision/motion",
+        "language": "TypeScript",
+        "stargazers_count": 38010,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "A modern animation library for React and JavaScript",
+        "html_url": "https://github.com/motiondivision/motion",
+        "readme_url": "https://github.com/motiondivision/motion/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/motiondivision/motion/blob/main/README.md",
+      "category": "前端动画",
+      "summary_zh": "Motion 为 JavaScript、React 和 Vue 提供动画工具，把脚本控制与浏览器原生动画能力结合起来。",
+      "editorial_reason_zh": "从归档列表的排序动画开始，连续切换两次排序。重点检查动画中途改变方向时，读者还能不能跟住同一条记录。"
+    },
+    {
+      "rank": 7,
+      "repo": "withastro/astro",
+      "language": "TypeScript",
+      "stars": 65114,
+      "daily": 56,
+      "board": "TypeScript",
+      "board_url": "https://github.com/trending/typescript?since=daily",
+      "board_captured_at": "2027-01-01T01:03:53.283Z",
+      "board_size": 15,
+      "metadata": {
+        "full_name": "withastro/astro",
+        "language": "TypeScript",
+        "stargazers_count": 65114,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "other",
+          "name": "Other",
+          "spdx_id": "NOASSERTION",
+          "url": null,
+          "node_id": "MDc6TGljZW5zZTA="
+        },
+        "description": "The web framework for content-driven websites.",
+        "html_url": "https://github.com/withastro/astro",
+        "readme_url": "https://github.com/withastro/astro/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/withastro/astro/blob/main/README.md",
+      "category": "内容网站",
+      "summary_zh": "Astro 是面向内容网站的 Web 框架，适合把文章详情、栏目和历史归档组织成可独立访问的页面。",
+      "editorial_reason_zh": "迁移日报站时可先选两篇跨年的文章做样例，检查旧链接、上期入口和归档排序。这样能在批量迁移前发现日期路径的问题。"
+    }
+  ]
+}
