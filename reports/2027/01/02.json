@@ -1,0 +1,330 @@
+{
+  "date": "2027-01-02",
+  "trending_url": "https://github.com/trending?since=daily",
+  "trending_captured_at": "2027-01-02T08:57:48.120000+08:00",
+  "verified_at": "2027-01-02T08:58:07.635982+08:00",
+  "trending_returned_count": 15,
+  "selection_note": "本次综合日榜共返回 15 个项目。围绕语音交互、本地模型、智能体评测和开发工具精选 10 个，按原榜顺序排列，卡片标明原始名次。",
+  "items": [
+    {
+      "rank": 2,
+      "repo": "mattpocock/skills",
+      "language": "Shell",
+      "stars": 364832,
+      "daily": 1051,
+      "board": "综合",
+      "board_url": "https://github.com/trending?since=daily",
+      "board_captured_at": "2027-01-02T00:57:48.120Z",
+      "board_size": 15,
+      "metadata": {
+        "full_name": "mattpocock/skills",
+        "language": "Shell",
+        "stargazers_count": 364833,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "html_url": "https://github.com/mattpocock/skills",
+        "readme_url": "https://github.com/mattpocock/skills/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/mattpocock/skills/blob/main/README.md",
+      "category": "需求澄清",
+      "summary_zh": "这套编程助手技能中的 grill-with-docs 会围绕需求连续追问，帮助开发者和助手统一术语，把容易产生歧义的决定写进项目文档。",
+      "editorial_reason_zh": "给语音助手加上“允许打断”之前，先说清楚用户说“嗯”时该停下还是继续。把两个例子写进验收条件，后面的测试才有标准。"
+    },
+    {
+      "rank": 3,
+      "repo": "firecrawl/firecrawl",
+      "language": "TypeScript",
+      "stars": 228351,
+      "daily": 909,
+      "board": "综合",
+      "board_url": "https://github.com/trending?since=daily",
+      "board_captured_at": "2027-01-02T00:57:48.120Z",
+      "board_size": 15,
+      "metadata": {
+        "full_name": "firecrawl/firecrawl",
+        "language": "TypeScript",
+        "stargazers_count": 228351,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "agpl-3.0",
+          "name": "GNU Affero General Public License v3.0",
+          "spdx_id": "AGPL-3.0",
+          "url": "https://api.github.com/licenses/agpl-3.0",
+          "node_id": "MDc6TGljZW5zZTE="
+        },
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "html_url": "https://github.com/firecrawl/firecrawl",
+        "readme_url": "https://github.com/firecrawl/firecrawl/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/firecrawl/firecrawl/blob/main/README.md",
+      "category": "文档采集",
+      "summary_zh": "Firecrawl Local 可在本机把公开网页转换成 Markdown，并提供本地 API 和 MCP 服务，供工具和智能体读取。",
+      "editorial_reason_zh": "给问答助手准备资料时，选一份同时包含新旧两套参数的文档，检查提取后的小标题能否保留版本边界。漏掉一个标题，就可能把旧参数推荐给新用户。"
+    },
+    {
+      "rank": 4,
+      "repo": "t8y2/motty",
+      "language": "Go",
+      "stars": 6908,
+      "daily": 124,
+      "board": "综合",
+      "board_url": "https://github.com/trending?since=daily",
+      "board_captured_at": "2027-01-02T00:57:48.120Z",
+      "board_size": 15,
+      "metadata": {
+        "full_name": "t8y2/motty",
+        "language": "Go",
+        "stargazers_count": 6908,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+        "html_url": "https://github.com/t8y2/motty",
+        "readme_url": "https://github.com/t8y2/motty/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/t8y2/motty/blob/main/README.md",
+      "category": "远程开发",
+      "summary_zh": "Motty 在一个桌面窗口里提供 SSH 终端、SFTP 文件面板和端口转发，也支持用快捷键切换标签和分屏。",
+      "editorial_reason_zh": "在自己的远程工作站上跑模型时，可以一边看推理日志，一边核对上传的配置文件。评估这类工具时，值得留意分屏后能否一眼认出当前主机。"
+    },
+    {
+      "rank": 5,
+      "repo": "AlexsJones/llmfit",
+      "language": "Rust",
+      "stars": 42475,
+      "daily": 45,
+      "board": "综合",
+      "board_url": "https://github.com/trending?since=daily",
+      "board_captured_at": "2027-01-02T00:57:48.120Z",
+      "board_size": 15,
+      "metadata": {
+        "full_name": "AlexsJones/llmfit",
+        "language": "Rust",
+        "stargazers_count": 42475,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "html_url": "https://github.com/AlexsJones/llmfit",
+        "readme_url": "https://github.com/AlexsJones/llmfit/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/AlexsJones/llmfit/blob/main/README.md",
+      "category": "本地模型选型",
+      "summary_zh": "llmfit 读取 CPU、内存、显卡和显存信息，结合模型参数量、上下文长度和量化格式，估算资源占用和推理速度。",
+      "editorial_reason_zh": "把同一款模型的上下文从短问答调到长文档，再比较两次估算。初筛后用自己的输入做基准测试，尤其要给同时运行的语音识别和合成模型留出空间。"
+    },
+    {
+      "rank": 6,
+      "repo": "OpenBMB/MiniCPM-o",
+      "language": "Python",
+      "stars": 28376,
+      "daily": 362,
+      "board": "综合",
+      "board_url": "https://github.com/trending?since=daily",
+      "board_captured_at": "2027-01-02T00:57:48.120Z",
+      "board_size": 15,
+      "metadata": {
+        "full_name": "OpenBMB/MiniCPM-o",
+        "language": "Python",
+        "stargazers_count": 28376,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "description": "See, listen, and speak while thinking and acting.",
+        "html_url": "https://github.com/OpenBMB/MiniCPM-o",
+        "readme_url": "https://github.com/OpenBMB/MiniCPM-o/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/OpenBMB/MiniCPM-o/blob/main/README.md",
+      "category": "实时多模态",
+      "summary_zh": "MiniCPM-o 5.5 能在说话时继续接收音视频。项目提供的 DuFlex 可配置模型关注哪些信息、何时出声，以及何时静默执行动作。",
+      "editorial_reason_zh": "让助手看着计时器，只在倒计时结束时提醒。中途插入一句“提前十秒告诉我”，就能同时检查它是否接收了新指令，以及能否在其余时间保持安静。"
+    },
+    {
+      "rank": 10,
+      "repo": "LadybirdBrowser/ladybird",
+      "language": "Rust",
+      "stars": 73622,
+      "daily": 161,
+      "board": "综合",
+      "board_url": "https://github.com/trending?since=daily",
+      "board_captured_at": "2027-01-02T00:57:48.120Z",
+      "board_size": 15,
+      "metadata": {
+        "full_name": "LadybirdBrowser/ladybird",
+        "language": "Rust",
+        "stargazers_count": 73622,
+        "default_branch": "master",
+        "archived": false,
+        "license": {
+          "key": "bsd-2-clause",
+          "name": "BSD 2-Clause \"Simplified\" License",
+          "spdx_id": "BSD-2-Clause",
+          "url": "https://api.github.com/licenses/bsd-2-clause",
+          "node_id": "MDc6TGljZW5zZTQ="
+        },
+        "description": "Truly independent web browser",
+        "html_url": "https://github.com/LadybirdBrowser/ladybird",
+        "readme_url": "https://github.com/LadybirdBrowser/ladybird/blob/master/README.md"
+      },
+      "readme_url": "https://github.com/LadybirdBrowser/ladybird/blob/master/README.md",
+      "category": "浏览器引擎",
+      "summary_zh": "独立浏览器 Ladybird 将网页渲染、JavaScript 执行和二维图形处理分别放在 LibWeb、LibJS 和 LibGfx 等组件中。",
+      "editorial_reason_zh": "用一个点击后改变方块颜色的小网页读源码。沿着点击事件、脚本修改样式和重新绘制这三步走，能更直观地理解浏览器内部如何分工。"
+    },
+    {
+      "rank": 11,
+      "repo": "unslothai/unsloth",
+      "language": "Python",
+      "stars": 86606,
+      "daily": 200,
+      "board": "综合",
+      "board_url": "https://github.com/trending?since=daily",
+      "board_captured_at": "2027-01-02T00:57:48.120Z",
+      "board_size": 15,
+      "metadata": {
+        "full_name": "unslothai/unsloth",
+        "language": "Python",
+        "stargazers_count": 86607,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "description": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+        "html_url": "https://github.com/unslothai/unsloth",
+        "readme_url": "https://github.com/unslothai/unsloth/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/unslothai/unsloth/blob/main/README.md",
+      "category": "模型微调",
+      "summary_zh": "Unsloth 支持在本地运行和训练语言、语音等模型，提供 LoRA、QLoRA 等微调方式，也支持多种量化格式。",
+      "editorial_reason_zh": "遇到行业术语识别错误，先看原始转写。如果转写正确、回答却反复用错术语，再拿一组未参与训练的问答，对比微调前后的表现。"
+    },
+    {
+      "rank": 12,
+      "repo": "huggingface/speech-to-speech",
+      "language": "Python",
+      "stars": 14757,
+      "daily": 195,
+      "board": "综合",
+      "board_url": "https://github.com/trending?since=daily",
+      "board_captured_at": "2027-01-02T00:57:48.120Z",
+      "board_size": 15,
+      "metadata": {
+        "full_name": "huggingface/speech-to-speech",
+        "language": "Python",
+        "stargazers_count": 14758,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "description": "Build voice agents with open-source models",
+        "html_url": "https://github.com/huggingface/speech-to-speech",
+        "readme_url": "https://github.com/huggingface/speech-to-speech/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/huggingface/speech-to-speech/blob/main/README.md",
+      "category": "本地语音助手",
+      "summary_zh": "Hugging Face 把语音活动检测、转写、语言模型和语音合成串成一套本地对话系统。每一环都能独立替换，默认流程无需云端 API 密钥。",
+      "editorial_reason_zh": "录一段带停顿的短句，分别记录检测到说完、转写完成、生成首个词和开始播放的时间。这样能分清是等待用户停顿太久，还是模型生成得慢。"
+    },
+    {
+      "rank": 13,
+      "repo": "hatchet-dev/hatchet",
+      "language": "Go",
+      "stars": 9137,
+      "daily": 309,
+      "board": "综合",
+      "board_url": "https://github.com/trending?since=daily",
+      "board_captured_at": "2027-01-02T00:57:48.120Z",
+      "board_size": 15,
+      "metadata": {
+        "full_name": "hatchet-dev/hatchet",
+        "language": "Go",
+        "stargazers_count": 9137,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "mit",
+          "name": "MIT License",
+          "spdx_id": "MIT",
+          "url": "https://api.github.com/licenses/mit",
+          "node_id": "MDc6TGljZW5zZTEz"
+        },
+        "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "html_url": "https://github.com/hatchet-dev/hatchet",
+        "readme_url": "https://github.com/hatchet-dev/hatchet/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/hatchet-dev/hatchet/blob/main/README.md",
+      "category": "任务调度",
+      "summary_zh": "Hatchet 可根据事件触发后台工作流，按照工作节点的标签分配任务，并为失败的步骤配置重试策略。",
+      "editorial_reason_zh": "批量评测录音时，可以把需要 GPU 的推理任务交给指定节点，让其他节点汇总结果。为每段音频保留固定编号，重试时就容易发现重复计分。"
+    },
+    {
+      "rank": 14,
+      "repo": "NVIDIA/SkillEvaluator",
+      "language": "Python",
+      "stars": 5878,
+      "daily": 177,
+      "board": "综合",
+      "board_url": "https://github.com/trending?since=daily",
+      "board_captured_at": "2027-01-02T00:57:48.120Z",
+      "board_size": 15,
+      "metadata": {
+        "full_name": "NVIDIA/SkillEvaluator",
+        "language": "Python",
+        "stargazers_count": 5878,
+        "default_branch": "main",
+        "archived": false,
+        "license": {
+          "key": "apache-2.0",
+          "name": "Apache License 2.0",
+          "spdx_id": "Apache-2.0",
+          "url": "https://api.github.com/licenses/apache-2.0",
+          "node_id": "MDc6TGljZW5zZTI="
+        },
+        "description": "Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.",
+        "html_url": "https://github.com/NVIDIA/SkillEvaluator",
+        "readme_url": "https://github.com/NVIDIA/SkillEvaluator/blob/main/README.md"
+      },
+      "readme_url": "https://github.com/NVIDIA/SkillEvaluator/blob/main/README.md",
+      "category": "智能体评测",
+      "summary_zh": "NVIDIA 的 SkillEvaluator 用于检查智能体技能和插件。它支持在同一批任务上对比启用和关闭某项技能时的结果。",
+      "editorial_reason_zh": "评估需求澄清技能时，把信息齐全和刻意缺一项的请求混在一起。既数它找出了多少遗漏，也数它在需求完整时多问了几次。"
+    }
+  ]
+}
